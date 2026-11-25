@@ -1,0 +1,11 @@
+step,command,recognized,kws_conf,wav,k,ref_x,ref_y,fovea_x,fovea_y,start_id,start,expected_id,expected,landed_id,verdict,correct,start_inside,prev_locked,locked_end,either,planned_either,rule,impossible,planned_impossible,mode,nearest_id,nearest_px,snap_px,trial_id,linguistic,visual,trial,batch,accuracy
+1,up,up,0.843,tobias_nohash_8.wav,1,42.0,85.0,48.0,26.0,3,object 3 (cup),1,object 1 (ball),1,OK,1,1,1,1,0,0,v2,0,0,random25,1,16.7,9.4,11_t03_b11,1,1,3,11,70.0
+2,right,unknown,0.804,tomek_nohash_3.wav,1,48.0,26.0,48.0,26.0,1,object 1 (ball),2,object 2 (cylinder),1,KWS WRONG - heard unknown,0,0,1,0,0,0,v2,0,0,random25,1,16.7,9.4,11_t03_b11,1,1,3,11,70.0
+3,down,down,0.843,test_nohash_0.wav,1,48.0,27.0,43.0,84.0,1,object 1 (ball),3,object 3 (cup),3,OK,1,0,0,1,0,0,v2,0,0,random25,3,9.1,9.4,11_t03_b11,1,1,3,11,70.0
+4,up,up,0.82,tobias_nohash_1.wav,1,43.0,84.0,48.0,27.0,3,object 3 (cup),1,object 1 (ball),1,OK,1,1,1,1,0,0,v2,0,0,random25,1,15.9,9.4,11_t03_b11,1,1,3,11,70.0
+5,right,right,0.824,mateusz_nohash_8.wav,1,48.0,27.0,117.0,19.0,1,object 1 (ball),2,object 2 (cylinder),2,OK,1,0,1,1,0,0,v2,0,0,random25,2,20.4,9.4,11_t03_b11,1,1,3,11,70.0
+6,down,down,0.871,kamil_nohash_7.wav,1,117.0,19.0,120.0,74.0,2,object 2 (cylinder),4,object 4 (cube),4,OK,1,0,1,1,0,0,v2,0,0,random25,4,12.4,9.4,11_t03_b11,1,1,3,11,70.0
+7,left,left,0.851,mateusz_nohash_6.wav,1,120.0,74.0,44.0,84.0,4,object 4 (cube),3,object 3 (cup),3,OK,1,1,1,1,0,0,v2,0,0,random25,3,8.1,9.4,11_t03_b11,1,1,3,11,70.0
+8,right,none,0.702,jagoda_nohash_1.wav,1,44.0,84.0,44.0,84.0,3,object 3 (cup),4,object 4 (cube),3,KWS WRONG - heard none,0,1,1,0,0,0,v2,0,0,random25,3,8.1,9.4,11_t03_b11,1,1,3,11,70.0
+9,right,right,0.831,jagoda_nohash_5.wav,1,44.0,84.0,119.0,100.0,3,object 3 (cup),4,object 4 (cube),4,OK,1,1,0,1,0,0,v2,0,0,random25,4,15.3,9.4,11_t03_b11,1,1,3,11,70.0
+10,up,up,0.827,piotr_nohash_0.wav,1,119.0,100.0,118.0,73.0,4,object 4 (cube),2,object 2 (cylinder),4,FAILED - did not move,0,0,1,1,0,0,v2,0,0,random25,4,12.6,9.4,11_t03_b11,1,1,3,11,70.0

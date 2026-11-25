@@ -1,0 +1,113 @@
+scene  1 (2 obj/jitter/no clutter) trial  1: rc=0 6/10 commands correct  (60.0%)
+scene  1 (2 obj/jitter/no clutter) trial  2: rc=0 8/10 commands correct  (80.0%)
+scene  1 (2 obj/jitter/no clutter) trial  3: rc=0 4/10 commands correct  (40.0%)
+scene  1 (2 obj/jitter/no clutter) trial  4: rc=0 9/10 commands correct  (90.0%)
+scene  1 (2 obj/jitter/no clutter) trial  5: rc=0 6/10 commands correct  (60.0%)
+scene  2 (2 obj/jitter/clutter) trial  1: rc=0 8/10 commands correct  (80.0%)
+scene  2 (2 obj/jitter/clutter) trial  2: rc=0 4/10 commands correct  (40.0%)
+scene  2 (2 obj/jitter/clutter) trial  3: rc=0 6/10 commands correct  (60.0%)
+scene  2 (2 obj/jitter/clutter) trial  4: rc=0 9/10 commands correct  (90.0%)
+scene  2 (2 obj/jitter/clutter) trial  5: rc=0 7/10 commands correct  (70.0%)
+scene  3 (2 obj/circular/no clutter) trial  1: rc=0 8/10 commands correct  (80.0%)
+scene  3 (2 obj/circular/no clutter) trial  2: rc=0 7/10 commands correct  (70.0%)
+scene  3 (2 obj/circular/no clutter) trial  3: rc=0 8/10 commands correct  (80.0%)
+scene  3 (2 obj/circular/no clutter) trial  4: rc=0 6/10 commands correct  (60.0%)
+scene  3 (2 obj/circular/no clutter) trial  5: rc=0 5/10 commands correct  (50.0%)
+scene  4 (2 obj/circular/clutter) trial  1: rc=0 9/10 commands correct  (90.0%)
+scene  4 (2 obj/circular/clutter) trial  2: rc=0 6/10 commands correct  (60.0%)
+scene  4 (2 obj/circular/clutter) trial  3: rc=0 6/10 commands correct  (60.0%)
+scene  4 (2 obj/circular/clutter) trial  4: rc=0 5/10 commands correct  (50.0%)
+scene  4 (2 obj/circular/clutter) trial  5: rc=0 9/10 commands correct  (90.0%)
+scene  5 (3 obj/jitter/no clutter) trial  1: rc=0 6/10 commands correct  (60.0%)
+scene  5 (3 obj/jitter/no clutter) trial  2: rc=0 5/10 commands correct  (50.0%)
+scene  5 (3 obj/jitter/no clutter) trial  3: rc=0 7/10 commands correct  (70.0%)
+scene  5 (3 obj/jitter/no clutter) trial  4: rc=0 8/10 commands correct  (80.0%)
+scene  5 (3 obj/jitter/no clutter) trial  5: rc=0 6/10 commands correct  (60.0%)
+scene  6 (3 obj/jitter/clutter) trial  1: rc=0 8/10 commands correct  (80.0%)
+scene  6 (3 obj/jitter/clutter) trial  2: rc=0 6/10 commands correct  (60.0%)
+scene  6 (3 obj/jitter/clutter) trial  3: rc=0 6/10 commands correct  (60.0%)
+scene  6 (3 obj/jitter/clutter) trial  4: rc=0 9/10 commands correct  (90.0%)
+scene  6 (3 obj/jitter/clutter) trial  5: rc=0 7/10 commands correct  (70.0%)
+scene  7 (3 obj/circular/no clutter) trial  1: rc=0 7/10 commands correct  (70.0%)
+scene  7 (3 obj/circular/no clutter) trial  2: rc=0 8/10 commands correct  (80.0%)
+scene  7 (3 obj/circular/no clutter) trial  3: rc=0 8/10 commands correct  (80.0%)
+scene  7 (3 obj/circular/no clutter) trial  4: rc=0 9/10 commands correct  (90.0%)
+scene  7 (3 obj/circular/no clutter) trial  5: rc=0 6/10 commands correct  (60.0%)
+scene  8 (3 obj/circular/clutter) trial  1: rc=0 5/10 commands correct  (50.0%)
+scene  8 (3 obj/circular/clutter) trial  2: rc=0 8/10 commands correct  (80.0%)
+scene  8 (3 obj/circular/clutter) trial  3: rc=0 5/10 commands correct  (50.0%)
+scene  8 (3 obj/circular/clutter) trial  4: rc=0 8/10 commands correct  (80.0%)
+scene  8 (3 obj/circular/clutter) trial  5: rc=0 7/10 commands correct  (70.0%)
+scene  9 (4 obj/jitter/no clutter) trial  1: rc=0 9/10 commands correct  (90.0%)
+scene  9 (4 obj/jitter/no clutter) trial  2: rc=0 8/10 commands correct  (80.0%)
+scene  9 (4 obj/jitter/no clutter) trial  3: rc=0 7/10 commands correct  (70.0%)
+scene  9 (4 obj/jitter/no clutter) trial  4: rc=0 8/10 commands correct  (80.0%)
+scene  9 (4 obj/jitter/no clutter) trial  5: rc=0 7/10 commands correct  (70.0%)
+scene 10 (4 obj/jitter/clutter) trial  1: rc=0 5/10 commands correct  (50.0%)
+scene 10 (4 obj/jitter/clutter) trial  2: rc=0 6/10 commands correct  (60.0%)
+scene 10 (4 obj/jitter/clutter) trial  3: rc=0 4/10 commands correct  (40.0%)
+scene 10 (4 obj/jitter/clutter) trial  4: rc=0 8/10 commands correct  (80.0%)
+scene 10 (4 obj/jitter/clutter) trial  5: rc=0 6/10 commands correct  (60.0%)
+scene 11 (4 obj/circular/no clutter) trial  1: rc=0 6/10 commands correct  (60.0%)
+scene 11 (4 obj/circular/no clutter) trial  2: rc=0 4/10 commands correct  (40.0%)
+scene 11 (4 obj/circular/no clutter) trial  3: rc=0 9/10 commands correct  (90.0%)
+scene 11 (4 obj/circular/no clutter) trial  4: rc=0 7/10 commands correct  (70.0%)
+scene 11 (4 obj/circular/no clutter) trial  5: rc=0 7/10 commands correct  (70.0%)
+scene 12 (4 obj/circular/clutter) trial  1: rc=0 5/10 commands correct  (50.0%)
+scene 12 (4 obj/circular/clutter) trial  2: rc=0 8/10 commands correct  (80.0%)
+scene 12 (4 obj/circular/clutter) trial  3: rc=0 7/10 commands correct  (70.0%)
+scene 12 (4 obj/circular/clutter) trial  4: rc=0 7/10 commands correct  (70.0%)
+scene 12 (4 obj/circular/clutter) trial  5: rc=0 8/10 commands correct  (80.0%)
+### Real World Objects, GSCD-HW (rule v2, written_auto/results_possible_t5c10/rwo_gscd_hw)
+
+| scenario | n | compliance | lock rate | compl. possible | compl. impossible | % impossible | KWS acc |
+|---|---|---|---|---|---|---|---|
+| 1: 2 obj/jitter/no clutter | 5 |  66.0 ± 17.4 |  98.0 ±  4.0 |  66.0 ± 17.4 | – |   0.0 ±  0.0 |  70.0 ± 14.1 |
+| 2: 2 obj/jitter/clutter | 5 |  68.0 ± 17.2 |  96.0 ±  8.0 |  67.6 ± 16.9 | 100.0 ±  0.0 |   2.0 ±  4.0 |  72.0 ± 11.7 |
+| 3: 2 obj/circular/no clutter | 5 |  68.0 ± 11.7 | 100.0 ±  0.0 |  68.0 ± 11.7 | – |   0.0 ±  0.0 |  68.0 ± 11.7 |
+| 4: 2 obj/circular/clutter | 5 |  70.0 ± 16.7 |  88.0 ± 11.7 |  68.4 ± 17.6 | 100.0 ±  0.0 |   6.0 ±  4.9 |  74.0 ± 13.6 |
+| 5: 3 obj/jitter/no clutter | 5 |  64.0 ± 10.2 | 100.0 ±  0.0 |  64.0 ± 10.2 | – |   0.0 ±  0.0 |  64.0 ± 10.2 |
+| 6: 3 obj/jitter/clutter | 5 |  72.0 ± 11.7 |  98.0 ±  4.0 |  72.0 ± 11.7 | – |   0.0 ±  0.0 |  72.0 ± 11.7 |
+| 7: 3 obj/circular/no clutter | 5 |  76.0 ± 10.2 | 100.0 ±  0.0 |  76.0 ± 10.2 | – |   0.0 ±  0.0 |  76.0 ± 10.2 |
+| 8: 3 obj/circular/clutter | 5 |  66.0 ± 13.6 |  90.0 ± 11.0 |  67.1 ± 12.4 |   0.0 ±  0.0 |   2.0 ±  4.0 |  70.0 ±  8.9 |
+| 9: 4 obj/jitter/no clutter | 5 |  78.0 ±  7.5 |  96.0 ±  8.0 |  78.0 ±  7.5 | – |   0.0 ±  0.0 |  80.0 ±  8.9 |
+| 10: 4 obj/jitter/clutter | 5 |  58.0 ± 13.3 |  80.0 ± 14.1 |  58.0 ± 13.3 | – |   0.0 ±  0.0 |  74.0 ± 13.6 |
+| 11: 4 obj/circular/no clutter | 5 |  66.0 ± 16.2 | 100.0 ±  0.0 |  66.0 ± 16.2 | – |   0.0 ±  0.0 |  70.0 ± 12.6 |
+| 12: 4 obj/circular/clutter | 5 |  70.0 ± 11.0 |  88.0 ± 11.7 |  70.0 ± 11.0 | – |   0.0 ±  0.0 |  84.0 ±  4.9 |
+| **2 objects** | 20 |  68.0 ± 16.0 |  95.5 ±  8.6 |  67.5 ± 16.1 | 100.0 ±  0.0 |   2.0 ±  4.0 |  71.0 ± 13.0 |
+| **3 objects** | 20 |  69.5 ± 12.4 |  97.0 ±  7.1 |  69.8 ± 12.1 |   0.0 ±  0.0 |   0.5 ±  2.2 |  70.5 ± 11.2 |
+| **4 objects** | 20 |  68.0 ± 14.4 |  91.0 ± 12.6 |  68.0 ± 14.4 | – |   0.0 ±  0.0 |  77.0 ± 11.9 |
+| **jitter** | 30 |  67.7 ± 14.8 |  94.7 ± 10.2 |  67.6 ± 14.7 | 100.0 ±  0.0 |   0.3 ±  1.8 |  72.0 ± 12.8 |
+| **circular** | 30 |  69.3 ± 13.9 |  94.3 ±  9.9 |  69.3 ± 13.9 |  75.0 ± 43.3 |   1.3 ±  3.4 |  73.7 ± 12.0 |
+| **no clutter** | 30 |  69.7 ± 13.8 |  99.0 ±  4.0 |  69.7 ± 13.8 | – |   0.0 ±  0.0 |  71.3 ± 12.6 |
+| **clutter** | 30 |  67.3 ± 14.8 |  90.0 ± 12.1 |  67.2 ± 14.7 |  80.0 ± 40.0 |   1.7 ±  3.7 |  74.3 ± 12.0 |
+| **all** | 60 |  68.5 ± 14.4 |  94.5 ± 10.1 |  68.4 ± 14.3 |  80.0 ± 40.0 |   0.8 ±  2.8 |  72.8 ± 12.4 |
+
+Compliance by KWS outcome (steps pooled):
+
+| group | command | heard correctly | not recognised | wrong direction |
+|---|---|---|---|---|
+| 2 objects | possible |  95.7 % (n=138) |   0.0 % (n=46) |   0.0 % (n=12) |
+| 2 objects | impossible | 100.0 % (n=4) | – (n=0) | – (n=0) |
+| 2 objects | all |  95.8 % (n=142) |   0.0 % (n=46) |   0.0 % (n=12) |
+| 3 objects | possible |  98.6 % (n=141) |   0.0 % (n=47) |   0.0 % (n=11) |
+| 3 objects | impossible | – (n=0) |   0.0 % (n=1) | – (n=0) |
+| 3 objects | all |  98.6 % (n=141) |   0.0 % (n=48) |   0.0 % (n=11) |
+| 4 objects | possible |  88.3 % (n=154) |   0.0 % (n=38) |   0.0 % (n=8) |
+| 4 objects | impossible | – (n=0) | – (n=0) | – (n=0) |
+| 4 objects | all |  88.3 % (n=154) |   0.0 % (n=38) |   0.0 % (n=8) |
+| jitter | possible |  94.0 % (n=215) |   0.0 % (n=65) |   0.0 % (n=19) |
+| jitter | impossible | 100.0 % (n=1) | – (n=0) | – (n=0) |
+| jitter | all |  94.0 % (n=216) |   0.0 % (n=65) |   0.0 % (n=19) |
+| circular | possible |  94.0 % (n=218) |   0.0 % (n=66) |   0.0 % (n=12) |
+| circular | impossible | 100.0 % (n=3) |   0.0 % (n=1) | – (n=0) |
+| circular | all |  94.1 % (n=221) |   0.0 % (n=67) |   0.0 % (n=12) |
+| no clutter | possible |  97.7 % (n=214) |   0.0 % (n=74) |   0.0 % (n=12) |
+| no clutter | impossible | – (n=0) | – (n=0) | – (n=0) |
+| no clutter | all |  97.7 % (n=214) |   0.0 % (n=74) |   0.0 % (n=12) |
+| clutter | possible |  90.4 % (n=219) |   0.0 % (n=57) |   0.0 % (n=19) |
+| clutter | impossible | 100.0 % (n=4) |   0.0 % (n=1) | – (n=0) |
+| clutter | all |  90.6 % (n=223) |   0.0 % (n=58) |   0.0 % (n=19) |
+| all | possible |  94.0 % (n=433) |   0.0 % (n=131) |   0.0 % (n=31) |
+| all | impossible | 100.0 % (n=4) |   0.0 % (n=1) | – (n=0) |
+| all | all |  94.1 % (n=437) |   0.0 % (n=132) |   0.0 % (n=31) |

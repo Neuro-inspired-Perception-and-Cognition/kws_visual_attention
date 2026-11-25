@@ -1,0 +1,11 @@
+step,command,recognized,kws_conf,wav,k,ref_x,ref_y,fovea_x,fovea_y,start_id,start,expected_id,expected,landed_id,verdict,correct,start_inside,prev_locked,locked_end,either,planned_either,rule,impossible,planned_impossible,mode,nearest_id,nearest_px,snap_px,trial_id,linguistic,visual,trial,batch,accuracy
+1,left,down,0.863,5744b6a7_nohash_0.wav,1,159.0,26.0,161.0,103.0,3,object 3 (star),2,object 2 (bottle),6,KWS WRONG - heard down,0,0,1,1,0,0,v2,0,0,random25,6,16.5,18.0,11_t05_b05,1,1,5,5,90.0
+2,left,left,0.875,83957201_nohash_0.wav,1,161.0,103.0,87.0,104.0,6,object 6 (mushroom),5,object 5 (diamond),5,OK,1,0,1,1,0,0,v2,0,0,random25,5,7.9,18.0,11_t05_b05,1,1,5,5,90.0
+3,left,left,0.894,f428ca69_nohash_3.wav,1,87.0,104.0,16.0,106.0,5,object 5 (diamond),4,object 4 (heart),4,OK,1,1,1,1,0,0,v2,0,0,random25,4,15.4,18.0,11_t05_b05,1,1,5,5,90.0
+4,up,up,0.839,cfde27ba_nohash_1.wav,1,16.0,106.0,16.0,33.0,4,object 4 (heart),1,object 1 (apple),1,OK,1,0,1,1,0,0,v2,0,0,random25,1,13.5,18.0,11_t05_b05,1,1,5,5,90.0
+5,down,down,0.894,44260689_nohash_0.wav,1,16.0,33.0,14.0,103.0,1,object 1 (apple),4,object 4 (heart),4,OK,1,0,1,1,0,0,v2,0,0,random25,4,15.2,18.0,11_t05_b05,1,1,5,5,90.0
+6,right,right,0.882,ef2a3cfb_nohash_1.wav,1,14.0,103.0,83.0,105.0,4,object 4 (heart),5,object 5 (diamond),5,OK,1,0,1,1,0,0,v2,0,0,random25,5,9.5,18.0,11_t05_b05,1,1,5,5,90.0
+7,right,right,0.886,964e8cfd_nohash_0.wav,1,83.0,105.0,157.0,100.0,5,object 5 (diamond),6,object 6 (mushroom),6,OK,1,0,1,1,0,0,v2,0,0,random25,6,11.6,18.0,11_t05_b05,1,1,5,5,90.0
+8,up,up,0.871,0cb74144_nohash_0.wav,1,157.0,100.0,158.0,28.0,6,object 6 (mushroom),3,object 3 (star),3,OK,1,0,1,1,0,0,v2,0,0,random25,3,15.0,18.0,11_t05_b05,1,1,5,5,90.0
+9,left,left,0.871,d0faf7e4_nohash_3.wav,1,158.0,28.0,87.0,33.0,3,object 3 (star),2,object 2 (bottle),2,OK,1,0,1,1,0,0,v2,0,0,random25,2,4.6,18.0,11_t05_b05,1,1,5,5,90.0
+10,down,down,0.933,e9901cf0_nohash_0.wav,1,87.0,33.0,87.0,103.0,2,object 2 (bottle),5,object 5 (diamond),5,OK,1,1,1,1,0,0,v2,0,0,random25,5,6.9,18.0,11_t05_b05,1,1,5,5,90.0

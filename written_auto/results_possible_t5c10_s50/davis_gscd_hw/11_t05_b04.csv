@@ -1,0 +1,11 @@
+step,command,recognized,kws_conf,wav,k,ref_x,ref_y,fovea_x,fovea_y,start_id,start,expected_id,expected,landed_id,verdict,correct,start_inside,prev_locked,locked_end,either,planned_either,rule,impossible,planned_impossible,mode,nearest_id,nearest_px,snap_px,trial_id,linguistic,visual,trial,batch,accuracy
+1,up,up,0.855,2005ca25_nohash_0.wav,1,38.0,120.0,59.0,80.0,4,object 4 (bottom-left),1,object 1 (top-left),0,WRONG - expected object 1 (top-left),0,0,1,1,0,0,v2,0,0,random25,5,33.4,16.4,11_t05_b04,1,1,5,4,60.0
+2,up,none,0.714,83957201_nohash_1.wav,1,59.0,80.0,59.0,80.0,0,background,2,object 2 (top-mid),0,KWS WRONG - heard none,0,0,1,0,0,0,v2,0,0,random25,5,33.4,16.4,11_t05_b04,1,1,5,4,60.0
+3,right,right,0.835,5c8af87a_nohash_2.wav,1,56.0,82.0,80.0,89.0,0,background,5,object 5 (bottom-mid),5,OK,1,0,0,1,0,0,v2,0,0,random25,5,11.0,16.4,11_t05_b04,1,1,5,4,60.0
+4,left,left,0.882,80c45ed6_nohash_1.wav,1,80.0,89.0,31.0,115.0,5,object 5 (bottom-mid),4,object 4 (bottom-left),4,OK,1,1,1,1,0,0,v2,0,0,random25,4,19.6,16.4,11_t05_b04,1,1,5,4,60.0
+5,right,none,0.741,fdb5155e_nohash_0.wav,1,31.0,115.0,31.0,115.0,4,object 4 (bottom-left),5,object 5 (bottom-mid),4,KWS WRONG - heard none,0,0,1,0,0,0,v2,0,0,random25,4,19.6,16.4,11_t05_b04,1,1,5,4,60.0
+6,up,up,0.906,4c841771_nohash_2.wav,1,32.0,115.0,26.0,27.0,4,object 4 (bottom-left),1,object 1 (top-left),1,OK,1,0,0,1,0,0,v2,0,0,random25,1,8.7,16.4,11_t05_b04,1,1,5,4,60.0
+7,right,unknown,0.953,c22d3f18_nohash_1.wav,1,26.0,27.0,26.0,27.0,1,object 1 (top-left),2,object 2 (top-mid),1,KWS WRONG - heard unknown,0,1,1,0,0,0,v2,0,0,random25,1,8.7,16.4,11_t05_b04,1,1,5,4,60.0
+8,right,right,0.859,e0c782d5_nohash_3.wav,1,17.0,38.0,94.0,36.0,1,object 1 (top-left),2,object 2 (top-mid),2,OK,1,0,0,1,0,0,v2,0,0,random25,2,5.8,16.4,11_t05_b04,1,1,5,4,60.0
+9,right,right,0.878,5c8af87a_nohash_0.wav,1,94.0,36.0,150.0,21.0,2,object 2 (top-mid),3,object 3 (top-right),3,OK,1,1,1,1,0,0,v2,0,0,random25,3,15.1,16.4,11_t05_b04,1,1,5,4,60.0
+10,down,down,0.906,563aa4e6_nohash_4.wav,1,150.0,21.0,151.0,99.0,3,object 3 (top-right),6,object 6 (bottom-right),6,OK,1,0,1,1,0,0,v2,0,0,random25,6,4.2,16.4,11_t05_b04,1,1,5,4,60.0

@@ -1,0 +1,11 @@
+step,command,recognized,kws_conf,wav,k,ref_x,ref_y,fovea_x,fovea_y,start_id,start,expected_id,expected,landed_id,verdict,correct,start_inside,prev_locked,either,planned_either,rule,impossible,planned_impossible,mode,nearest_id,nearest_px,snap_px,trial_id,linguistic,visual,trial,batch,accuracy
+1,right,right,0.886,1f653d27_nohash_1.wav,1,49.0,61.0,115.0,55.0,1,object 1 (cube),2,object 2 (ball),2,OK,1,0,1,0,0,v2,0,0,random25,2,8.6,14.7,11_t02_b04,1,1,2,4,60.0
+2,left,left,0.867,f2e59fea_nohash_0.wav,1,115.0,55.0,51.0,56.0,2,object 2 (ball),1,object 1 (cube),1,OK,1,0,1,0,0,v2,0,0,random25,1,7.9,14.7,11_t02_b04,1,1,2,4,60.0
+3,right,none,0.549,893705bb_nohash_6.wav,1,51.0,56.0,51.0,56.0,1,object 1 (cube),2,object 2 (ball),1,KWS WRONG - heard none,0,1,1,0,0,v2,0,0,random25,1,7.9,14.7,11_t02_b04,1,1,2,4,60.0
+4,right,none,0.722,fdb5155e_nohash_2.wav,1,51.0,57.0,51.0,57.0,1,object 1 (cube),2,object 2 (ball),1,KWS WRONG - heard none,0,1,0,0,0,v2,0,0,random25,1,7.5,14.7,11_t02_b04,1,1,2,4,60.0
+5,right,right,0.871,aa80f517_nohash_2.wav,1,52.0,58.0,114.0,53.0,1,object 1 (cube),2,object 2 (ball),2,OK,1,1,0,0,0,v2,0,0,random25,2,9.0,14.7,11_t02_b04,1,1,2,4,60.0
+6,left,left,0.867,b49caed3_nohash_0.wav,1,114.0,53.0,50.0,54.0,2,object 2 (ball),1,object 1 (cube),1,OK,1,0,1,0,0,v2,0,0,random25,1,9.8,14.7,11_t02_b04,1,1,2,4,60.0
+7,right,unknown,0.871,9d4bab4f_nohash_0.wav,1,50.0,54.0,50.0,54.0,1,object 1 (cube),2,object 2 (ball),1,KWS WRONG - heard unknown,0,1,1,0,0,v2,0,0,random25,1,9.8,14.7,11_t02_b04,1,1,2,4,60.0
+8,right,right,0.886,4fd1443e_nohash_1.wav,1,52.0,59.0,114.0,53.0,1,object 1 (cube),2,object 2 (ball),2,OK,1,1,0,0,0,v2,0,0,random25,2,9.0,14.7,11_t02_b04,1,1,2,4,60.0
+9,left,unknown,0.812,c7dc7278_nohash_4.wav,1,114.0,53.0,114.0,53.0,2,object 2 (ball),1,object 1 (cube),2,KWS WRONG - heard unknown,0,0,1,0,0,v2,0,0,random25,2,9.0,14.7,11_t02_b04,1,1,2,4,60.0
+10,left,left,0.906,e1469561_nohash_2.wav,1,115.0,53.0,51.0,52.0,2,object 2 (ball),1,object 1 (cube),1,OK,1,0,0,0,0,v2,0,0,random25,1,10.3,14.7,11_t02_b04,1,1,2,4,60.0

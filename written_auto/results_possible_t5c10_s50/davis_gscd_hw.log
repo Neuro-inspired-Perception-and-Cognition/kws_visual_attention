@@ -1,0 +1,65 @@
+batch  1 trial  1: rc=0 8/10 commands correct  (80.0%)
+batch  1 trial  2: rc=0 8/10 commands correct  (80.0%)
+batch  1 trial  3: rc=0 7/10 commands correct  (70.0%)
+batch  1 trial  4: rc=0 9/10 commands correct  (90.0%)
+batch  1 trial  5: rc=0 9/10 commands correct  (90.0%)
+batch  2 trial  1: rc=0 3/10 commands correct  (30.0%)
+batch  2 trial  2: rc=0 3/10 commands correct  (30.0%)
+batch  2 trial  3: rc=0 1/10 commands correct  (10.0%)
+batch  2 trial  4: rc=0 3/10 commands correct  (30.0%)
+batch  2 trial  5: rc=0 4/10 commands correct  (40.0%)
+batch  3 trial  1: rc=0 9/10 commands correct  (90.0%)
+batch  3 trial  2: rc=0 8/10 commands correct  (80.0%)
+batch  3 trial  3: rc=0 8/10 commands correct  (80.0%)
+batch  3 trial  4: rc=0 8/10 commands correct  (80.0%)
+batch  3 trial  5: rc=0 6/10 commands correct  (60.0%)
+batch  4 trial  1: rc=0 3/10 commands correct  (30.0%)
+batch  4 trial  2: rc=0 2/10 commands correct  (20.0%)
+batch  4 trial  3: rc=0 7/10 commands correct  (70.0%)
+batch  4 trial  4: rc=0 3/10 commands correct  (30.0%)
+batch  4 trial  5: rc=0 6/10 commands correct  (60.0%)
+batch  5 trial  1: rc=0 9/10 commands correct  (90.0%)
+batch  5 trial  2: rc=0 7/10 commands correct  (70.0%)
+batch  5 trial  3: rc=0 8/10 commands correct  (80.0%)
+batch  5 trial  4: rc=0 9/10 commands correct  (90.0%)
+batch  5 trial  5: rc=0 9/10 commands correct  (90.0%)
+batch  6 trial  1: rc=0 5/10 commands correct  (50.0%)
+batch  6 trial  2: rc=0 7/10 commands correct  (70.0%)
+batch  6 trial  3: rc=0 2/10 commands correct  (20.0%)
+batch  6 trial  4: rc=0 9/10 commands correct  (90.0%)
+batch  6 trial  5: rc=0 7/10 commands correct  (70.0%)
+batch  7 trial  1: rc=0 9/10 commands correct  (90.0%)
+batch  7 trial  2: rc=0 8/10 commands correct  (80.0%)
+batch  7 trial  3: rc=0 8/10 commands correct  (80.0%)
+batch  7 trial  4: rc=0 10/10 commands correct  (100.0%)
+batch  7 trial  5: rc=0 10/10 commands correct  (100.0%)
+batch  8 trial  1: rc=0 6/10 commands correct  (60.0%)
+batch  8 trial  2: rc=0 5/10 commands correct  (50.0%)
+batch  8 trial  3: rc=0 6/10 commands correct  (60.0%)
+batch  8 trial  4: rc=0 6/10 commands correct  (60.0%)
+batch  8 trial  5: rc=0 4/10 commands correct  (40.0%)
+batch  9 trial  1: rc=0 7/10 commands correct  (70.0%)
+batch  9 trial  2: rc=0 9/10 commands correct  (90.0%)
+batch  9 trial  3: rc=0 9/10 commands correct  (90.0%)
+batch  9 trial  4: rc=0 10/10 commands correct  (100.0%)
+batch  9 trial  5: rc=0 7/10 commands correct  (70.0%)
+batch 10 trial  1: rc=0 7/10 commands correct  (70.0%)
+batch 10 trial  2: rc=0 7/10 commands correct  (70.0%)
+batch 10 trial  3: rc=0 8/10 commands correct  (80.0%)
+batch 10 trial  4: rc=0 6/10 commands correct  (60.0%)
+batch 10 trial  5: rc=0 4/10 commands correct  (40.0%)
+
+batch setup                    n    compliance %     lock rate %  compl. possible   compl. imposs.  % imposs.       KWS acc %
+    1 4 circles/nobg/mono      5    82.0 ±   7.5   100.0 ±   0.0     85.1 ±   8.7     33.3 ±  47.1       6.0    82.0 ±   7.5
+    2 4 circles/bg/mono        5    28.0 ±   9.8    52.0 ±  17.2     28.7 ±  10.0      0.0 ±   0.0       2.0    70.0 ±  12.6
+    3 6 circles/nobg/mono      5    78.0 ±   9.8   100.0 ±   0.0     77.6 ±   9.7    100.0 ±   0.0       2.0    80.0 ±  11.0
+    4 6 circles/bg/mono        5    42.0 ±  19.4    66.0 ±  21.5     42.0 ±  19.4                        0.0    80.0 ±  14.1
+    5 6 objects/nobg/mono      5    84.0 ±   8.0   100.0 ±   0.0     84.0 ±   8.0                        0.0    84.0 ±   8.0
+    6 6 objects/bg/mono        5    60.0 ±  23.7    88.0 ±   4.0     59.8 ±  23.4    100.0 ±   0.0       2.0    80.0 ±   8.9
+    7 6 objects/nobg/color     5    90.0 ±   8.9   100.0 ±   0.0     90.0 ±   8.9                        0.0    90.0 ±   8.9
+    8 6 objects/bg/color       5    54.0 ±   8.0    80.0 ±   6.3     55.3 ±   9.3      0.0 ±   0.0       2.0    84.0 ±   4.9
+    9 9 objects/nobg/color     5    84.0 ±  12.0    92.0 ±  11.7     84.9 ±  11.5     66.7 ±  47.1       6.0    86.0 ±  10.2
+   10 9 objects/bg/color       5    64.0 ±  13.6    84.0 ±  10.2     64.0 ±  13.6                        0.0    82.0 ±  14.7
+ALL   no clutter              25    83.6 ±  10.2    98.4 ±   6.1     84.3 ±  10.3     57.1 ±  49.5       2.8    84.4 ±   9.8
+ALL   clutter (bg)            25    49.6 ±  20.7    74.0 ±  19.0     50.0 ±  20.7     33.3 ±  47.1       1.2    79.2 ±  12.6
+ALL   all trials              50    66.6 ±  23.5    86.2 ±  18.6     67.1 ±  23.7     50.0 ±  50.0       2.0    81.8 ±  11.6

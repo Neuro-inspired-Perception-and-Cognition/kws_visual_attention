@@ -1,0 +1,11 @@
+step,command,recognized,kws_conf,wav,k,ref_x,ref_y,fovea_x,fovea_y,start_id,start,expected_id,expected,landed_id,verdict,correct,start_inside,prev_locked,locked_end,either,planned_either,rule,impossible,planned_impossible,mode,nearest_id,nearest_px,snap_px,trial_id,linguistic,visual,trial,batch,accuracy
+1,right,down,0.871,cfbedff9_nohash_0.wav,1,80.0,80.0,79.0,84.0,2,object 2 (cube),3,object 3 (cylinder),2,KWS WRONG - heard down,0,1,1,1,0,0,v2,0,0,random25,2,15.1,12.2,11_t04_b05,1,1,4,5,50.0
+2,left,left,0.875,b83c1acf_nohash_3.wav,1,79.0,84.0,16.0,68.0,2,object 2 (cube),1,object 1 (ball),1,OK,1,0,1,1,0,0,v2,0,0,random25,1,12.8,12.2,11_t04_b05,1,1,4,5,50.0
+3,right,right,0.894,bfd26d6b_nohash_0.wav,1,16.0,68.0,77.0,83.0,1,object 1 (ball),2,object 2 (cube),2,OK,1,0,1,1,0,0,v2,0,0,random25,2,14.4,12.2,11_t04_b05,1,1,4,5,50.0
+4,right,left,0.851,37dca74f_nohash_0.wav,1,77.0,83.0,16.0,68.0,2,object 2 (cube),3,object 3 (cylinder),1,KWS WRONG - heard left,0,0,1,1,0,0,v2,0,0,random25,1,12.8,12.2,11_t04_b05,1,1,4,5,50.0
+5,right,right,0.898,e1469561_nohash_1.wav,1,16.0,68.0,77.0,81.0,1,object 1 (ball),2,object 2 (cube),2,OK,1,0,1,1,0,0,v2,0,0,random25,2,12.5,12.2,11_t04_b05,1,1,4,5,50.0
+6,left,down,0.875,f428ca69_nohash_2.wav,1,77.0,81.0,79.0,86.0,2,object 2 (cube),1,object 1 (ball),2,KWS WRONG - heard down,0,1,1,1,0,0,v2,0,0,random25,2,17.1,12.2,11_t04_b05,1,1,4,5,50.0
+7,left,down,0.875,adebe223_nohash_0.wav,1,79.0,86.0,78.0,104.0,2,object 2 (cube),1,object 1 (ball),0,KWS WRONG - heard down,0,0,1,0,0,0,v2,0,0,random25,2,35.1,12.2,11_t04_b05,1,1,4,5,50.0
+8,right,right,0.898,f2e59fea_nohash_0.wav,1,78.0,104.0,145.0,86.0,0,background,3,object 3 (cylinder),3,OK,1,0,0,1,1,1,v2,0,0,random25,3,19.6,12.2,11_t04_b05,1,1,4,5,50.0
+9,left,none,0.573,4a0e2c16_nohash_0.wav,1,145.0,86.0,145.0,86.0,3,object 3 (cylinder),2,object 2 (cube),3,KWS WRONG - heard none,0,0,1,0,0,0,v2,0,0,random25,3,19.6,12.2,11_t04_b05,1,1,4,5,50.0
+10,left,left,0.855,022cd682_nohash_1.wav,1,147.0,86.0,80.0,83.0,3,object 3 (cylinder),2,object 2 (cube),2,OK,1,0,0,1,0,0,v2,0,0,random25,2,14.0,12.2,11_t04_b05,1,1,4,5,50.0

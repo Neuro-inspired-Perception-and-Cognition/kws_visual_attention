@@ -1,0 +1,11 @@
+step,command,recognized,kws_conf,wav,k,ref_x,ref_y,fovea_x,fovea_y,start_id,start,expected_id,expected,landed_id,verdict,correct,start_inside,prev_locked,locked_end,either,planned_either,rule,impossible,planned_impossible,mode,nearest_id,nearest_px,snap_px,trial_id,linguistic,visual,trial,batch,accuracy
+1,right,right,0.918,piotr_nohash_2.wav,1,41.0,77.0,102.0,82.0,3,object 3 (cup),4,object 4 (cube),4,OK,1,1,1,1,0,0,v2,0,0,random25,4,1.9,9.5,11_t02_b12,1,1,2,12,70.0
+2,up,up,0.816,marcin_nohash_3.wav,1,102.0,82.0,106.0,24.0,4,object 4 (cube),2,object 2 (cylinder),2,OK,1,1,1,1,0,0,v2,0,0,random25,2,14.9,9.5,11_t02_b12,1,1,2,12,70.0
+3,down,none,0.78,jagoda_nohash_7.wav,1,106.0,24.0,106.0,24.0,2,object 2 (cylinder),4,object 4 (cube),2,KWS WRONG - heard none,0,0,1,0,0,0,v2,0,0,random25,2,14.9,9.5,11_t02_b12,1,1,2,12,70.0
+4,down,down,0.835,piotr_nohash_12.wav,1,107.0,35.0,105.0,83.0,2,object 2 (cylinder),4,object 4 (cube),4,OK,1,1,0,1,0,0,v2,0,0,random25,4,4.2,9.5,11_t02_b12,1,1,2,12,70.0
+5,left,left,0.831,tobias_nohash_9.wav,1,105.0,83.0,41.0,77.0,4,object 4 (cube),3,object 3 (cup),3,OK,1,1,1,1,0,0,v2,0,0,random25,3,9.8,9.5,11_t02_b12,1,1,2,12,70.0
+6,right,right,0.835,kamil_nohash_1.wav,1,41.0,77.0,103.0,80.0,3,object 3 (cup),4,object 4 (cube),4,OK,1,1,1,1,0,0,v2,0,0,random25,4,0.9,9.5,11_t02_b12,1,1,2,12,70.0
+7,up,up,0.816,mateusz_nohash_5.wav,1,103.0,80.0,107.0,23.0,4,object 4 (cube),2,object 2 (cylinder),2,OK,1,1,1,1,0,0,v2,0,0,random25,2,16.1,9.5,11_t02_b12,1,1,2,12,70.0
+8,left,left,0.839,tobias_nohash_1.wav,1,107.0,23.0,40.0,0.0,2,object 2 (cylinder),1,object 1 (ball),0,WRONG - expected object 1 (ball),0,0,1,1,0,0,v2,0,0,random25,1,39.6,9.5,11_t02_b12,1,1,2,12,70.0
+9,right,right,0.831,mateusz_nohash_1.wav,1,40.0,0.0,107.0,19.0,0,background,2,object 2 (cylinder),2,OK,1,0,1,1,0,0,v2,0,0,random25,2,20.0,9.5,11_t02_b12,1,1,2,12,70.0
+10,left,left,0.82,piotr_nohash_15.wav,1,107.0,19.0,39.0,0.0,2,object 2 (cylinder),1,object 1 (ball),0,WRONG - expected object 1 (ball),0,0,1,1,0,0,v2,0,0,random25,1,40.0,9.5,11_t02_b12,1,1,2,12,70.0

@@ -1,0 +1,3 @@
+=== vox-agh, KWS_UNKNOWN_SUPPRESS=50, 5 trials x 10 commands -> written_auto/results_possible_t5c10_s50_vox
+=== pre-flight: 0 / 12 recognised (2026-11-25 17:47:06)
+=== ABORT: audio pre-flight failed (jack on the PC audio output? board free?)

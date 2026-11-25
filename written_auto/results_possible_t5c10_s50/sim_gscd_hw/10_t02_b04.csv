@@ -1,0 +1,11 @@
+step,command,recognized,kws_conf,wav,k,ref_x,ref_y,fovea_x,fovea_y,start_id,start,expected_id,expected,landed_id,verdict,correct,start_inside,prev_locked,locked_end,either,planned_either,rule,impossible,planned_impossible,mode,nearest_id,nearest_px,snap_px,trial_id,linguistic,visual,trial,batch,accuracy
+1,down,down,0.851,aa80f517_nohash_2.wav,1,76.0,0.0,93.0,72.0,0,background,2,object 2 (top-mid),5,WRONG - expected object 2 (top-mid),0,0,1,1,0,0,v2,0,0,random25,5,22.7,15.9,10_t02_b04,1,0,2,4,10.0
+2,up,up,0.914,68dd409e_nohash_0.wav,1,93.0,72.0,78.0,0.0,5,object 5 (bottom-mid),2,object 2 (top-mid),0,WRONG - expected object 2 (top-mid),0,0,1,1,0,0,v2,0,0,random25,2,36.7,15.9,10_t02_b04,1,0,2,4,10.0
+3,down,none,0.729,5f01c798_nohash_0.wav,1,78.0,0.0,78.0,0.0,0,background,2,object 2 (top-mid),0,KWS WRONG - heard none,0,0,1,0,0,0,v2,0,0,random25,2,36.7,15.9,10_t02_b04,1,0,2,4,10.0
+4,down,down,0.949,f2e59fea_nohash_3.wav,1,78.0,0.0,93.0,72.0,0,background,2,object 2 (top-mid),5,WRONG - expected object 2 (top-mid),0,0,0,1,0,0,v2,0,0,random25,5,22.7,15.9,10_t02_b04,1,0,2,4,10.0
+5,right,right,0.878,aa80f517_nohash_2.wav,1,93.0,72.0,172.0,72.0,5,object 5 (bottom-mid),6,object 6 (bottom-right),0,WRONG - expected object 6 (bottom-right),0,0,1,0,0,0,v2,0,0,random25,6,35.7,15.9,10_t02_b04,1,0,2,4,10.0
+6,left,left,0.886,b49caed3_nohash_0.wav,1,172.0,72.0,98.0,73.0,0,background,6,object 6 (bottom-right),5,WRONG - expected object 6 (bottom-right),0,0,0,1,1,1,v2,0,0,random25,5,23.8,15.9,10_t02_b04,1,0,2,4,10.0
+7,up,up,0.812,aa48c94a_nohash_0.wav,1,98.0,73.0,98.0,0.0,5,object 5 (bottom-mid),2,object 2 (top-mid),0,WRONG - expected object 2 (top-mid),0,0,1,0,0,0,v2,0,0,random25,2,37.6,15.9,10_t02_b04,1,0,2,4,10.0
+8,right,right,0.894,4fd1443e_nohash_1.wav,1,98.0,0.0,122.0,2.0,0,background,3,object 3 (top-right),0,FAILED - did not move,0,0,0,1,1,1,v2,0,0,random25,3,40.1,15.9,10_t02_b04,1,0,2,4,10.0
+9,down,down,0.898,f6af2457_nohash_0.wav,1,122.0,2.0,123.0,96.0,0,background,3,object 3 (top-right),6,WRONG - expected object 3 (top-right),0,0,1,1,0,0,v2,0,0,random25,6,20.8,15.9,10_t02_b04,1,0,2,4,10.0
+10,left,left,0.898,e1469561_nohash_2.wav,1,123.0,96.0,93.0,76.0,6,object 6 (bottom-right),5,object 5 (bottom-mid),5,OK,1,0,1,1,0,0,v2,0,0,random25,5,18.9,15.9,10_t02_b04,1,0,2,4,10.0

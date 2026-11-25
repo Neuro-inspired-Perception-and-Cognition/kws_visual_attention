@@ -1,0 +1,11 @@
+step,command,recognized,kws_conf,wav,k,ref_x,ref_y,fovea_x,fovea_y,start_id,start,expected_id,expected,landed_id,verdict,correct,start_inside,prev_locked,locked_end,either,planned_either,rule,impossible,planned_impossible,mode,nearest_id,nearest_px,snap_px,trial_id,linguistic,visual,trial,batch,accuracy
+1,right,down,0.8,893705bb_nohash_1.wav,1,75.0,56.0,71.0,129.0,2,object 2 (cube),3,object 3 (cylinder),0,KWS WRONG - heard down,0,1,1,1,0,0,v2,0,0,random25,2,73.1,11.2,11_t05_b06,1,1,5,6,90.0
+2,up,up,0.894,e5e54cee_nohash_0.wav,1,71.0,129.0,76.0,60.0,0,background,2,object 2 (cube),2,OK,1,0,1,1,0,0,v2,0,0,random25,2,5.0,11.2,11_t05_b06,1,1,5,6,90.0
+3,right,right,0.902,7add4c5f_nohash_0.wav,1,76.0,60.0,131.0,46.0,2,object 2 (cube),3,object 3 (cylinder),3,OK,1,1,1,1,0,0,v2,0,0,random25,3,12.6,11.2,11_t05_b06,1,1,5,6,90.0
+4,left,left,0.91,f428ca69_nohash_1.wav,1,131.0,46.0,77.0,58.0,3,object 3 (cylinder),2,object 2 (cube),2,OK,1,0,1,1,0,0,v2,0,0,random25,2,2.9,11.2,11_t05_b06,1,1,5,6,90.0
+5,right,right,0.941,af405b69_nohash_0.wav,1,77.0,58.0,131.0,48.0,2,object 2 (cube),3,object 3 (cylinder),3,OK,1,1,1,1,0,0,v2,0,0,random25,3,11.0,11.2,11_t05_b06,1,1,5,6,90.0
+6,left,left,0.851,893705bb_nohash_2.wav,1,131.0,48.0,76.0,57.0,3,object 3 (cylinder),2,object 2 (cube),2,OK,1,0,1,1,0,0,v2,0,0,random25,2,3.5,11.2,11_t05_b06,1,1,5,6,90.0
+7,right,right,0.875,b83c1acf_nohash_1.wav,1,76.0,57.0,130.0,47.0,2,object 2 (cube),3,object 3 (cylinder),3,OK,1,1,1,1,0,0,v2,0,0,random25,3,11.2,11.2,11_t05_b06,1,1,5,6,90.0
+8,left,left,0.847,d962e5ac_nohash_1.wav,1,130.0,47.0,77.0,57.0,3,object 3 (cylinder),2,object 2 (cube),2,OK,1,0,1,1,0,0,v2,0,0,random25,2,2.5,11.2,11_t05_b06,1,1,5,6,90.0
+9,left,left,0.863,b49caed3_nohash_0.wav,1,77.0,57.0,25.0,50.0,2,object 2 (cube),1,object 1 (ball),1,OK,1,1,1,1,0,0,v2,0,0,random25,1,11.4,11.2,11_t05_b06,1,1,5,6,90.0
+10,right,right,0.894,b97c9f77_nohash_4.wav,1,25.0,50.0,74.0,57.0,1,object 1 (ball),2,object 2 (cube),2,OK,1,0,1,1,0,0,v2,0,0,random25,2,5.5,11.2,11_t05_b06,1,1,5,6,90.0

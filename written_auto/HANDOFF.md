@@ -123,8 +123,8 @@ or the jack meanwhile.
   `run_written_random25.py`).
 
 ## Open work
-1. Finish / report GSCD-HW with only possible commands for the three inputs (`run_possible_spoken.sh 5 10
-   written_auto/results_possible_t5c10`), then `tables_v2.py` and `tables_rwo.py` on that folder.
+1. Done (2026-11-18): written and GSCD-HW with only possible commands for the three inputs in
+   `results_possible_t5c10/` (README §7; KWS 73–74 %, all rows pass `verify_scoring.py`).
 2. Live speech into a microphone for the real objects (not implemented): the speaker needs the command shown on screen,
    and the KWS reset needs a trigger (push-to-talk, or reset when the command is shown).
 3. Paper caveats: the GRU reset before each word assumes a known word onset; `KWS_UNKNOWN_SUPPRESS` tuned on the test

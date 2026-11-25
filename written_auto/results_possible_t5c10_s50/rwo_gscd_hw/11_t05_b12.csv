@@ -1,0 +1,11 @@
+step,command,recognized,kws_conf,wav,k,ref_x,ref_y,fovea_x,fovea_y,start_id,start,expected_id,expected,landed_id,verdict,correct,start_inside,prev_locked,locked_end,either,planned_either,rule,impossible,planned_impossible,mode,nearest_id,nearest_px,snap_px,trial_id,linguistic,visual,trial,batch,accuracy
+1,right,down,0.855,ca4d5368_nohash_0.wav,1,41.0,77.0,45.0,129.0,3,object 3 (cup),4,object 4 (cube),0,KWS WRONG - heard down,0,1,1,1,0,0,v2,0,0,random25,3,52.9,9.5,11_t05_b12,1,1,5,12,70.0
+2,up,up,0.89,7dc95912_nohash_0.wav,1,45.0,129.0,41.0,77.0,0,background,3,object 3 (cup),3,OK,1,0,1,1,0,0,v2,0,0,random25,3,9.8,9.5,11_t05_b12,1,1,5,12,70.0
+3,right,right,0.843,8769c34c_nohash_0.wav,1,41.0,77.0,103.0,84.0,3,object 3 (cup),4,object 4 (cube),4,OK,1,1,1,1,0,0,v2,0,0,random25,4,4.1,9.5,11_t05_b12,1,1,5,12,70.0
+4,left,left,0.867,8fe67225_nohash_3.wav,1,103.0,84.0,41.0,77.0,4,object 4 (cube),3,object 3 (cup),3,OK,1,1,1,1,0,0,v2,0,0,random25,3,9.8,9.5,11_t05_b12,1,1,5,12,70.0
+5,right,none,0.624,b7e9f841_nohash_0.wav,1,41.0,77.0,41.0,77.0,3,object 3 (cup),4,object 4 (cube),3,KWS WRONG - heard none,0,1,1,0,0,0,v2,0,0,random25,3,9.8,9.5,11_t05_b12,1,1,5,12,70.0
+6,right,up,0.89,ad6a46f1_nohash_1.wav,1,41.0,77.0,47.0,24.0,3,object 3 (cup),4,object 4 (cube),1,KWS WRONG - heard up,0,1,0,1,0,0,v2,0,0,random25,1,14.7,9.5,11_t05_b12,1,1,5,12,70.0
+7,down,down,0.918,82b99576_nohash_0.wav,1,47.0,24.0,42.0,77.0,1,object 1 (ball),3,object 3 (cup),3,OK,1,0,1,1,0,0,v2,0,0,random25,3,8.8,9.5,11_t05_b12,1,1,5,12,70.0
+8,right,right,0.843,8769c34c_nohash_2.wav,1,42.0,77.0,105.0,80.0,3,object 3 (cup),4,object 4 (cube),4,OK,1,1,1,1,0,0,v2,0,0,random25,4,2.9,9.5,11_t05_b12,1,1,5,12,70.0
+9,up,up,0.945,9e2ce5e3_nohash_1.wav,1,105.0,80.0,108.0,21.0,4,object 4 (cube),2,object 2 (cylinder),2,OK,1,1,1,1,0,0,v2,0,0,random25,2,18.2,9.5,11_t05_b12,1,1,5,12,70.0
+10,down,down,0.898,9dc1889e_nohash_1.wav,1,108.0,21.0,105.0,81.0,2,object 2 (cylinder),4,object 4 (cube),4,OK,1,0,1,1,0,0,v2,0,0,random25,4,3.1,9.5,11_t05_b12,1,1,5,12,70.0

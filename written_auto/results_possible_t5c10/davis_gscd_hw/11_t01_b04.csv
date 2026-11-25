@@ -1,0 +1,11 @@
+step,command,recognized,kws_conf,wav,k,ref_x,ref_y,fovea_x,fovea_y,start_id,start,expected_id,expected,landed_id,verdict,correct,start_inside,prev_locked,either,planned_either,rule,impossible,planned_impossible,mode,nearest_id,nearest_px,snap_px,trial_id,linguistic,visual,trial,batch,accuracy
+1,up,up,0.871,beb458a4_nohash_4.wav,1,171.0,108.0,171.0,27.0,6,object 6 (bottom-right),3,object 3 (top-right),3,OK,1,0,1,0,0,v2,0,0,random25,3,25.4,16.4,11_t01_b04,1,1,1,4,50.0
+2,left,unknown,0.827,67961766_nohash_0.wav,1,171.0,27.0,171.0,27.0,3,object 3 (top-right),2,object 2 (top-mid),3,KWS WRONG - heard unknown,0,0,1,0,0,v2,0,0,random25,3,25.4,16.4,11_t01_b04,1,1,1,4,50.0
+3,down,unknown,0.91,9e2ce5e3_nohash_0.wav,1,172.0,25.0,172.0,25.0,0,background,6,object 6 (bottom-right),0,KWS WRONG - heard unknown,0,0,0,0,0,v2,0,0,random25,3,27.0,16.4,11_t01_b04,1,1,1,4,50.0
+4,down,down,0.898,8fe67225_nohash_3.wav,1,171.0,21.0,163.0,123.0,0,background,6,object 6 (bottom-right),0,FAILED - did not move,0,0,0,0,0,v2,0,0,random25,6,30.9,16.4,11_t01_b04,1,1,1,4,50.0
+5,up,up,0.831,837a0f64_nohash_2.wav,1,163.0,123.0,169.0,101.0,0,background,6,object 6 (bottom-right),6,OK,1,0,0,1,1,v2,0,0,random25,6,21.4,16.4,11_t01_b04,1,1,1,4,50.0
+6,left,left,0.898,f2e59fea_nohash_2.wav,1,169.0,101.0,97.0,105.0,6,object 6 (bottom-right),5,object 5 (bottom-mid),5,OK,1,0,1,0,0,v2,0,0,random25,5,12.4,16.4,11_t01_b04,1,1,1,4,50.0
+7,right,right,0.89,d0faf7e4_nohash_5.wav,1,97.0,105.0,163.0,118.0,5,object 5 (bottom-mid),6,object 6 (bottom-right),6,OK,1,0,1,0,0,v2,0,0,random25,6,26.6,16.4,11_t01_b04,1,1,1,4,50.0
+8,up,up,0.867,964e8cfd_nohash_3.wav,1,163.0,118.0,172.0,24.0,6,object 6 (bottom-right),3,object 3 (top-right),0,WRONG - expected object 3 (top-right),0,0,0,1,1,v2,0,0,random25,3,27.5,16.4,11_t01_b04,1,1,1,4,50.0
+9,down,down,0.827,6f689791_nohash_1.wav,1,172.0,24.0,170.0,96.0,0,background,6,object 6 (bottom-right),6,OK,1,0,1,0,0,v2,0,0,random25,6,21.8,16.4,11_t01_b04,1,1,1,4,50.0
+10,left,left,0.859,3b4f8f24_nohash_4.wav,1,170.0,96.0,149.0,102.0,6,object 6 (bottom-right),5,object 5 (bottom-mid),6,FAILED - did not move,0,0,1,0,0,v2,0,0,random25,6,6.2,16.4,11_t01_b04,1,1,1,4,50.0

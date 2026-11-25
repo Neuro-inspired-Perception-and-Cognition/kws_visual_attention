@@ -1,0 +1,11 @@
+step,command,recognized,kws_conf,wav,k,ref_x,ref_y,fovea_x,fovea_y,start_id,start,expected_id,expected,landed_id,verdict,correct,start_inside,prev_locked,locked_end,either,planned_either,rule,impossible,planned_impossible,mode,nearest_id,nearest_px,snap_px,trial_id,linguistic,visual,trial,batch,accuracy
+1,right,right,0.843,jagoda_nohash_2.wav,1,54.0,79.0,131.0,66.0,1,object 1 (cube),2,object 2 (ball),2,OK,1,0,1,1,0,0,v2,0,0,random25,2,10.4,16.2,11_t02_b03,1,1,2,3,90.0
+2,left,left,0.863,marcin_nohash_2.wav,1,131.0,66.0,61.0,56.0,2,object 2 (ball),1,object 1 (cube),1,OK,1,0,1,1,0,0,v2,0,0,random25,1,12.0,16.2,11_t02_b03,1,1,2,3,90.0
+3,right,right,0.835,mateusz_nohash_9.wav,1,61.0,56.0,131.0,65.0,1,object 1 (cube),2,object 2 (ball),2,OK,1,1,1,1,0,0,v2,0,0,random25,2,11.0,16.2,11_t02_b03,1,1,2,3,90.0
+4,left,left,0.827,marcin_nohash_0.wav,1,131.0,65.0,61.0,54.0,2,object 2 (ball),1,object 1 (cube),1,OK,1,0,1,1,0,0,v2,0,0,random25,1,13.9,16.2,11_t02_b03,1,1,2,3,90.0
+5,right,right,0.835,piotr_nohash_15.wav,1,61.0,54.0,131.0,65.0,1,object 1 (cube),2,object 2 (ball),2,OK,1,0,1,1,0,0,v2,0,0,random25,2,11.0,16.2,11_t02_b03,1,1,2,3,90.0
+6,left,unknown,0.827,kamil_nohash_1.wav,1,131.0,65.0,131.0,65.0,2,object 2 (ball),1,object 1 (cube),2,KWS WRONG - heard unknown,0,0,1,0,0,0,v2,0,0,random25,2,11.0,16.2,11_t02_b03,1,1,2,3,90.0
+7,left,left,0.847,kamil_nohash_4.wav,1,131.0,65.0,61.0,54.0,2,object 2 (ball),1,object 1 (cube),1,OK,1,0,0,1,0,0,v2,0,0,random25,1,13.9,16.2,11_t02_b03,1,1,2,3,90.0
+8,right,right,0.875,tobias_nohash_6.wav,1,61.0,54.0,132.0,65.0,1,object 1 (cube),2,object 2 (ball),2,OK,1,0,1,1,0,0,v2,0,0,random25,2,11.8,16.2,11_t02_b03,1,1,2,3,90.0
+9,left,left,0.843,kamil_nohash_8.wav,1,132.0,65.0,60.0,55.0,2,object 2 (ball),1,object 1 (cube),1,OK,1,0,1,1,0,0,v2,0,0,random25,1,13.2,16.2,11_t02_b03,1,1,2,3,90.0
+10,right,right,0.831,piotr_nohash_0.wav,1,60.0,55.0,131.0,65.0,1,object 1 (cube),2,object 2 (ball),2,OK,1,1,1,1,0,0,v2,0,0,random25,2,11.0,16.2,11_t02_b03,1,1,2,3,90.0

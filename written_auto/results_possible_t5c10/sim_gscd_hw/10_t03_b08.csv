@@ -1,0 +1,11 @@
+step,command,recognized,kws_conf,wav,k,ref_x,ref_y,fovea_x,fovea_y,start_id,start,expected_id,expected,landed_id,verdict,correct,start_inside,prev_locked,either,planned_either,rule,impossible,planned_impossible,mode,nearest_id,nearest_px,snap_px,trial_id,linguistic,visual,trial,batch,accuracy
+1,left,left,0.91,2796ac50_nohash_2.wav,1,148.0,0.0,126.0,13.0,0,background,2,object 2 (bottle),0,FAILED - did not move,0,0,1,0,0,v2,0,0,random25,3,28.9,17.4,10_t03_b08,1,0,3,8,20.0
+2,down,left,0.922,f9643d42_nohash_0.wav,1,126.0,13.0,28.0,1.0,0,background,3,object 3 (star),0,KWS WRONG - heard left,0,0,1,0,0,v2,0,0,random25,1,35.3,17.4,10_t03_b08,1,0,3,8,20.0
+3,down,down,0.937,f428ca69_nohash_0.wav,1,28.0,1.0,45.0,34.0,0,background,1,object 1 (apple),1,OK,1,0,1,0,0,v2,0,0,random25,1,16.0,17.4,10_t03_b08,1,0,3,8,20.0
+4,right,unknown,0.796,3659fc1c_nohash_0.wav,1,45.0,34.0,45.0,34.0,1,object 1 (apple),2,object 2 (bottle),1,KWS WRONG - heard unknown,0,0,1,0,0,v2,0,0,random25,1,16.0,17.4,10_t03_b08,1,0,3,8,20.0
+5,down,down,0.918,6f2f57c1_nohash_1.wav,1,44.0,34.0,35.0,127.0,1,object 1 (apple),4,object 4 (heart),0,WRONG - expected object 4 (heart),0,0,0,0,0,v2,0,0,random25,4,33.6,17.4,10_t03_b08,1,0,3,8,20.0
+6,up,up,0.882,85d2ac4b_nohash_0.wav,1,35.0,127.0,54.0,93.0,0,background,4,object 4 (heart),4,OK,1,0,0,1,1,v2,0,0,random25,4,25.2,17.4,10_t03_b08,1,0,3,8,20.0
+7,up,unknown,0.831,43fc47a7_nohash_2.wav,1,54.0,93.0,54.0,93.0,4,object 4 (heart),1,object 1 (apple),4,KWS WRONG - heard unknown,0,0,1,0,0,v2,0,0,random25,4,25.2,17.4,10_t03_b08,1,0,3,8,20.0
+8,up,up,0.8,2d82a556_nohash_0.wav,1,54.0,93.0,60.0,16.0,4,object 4 (heart),1,object 1 (apple),0,WRONG - expected object 1 (apple),0,0,0,0,0,v2,0,0,random25,2,34.0,17.4,10_t03_b08,1,0,3,8,20.0
+9,left,left,0.878,97f4c236_nohash_4.wav,1,60.0,16.0,24.0,0.0,0,background,1,object 1 (apple),0,FAILED - did not move,0,0,0,1,1,v2,0,0,random25,1,36.7,17.4,10_t03_b08,1,0,3,8,20.0
+10,right,right,0.871,a6f2fd71_nohash_3.wav,1,24.0,0.0,61.0,22.0,0,background,2,object 2 (bottle),0,FAILED - did not move,0,0,1,0,0,v2,0,0,random25,2,29.8,17.4,10_t03_b08,1,0,3,8,20.0

@@ -1,0 +1,11 @@
+step,command,recognized,kws_conf,wav,k,ref_x,ref_y,fovea_x,fovea_y,start_id,start,expected_id,expected,landed_id,verdict,correct,start_inside,prev_locked,locked_end,either,planned_either,rule,impossible,planned_impossible,mode,nearest_id,nearest_px,snap_px,trial_id,linguistic,visual,trial,batch,accuracy
+1,right,right,0.886,aa233654_nohash_1.wav,1,43.0,84.0,118.0,75.0,3,object 3 (cup),4,object 4 (cube),4,OK,1,1,1,1,0,0,v2,0,0,random25,4,10.7,9.4,11_t05_b11,1,1,5,11,70.0
+2,up,up,0.894,e41a903b_nohash_3.wav,1,118.0,75.0,114.0,28.0,4,object 4 (cube),2,object 2 (cylinder),2,OK,1,1,1,1,0,0,v2,0,0,random25,2,11.2,9.4,11_t05_b11,1,1,5,11,70.0
+3,down,down,0.929,c22d3f18_nohash_4.wav,1,114.0,28.0,120.0,74.0,2,object 2 (cylinder),4,object 4 (cube),4,OK,1,1,1,1,0,0,v2,0,0,random25,4,12.4,9.4,11_t05_b11,1,1,5,11,70.0
+4,left,left,0.859,9dc1889e_nohash_1.wav,1,120.0,74.0,44.0,84.0,4,object 4 (cube),3,object 3 (cup),3,OK,1,1,1,1,0,0,v2,0,0,random25,3,8.1,9.4,11_t05_b11,1,1,5,11,70.0
+5,right,unknown,0.929,5e3dde6b_nohash_0.wav,1,44.0,84.0,44.0,84.0,3,object 3 (cup),4,object 4 (cube),3,KWS WRONG - heard unknown,0,1,1,0,0,0,v2,0,0,random25,3,8.1,9.4,11_t05_b11,1,1,5,11,70.0
+6,up,unknown,0.851,bb05582b_nohash_3.wav,1,44.0,84.0,44.0,84.0,3,object 3 (cup),1,object 1 (ball),3,KWS WRONG - heard unknown,0,1,0,0,0,0,v2,0,0,random25,3,8.1,9.4,11_t05_b11,1,1,5,11,70.0
+7,right,unknown,0.875,3d86b69a_nohash_2.wav,1,44.0,84.0,44.0,84.0,3,object 3 (cup),4,object 4 (cube),3,KWS WRONG - heard unknown,0,1,0,0,0,0,v2,0,0,random25,3,8.1,9.4,11_t05_b11,1,1,5,11,70.0
+8,right,right,0.882,3efef882_nohash_0.wav,1,44.0,84.0,119.0,75.0,3,object 3 (cup),4,object 4 (cube),4,OK,1,1,0,1,0,0,v2,0,0,random25,4,11.1,9.4,11_t05_b11,1,1,5,11,70.0
+9,left,left,0.859,e0c782d5_nohash_0.wav,1,119.0,75.0,44.0,84.0,4,object 4 (cube),3,object 3 (cup),3,OK,1,1,1,1,0,0,v2,0,0,random25,3,8.1,9.4,11_t05_b11,1,1,5,11,70.0
+10,up,up,0.875,d0faf7e4_nohash_0.wav,1,44.0,84.0,48.0,27.0,3,object 3 (cup),1,object 1 (ball),1,OK,1,1,1,1,0,0,v2,0,0,random25,1,15.9,9.4,11_t05_b11,1,1,5,11,70.0

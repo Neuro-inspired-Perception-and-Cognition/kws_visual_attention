@@ -1,0 +1,34 @@
+scene  9 (4 obj/jitter/no clutter) trial  1: rc=0 9/10 commands correct  (90.0%)
+scene  9 (4 obj/jitter/no clutter) trial  2: rc=0 9/10 commands correct  (90.0%)
+scene  9 (4 obj/jitter/no clutter) trial  3: rc=0 9/10 commands correct  (90.0%)
+scene  9 (4 obj/jitter/no clutter) trial  4: rc=0 10/10 commands correct  (100.0%)
+scene  9 (4 obj/jitter/no clutter) trial  5: rc=0 9/10 commands correct  (90.0%)
+scene 10 (4 obj/jitter/clutter) trial  1: rc=0 10/10 commands correct  (100.0%)
+scene 10 (4 obj/jitter/clutter) trial  2: rc=0 8/10 commands correct  (80.0%)
+scene 10 (4 obj/jitter/clutter) trial  3: rc=0 10/10 commands correct  (100.0%)
+scene 10 (4 obj/jitter/clutter) trial  4: rc=0 9/10 commands correct  (90.0%)
+scene 10 (4 obj/jitter/clutter) trial  5: rc=0 10/10 commands correct  (100.0%)
+scene 11 (4 obj/circular/no clutter) trial  1: rc=0 9/10 commands correct  (90.0%)
+scene 11 (4 obj/circular/no clutter) trial  2: rc=0 8/10 commands correct  (80.0%)
+scene 11 (4 obj/circular/no clutter) trial  3: rc=0 8/10 commands correct  (80.0%)
+scene 11 (4 obj/circular/no clutter) trial  4: rc=0 8/10 commands correct  (80.0%)
+scene 11 (4 obj/circular/no clutter) trial  5: rc=0 8/10 commands correct  (80.0%)
+scene 12 (4 obj/circular/clutter) trial  1: rc=0 10/10 commands correct  (100.0%)
+scene 12 (4 obj/circular/clutter) trial  2: rc=0 9/10 commands correct  (90.0%)
+scene 12 (4 obj/circular/clutter) trial  3: rc=0 6/10 commands correct  (60.0%)
+scene 12 (4 obj/circular/clutter) trial  4: rc=0 9/10 commands correct  (90.0%)
+scene 12 (4 obj/circular/clutter) trial  5: rc=0 8/10 commands correct  (80.0%)
+### Real World Objects, written (rule v2, written_auto/results_impossible_rwo4/p0.5/s2)
+
+| scenario | n | compliance | lock rate | compl. possible | compl. impossible | % impossible |
+|---|---|---|---|---|---|---|
+| 9: 4 obj/jitter/no clutter | 5 |  92.0 ±  4.0 |  70.0 ± 17.9 |  74.3 ± 16.4 | 100.0 ±  0.0 |  60.0 ± 14.1 |
+| 10: 4 obj/jitter/clutter | 5 |  94.0 ±  8.0 |  56.0 ±  8.0 |  88.7 ± 15.7 | 100.0 ±  0.0 |  46.0 ± 10.2 |
+| 11: 4 obj/circular/no clutter | 5 |  82.0 ±  4.0 |  70.0 ± 16.7 |  69.0 ±  6.6 | 100.0 ±  0.0 |  42.0 ±  7.5 |
+| 12: 4 obj/circular/clutter | 5 |  84.0 ± 13.6 |  38.0 ± 27.9 |  63.3 ± 33.6 | 100.0 ±  0.0 |  48.0 ± 19.4 |
+| **4 objects** | 20 |  88.0 ±  9.8 |  58.5 ± 23.1 |  73.8 ± 22.6 | 100.0 ±  0.0 |  49.0 ± 15.1 |
+| **jitter** | 10 |  93.0 ±  6.4 |  63.0 ± 15.5 |  81.5 ± 17.6 | 100.0 ±  0.0 |  53.0 ± 14.2 |
+| **circular** | 10 |  83.0 ± 10.0 |  54.0 ± 28.0 |  66.1 ± 24.4 | 100.0 ±  0.0 |  45.0 ± 15.0 |
+| **no clutter** | 10 |  87.0 ±  6.4 |  70.0 ± 17.3 |  71.6 ± 12.8 | 100.0 ±  0.0 |  51.0 ± 14.5 |
+| **clutter** | 10 |  89.0 ± 12.2 |  47.0 ± 22.4 |  76.0 ± 29.1 | 100.0 ±  0.0 |  47.0 ± 15.5 |
+| **all** | 20 |  88.0 ±  9.8 |  58.5 ± 23.1 |  73.8 ± 22.6 | 100.0 ±  0.0 |  49.0 ± 15.1 |

@@ -1,0 +1,13 @@
+{"ready": true}
+{"label": "none", "conf": 0.624, "peak_conf": 159, "scores": [133, 106, 123, 111, 197], "n_frames": 153, "fifo_words": 612, "cfg_s": 0.0, "start_delay_s": null, "since_cfg_s": 0.004, "valid_cnt": [0, 152], "latency_s": 1.552}
+{"label": "none", "conf": 0.569, "peak_conf": 145, "scores": [138, 106, 122, 102, 201], "n_frames": 150, "fifo_words": 600, "cfg_s": 0.0, "start_delay_s": null, "since_cfg_s": 1.556, "valid_cnt": [0, 149], "latency_s": 1.516}
+{"label": "none", "conf": 0.545, "peak_conf": 139, "scores": [139, 104, 122, 97, 205], "n_frames": 150, "fifo_words": 600, "cfg_s": 0.0, "start_delay_s": null, "since_cfg_s": 3.071, "valid_cnt": [0, 149], "latency_s": 1.516}
+{"label": "none", "conf": 0.557, "peak_conf": 142, "scores": [139, 105, 120, 101, 203], "n_frames": 150, "fifo_words": 600, "cfg_s": 0.0, "start_delay_s": null, "since_cfg_s": 4.588, "valid_cnt": [0, 149], "latency_s": 1.516}
+{"label": "none", "conf": 0.533, "peak_conf": 136, "scores": [131, 112, 120, 95, 207], "n_frames": 150, "fifo_words": 600, "cfg_s": 0.0, "start_delay_s": null, "since_cfg_s": 6.104, "valid_cnt": [0, 149], "latency_s": 1.517}
+{"label": "none", "conf": 0.612, "peak_conf": 156, "scores": [149, 97, 120, 105, 200], "n_frames": 150, "fifo_words": 600, "cfg_s": 0.0, "start_delay_s": null, "since_cfg_s": 7.621, "valid_cnt": [0, 149], "latency_s": 1.517}
+{"label": "none", "conf": 0.58, "peak_conf": 148, "scores": [139, 108, 120, 103, 201], "n_frames": 150, "fifo_words": 600, "cfg_s": 0.0, "start_delay_s": null, "since_cfg_s": 9.138, "valid_cnt": [0, 149], "latency_s": 1.518}
+{"label": "none", "conf": 0.565, "peak_conf": 144, "scores": [139, 114, 120, 106, 196], "n_frames": 150, "fifo_words": 600, "cfg_s": 0.0, "start_delay_s": null, "since_cfg_s": 10.656, "valid_cnt": [0, 149], "latency_s": 1.518}
+{"label": "none", "conf": 0.596, "peak_conf": 152, "scores": [140, 101, 120, 106, 202], "n_frames": 150, "fifo_words": 600, "cfg_s": 0.0, "start_delay_s": null, "since_cfg_s": 12.175, "valid_cnt": [0, 149], "latency_s": 1.518}
+{"label": "none", "conf": 0.576, "peak_conf": 147, "scores": [131, 115, 119, 100, 203], "n_frames": 150, "fifo_words": 600, "cfg_s": 0.0, "start_delay_s": null, "since_cfg_s": 13.693, "valid_cnt": [0, 149], "latency_s": 1.518}
+{"label": "none", "conf": 0.627, "peak_conf": 160, "scores": [137, 99, 123, 103, 203], "n_frames": 150, "fifo_words": 600, "cfg_s": 0.0, "start_delay_s": null, "since_cfg_s": 15.211, "valid_cnt": [0, 149], "latency_s": 1.519}
+{"label": "none", "conf": 0.612, "peak_conf": 156, "scores": [147, 102, 122, 105, 197], "n_frames": 150, "fifo_words": 600, "cfg_s": 0.0, "start_delay_s": null, "since_cfg_s": 16.73, "valid_cnt": [0, 149], "latency_s": 1.519}

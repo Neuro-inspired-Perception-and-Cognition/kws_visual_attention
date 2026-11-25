@@ -1,0 +1,11 @@
+step,window,intended,recognized,kws_conf,wav,peak_conf,scores,latency_s
+1,38,left,left,0.91,/home/pwz/Music/NAS/gsc_v2/left/db24628d_nohash_2.wav,232,"[48, 76, 226, 122, 181]",1.52
+2,66,down,down,0.906,/home/pwz/Music/NAS/gsc_v2/down/840c366d_nohash_0.wav,231,"[47, 231, 77, 89, 186]",1.52
+3,96,down,down,0.894,/home/pwz/Music/NAS/gsc_v2/down/e49428d9_nohash_3.wav,228,"[38, 197, 88, 103, 195]",1.52
+4,121,left,left,0.878,/home/pwz/Music/NAS/gsc_v2/left/e1469561_nohash_0.wav,224,"[65, 81, 219, 125, 177]",1.518
+5,145,right,unknown,0.886,/home/pwz/Music/NAS/gsc_v2/right/fb7eb481_nohash_2.wav,226,"[56, 103, 104, 148, 203]",1.52
+6,188,up,up,0.8,/home/pwz/Music/NAS/gsc_v2/up/1fe4c891_nohash_0.wav,204,"[151, 114, 107, 126, 181]",1.521
+7,217,right,right,0.839,/home/pwz/Music/NAS/gsc_v2/right/dc75148d_nohash_0.wav,214,"[95, 108, 78, 157, 192]",1.545
+8,246,up,up,0.886,/home/pwz/Music/NAS/gsc_v2/up/4c841771_nohash_4.wav,226,"[223, 88, 118, 90, 172]",1.545
+9,273,left,left,0.875,/home/pwz/Music/NAS/gsc_v2/left/b49caed3_nohash_1.wav,223,"[82, 76, 178, 117, 193]",1.521
+10,301,down,down,0.898,/home/pwz/Music/NAS/gsc_v2/down/b83c1acf_nohash_4.wav,229,"[58, 224, 68, 89, 192]",1.546

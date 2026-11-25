@@ -16,6 +16,9 @@ scoring. With it, the same script runs one trial headless and reproducibly:
                        Opal Kelly env); the RECOGNISED word is applied like a typed one (even a wrong direction);
                        unknown / no detection = the fovea is not moved. The KWS pipeline is reset before every
                        utterance.
+                       VA_SPEECH=live: no wav -- the drawn word is SHOWN in the live window ("SAY: LEFT") and the
+                       KWS listens for VA_LISTEN_S seconds (default 2.5) to a person speaking into a microphone on
+                       the board's audio input (written_auto/run_rwo_live_speech.py).
   * scoring         -- rule 1: an impossible command (no object that way) is compliant if attention did not jump to
                        another object; rule 2 (VA_RULE=v2, default): when the last command that moved the fovea ended
                        without a lock, landing on the start object (if it lies in the commanded direction) or on
@@ -37,6 +40,7 @@ import os
 import random
 import subprocess
 import threading
+import time
 
 import numpy as np
 
@@ -176,8 +180,11 @@ class Commander:
         self.cmds = ([c.strip() for c in os.environ.get("VA_CMDS", "").split(",") if c.strip()]
                      if self.mode == "list" else [None] * n)
         # separate seeded streams, drawn in a fixed order -> reproducible trials
-        self.rng = random.Random(f"react-{batch}-{trial}")
-        self.rng_cmd = random.Random(f"cmd-{batch}-{trial}")
+        # VA_SEED_SALT: extra text appended to every seed -> another, still reproducible draw (default "": the
+        # seeds of all stored results)
+        self.salt = os.environ.get("VA_SEED_SALT", "")
+        self.rng = random.Random(f"react-{batch}-{trial}{self.salt}")
+        self.rng_cmd = random.Random(f"cmd-{batch}-{trial}{self.salt}")
         self.init = int(os.environ.get("VA_INIT", 10))
         self.timeout = int(os.environ.get("VA_TIMEOUT", 30))
         # reaction after a lock, in 100 ms windows (VA_REACT="min,max"; default 3,8 = 0.3-0.8 s)
@@ -187,6 +194,11 @@ class Commander:
         self.meta_active = None
         self.kws_log = []
         self.kws = {"busy": False, "result": None}
+        # live speech (VA_SPEECH=live): the person reads the word from the window and says it
+        self.live = spoken and os.environ.get("VA_SPEECH", "gscd") == "live"
+        self.listen_s = float(os.environ.get("VA_LISTEN_S", 2.5))
+        self.ui = {"say": None, "heard": None, "n_ok": 0, "n": 0}
+        self.banner = os.environ.get("VA_BANNER", f"scene {batch}  trial {trial}")
         if spoken:
             self._start_kws(batch, trial)
 
@@ -196,9 +208,9 @@ class Commander:
         test = os.environ.get("VA_GSCD_TEST", "/media/pwz/KINGSTON/NAS-KWS/datasets-spike/gsc_v2_voice_spike/testing_list.txt")
         ok_py = os.environ.get("VA_OK_PYTHON", "/home/pwz/Repo/OK-FINAL/NAS-GNN-KWS/SW/ok/ok-venv/bin/python")
         self.audio = audio
-        self.rng_wav = random.Random(f"gscd-{batch}-{trial}")
+        self.rng_wav = random.Random(f"gscd-{batch}-{trial}{self.salt}")
         self.test_by = {}
-        for line in open(test):
+        for line in ([] if self.live else open(test)):
             line = line.strip()
             if line:
                 self.test_by.setdefault(line.split("/")[0], []).append(line)
@@ -208,8 +220,13 @@ class Commander:
             raise RuntimeError("KWS server did not start")
 
     def _kws_worker(self, intended, wav):
-        self.srv.stdin.write(json.dumps({"wav": wav}) + "\n"); self.srv.stdin.flush()
-        self.kws["result"] = (intended, wav, json.loads(self.srv.stdout.readline()))
+        req = {"listen": self.listen_s, "t_sent": time.time(), "ack": True} if self.live else {"wav": wav}
+        self.srv.stdin.write(json.dumps(req) + "\n"); self.srv.stdin.flush()
+        res = json.loads(self.srv.stdout.readline())
+        if self.live and res.get("listening"):     # capture open -> show the word now, then wait for the result
+            self.ui["say"] = intended
+            res = json.loads(self.srv.stdout.readline())
+        self.kws["result"] = (intended, wav, res)
 
     # ---- called once per window from the main loop, after the attended point is known ----
     def feed(self, win, is_locked, fixated, ref, target_fn, start_fn=None):
@@ -225,8 +242,12 @@ class Commander:
             if self.planned:
                 self.planned[-1]["kws_ok"] = meta["recognized"] == intended
                 self.planned[-1]["moved"] = meta["recognized"] in self.dirs
+            if self.live:
+                self.ui.update(say=None, heard=(intended, meta["recognized"]),
+                               n_ok=self.ui["n_ok"] + (meta["recognized"] == intended), n=self.ui["n"] + 1)
             self.kws_log.append({"step": a["i"], "window": win, **meta,
-                                 **{k: res.get(k) for k in ("peak_conf", "scores", "latency_s")}})
+                                 **{k: res.get(k) for k in ("peak_conf", "scores", "latency_s", "n_frames", "fifo_words",
+                                                      "valid_cnt", "cfg_s", "start_delay_s", "since_cfg_s")}})
             if meta["recognized"] in self.dirs:
                 self.q.put({"type": "word", "word": meta["recognized"],
                             "conf": max(meta["kws_conf"], self.threshold), "meta": meta})
@@ -273,13 +294,37 @@ class Commander:
         self.planned.append({"cmd": c, "planned_impossible": int(c in imp), "n_possible": len(poss),
                              "prev_locked": prev_locked, "either": either, "start": start})
         if self.spoken:
-            wav = os.path.join(self.audio, self.rng_wav.choice(self.test_by[c]))
+            wav = "live" if self.live else os.path.join(self.audio, self.rng_wav.choice(self.test_by[c]))
+            if self.live:   # the word is shown only once the board listens (_kws_worker)
+                self.ui.update(say=None, heard=None)
             self.kws["busy"] = True
             threading.Thread(target=self._kws_worker, args=(c, wav), daemon=True).start()
             a["i"] += 1
         else:
             self.q.put(c)
             a["i"] += 1; a["issued_at"] = win; a["lock_at"] = None
+
+    # ---- live speech: the frame shown in the window, with the word to say ----
+    def overlay(self, frame):
+        """Live speech: the attention frame enlarged, with a banner below: the word to say while the KWS listens,
+        else the last word heard. Other runs: the frame unchanged."""
+        if not self.live:
+            return frame
+        import cv2
+        big = cv2.resize(frame, (frame.shape[1] * 3, frame.shape[0] * 3), interpolation=cv2.INTER_NEAREST)
+        bar = np.zeros((170, big.shape[1], 3), np.uint8)
+        u, font = self.ui, cv2.FONT_HERSHEY_SIMPLEX
+        cv2.putText(bar, f"{self.banner}   command {self.st['i']}/{len(self.cmds)}   "
+                    f"KWS {u['n_ok']}/{u['n']}", (12, 30), font, 0.8, (200, 200, 200), 2)
+        if u["say"]:
+            cv2.putText(bar, f"SAY:  {u['say'].upper()}", (12, 120), font, 2.6, (0, 0, 255), 6)
+        elif u["heard"]:
+            want, got = u["heard"]
+            cv2.putText(bar, f"heard: {got}" + ("   OK" if got == want else f"   (wanted {want})"), (12, 110),
+                        font, 1.4, (0, 200, 0) if got == want else (0, 160, 255), 3)
+        else:
+            cv2.putText(bar, "get ready ...", (12, 110), font, 1.4, (200, 200, 200), 3)
+        return np.vstack([big, bar])
 
     # ---- logging helpers used by close_command() / drain_commands() / write_results() ----
     def set_meta(self, meta):

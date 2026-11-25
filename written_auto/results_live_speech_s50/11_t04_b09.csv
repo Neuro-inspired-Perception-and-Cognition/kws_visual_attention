@@ -1,0 +1,11 @@
+step,command,recognized,kws_conf,wav,k,ref_x,ref_y,fovea_x,fovea_y,start_id,start,expected_id,expected,landed_id,verdict,correct,start_inside,prev_locked,locked_end,either,planned_either,rule,impossible,planned_impossible,mode,nearest_id,nearest_px,snap_px,trial_id,linguistic,visual,trial,batch,accuracy
+1,right,right,0.906,live,1,43.0,85.0,118.0,100.0,3,object 3 (cup),4,object 4 (cube),4,OK,1,1,1,1,0,0,v2,0,0,random25,4,15.6,9.4,11_t04_b09,1,1,4,9,80.0
+2,up,up,0.851,live,1,118.0,100.0,115.0,33.0,4,object 4 (cube),2,object 2 (cylinder),2,OK,1,0,1,1,0,0,v2,0,0,random25,2,5.7,9.4,11_t04_b09,1,1,4,9,80.0
+3,down,down,0.875,live,1,115.0,33.0,119.0,100.0,2,object 2 (cylinder),4,object 4 (cube),4,OK,1,1,1,1,0,0,v2,0,0,random25,4,15.9,9.4,11_t04_b09,1,1,4,9,80.0
+4,left,left,0.945,live,1,119.0,100.0,44.0,85.0,4,object 4 (cube),3,object 3 (cup),3,OK,1,0,1,1,0,0,v2,0,0,random25,3,7.9,9.4,11_t04_b09,1,1,4,9,80.0
+5,right,right,0.925,live,1,44.0,85.0,118.0,100.0,3,object 3 (cup),4,object 4 (cube),4,OK,1,1,1,1,0,0,v2,0,0,random25,4,15.6,9.4,11_t04_b09,1,1,4,9,80.0
+6,up,up,0.878,live,1,118.0,100.0,116.0,42.0,4,object 4 (cube),2,object 2 (cylinder),2,OK,1,0,1,1,0,0,v2,0,0,random25,2,4.0,9.4,11_t04_b09,1,1,4,9,80.0
+7,down,left,0.886,live,1,116.0,42.0,48.0,28.0,2,object 2 (cylinder),4,object 4 (cube),1,KWS WRONG - heard left,0,1,1,1,0,0,v2,0,0,random25,1,14.4,9.4,11_t04_b09,1,1,4,9,80.0
+8,right,right,0.886,live,1,48.0,28.0,115.0,27.0,1,object 1 (ball),2,object 2 (cylinder),2,OK,1,0,1,1,0,0,v2,0,0,random25,2,11.7,9.4,11_t04_b09,1,1,4,9,80.0
+9,down,down,0.878,live,1,115.0,27.0,120.0,74.0,2,object 2 (cylinder),4,object 4 (cube),4,OK,1,1,1,1,0,0,v2,0,0,random25,4,12.0,9.4,11_t04_b09,1,1,4,9,80.0
+10,up,right,0.867,live,1,120.0,74.0,130.0,91.0,4,object 4 (cube),2,object 2 (cylinder),4,KWS WRONG - heard right,0,1,1,1,0,0,v2,0,0,random25,4,16.6,9.4,11_t04_b09,1,1,4,9,80.0

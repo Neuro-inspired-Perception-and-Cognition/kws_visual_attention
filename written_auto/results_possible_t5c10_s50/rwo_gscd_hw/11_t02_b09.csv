@@ -1,0 +1,11 @@
+step,command,recognized,kws_conf,wav,k,ref_x,ref_y,fovea_x,fovea_y,start_id,start,expected_id,expected,landed_id,verdict,correct,start_inside,prev_locked,locked_end,either,planned_either,rule,impossible,planned_impossible,mode,nearest_id,nearest_px,snap_px,trial_id,linguistic,visual,trial,batch,accuracy
+1,up,up,0.882,44715c1c_nohash_0.wav,1,42.0,85.0,47.0,28.0,3,object 3 (cup),1,object 1 (ball),1,OK,1,1,1,1,0,0,v2,0,0,random25,1,15.0,9.4,11_t02_b09,1,1,2,9,50.0
+2,right,right,0.941,3f170018_nohash_0.wav,1,47.0,28.0,114.0,29.0,1,object 1 (ball),2,object 2 (cylinder),2,OK,1,0,1,1,0,0,v2,0,0,random25,2,9.6,9.4,11_t02_b09,1,1,2,9,50.0
+3,down,down,0.925,189cbabe_nohash_1.wav,1,114.0,29.0,119.0,75.0,2,object 2 (cylinder),4,object 4 (cube),4,OK,1,1,1,1,0,0,v2,0,0,random25,4,10.7,9.4,11_t02_b09,1,1,2,9,50.0
+4,left,down,0.867,3b4f8f24_nohash_2.wav,1,119.0,75.0,120.0,101.0,4,object 4 (cube),3,object 3 (cup),4,KWS WRONG - heard down,0,1,1,1,0,0,v2,0,0,random25,4,17.1,9.4,11_t02_b09,1,1,2,9,50.0
+5,up,up,0.851,18f8afd5_nohash_2.wav,1,120.0,101.0,118.0,75.0,4,object 4 (cube),2,object 2 (cylinder),4,FAILED - did not move,0,0,1,1,0,0,v2,0,0,random25,4,10.3,9.4,11_t02_b09,1,1,2,9,50.0
+6,up,up,0.867,964e8cfd_nohash_2.wav,1,118.0,75.0,115.0,29.0,4,object 4 (cube),2,object 2 (cylinder),2,OK,1,1,1,1,0,0,v2,0,0,random25,2,9.7,9.4,11_t02_b09,1,1,2,9,50.0
+7,down,unknown,0.835,6f689791_nohash_0.wav,1,115.0,29.0,115.0,29.0,2,object 2 (cylinder),4,object 4 (cube),2,KWS WRONG - heard unknown,0,1,1,0,0,0,v2,0,0,random25,2,9.7,9.4,11_t02_b09,1,1,2,9,50.0
+8,left,left,0.886,a60a09cf_nohash_0.wav,1,115.0,29.0,49.0,27.0,2,object 2 (cylinder),1,object 1 (ball),1,OK,1,1,0,1,0,0,v2,0,0,random25,1,14.8,9.4,11_t02_b09,1,1,2,9,50.0
+9,right,left,0.831,37dca74f_nohash_0.wav,1,49.0,27.0,44.0,26.0,1,object 1 (ball),2,object 2 (cylinder),0,KWS WRONG - heard left,0,0,1,1,0,0,v2,0,0,random25,1,18.4,9.4,11_t02_b09,1,1,2,9,50.0
+10,down,down,0.906,7257420c_nohash_0.wav,1,44.0,26.0,42.0,84.0,0,background,1,object 1 (ball),3,WRONG - expected object 1 (ball),0,0,1,1,0,0,v2,0,0,random25,3,9.9,9.4,11_t02_b09,1,1,2,9,50.0

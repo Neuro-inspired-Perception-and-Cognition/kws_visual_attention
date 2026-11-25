@@ -106,6 +106,14 @@ Two caveats, measured with `p = 0.25` (folders `results_v2/`, `results_rwo/writt
 * they leave the fovea at the image border or beside an object, which makes the *next* command harder (no clutter:
   most failures came right after an impossible command), so possible-only runs are better there.
 
+Measured on the real 4-object scenes (9-12, written, 10 trials per scene, p = 0 / 0.25 / 0.5 / 0.75;
+`run_impossible_rwo4.sh`, `tables_impossible.py`, `results_impossible_rwo4/`): impossible commands are 100 % compliant
+under rule 1 at every p, so the overall compliance stays ~86-90 % while the compliance for possible commands falls
+(no clutter 96.5 -> 89 -> 76 -> 58 %, clutter 77 -> 71 -> 63 -> 57 %); a possible command right after an impossible one
+succeeds far less often (no clutter 95 vs 72 %, clutter 79 vs 48 % at p = 0.25). With clutter, 25-39 % of the impossible
+commands end with a lock on the background (strict compliance 62-70 %, no clutter ~98 %). The CSV column `locked_end`
+(lock state when the command ended) gives the strict rule.
+
 Rule 1 does not count a lock on a background distractor as an error; with clutter on the real objects 36–63 % of the
 impossible commands end that way. A strict variant (a lock on anything but the start object = error) would measure the
 false-lock rate; it is not implemented.
@@ -138,7 +146,7 @@ From the repo root (`~/Repo/kws_visual_attention`):
 written_auto/run_possible_written.sh 5 10 written_auto/results_possible_t5c10   # written, all three inputs (~10 min)
 written_auto/run_possible_spoken.sh  5 10 written_auto/results_possible_t5c10   # GSCD-HW, all three (~2.5 h, board + jack)
 python3 written_auto/tables_v2.py  written_auto/results_possible_t5c10          # synthetic + monitor tables
-python3 written_auto/tables_rwo.py written_auto/results_possible_t5c10/rwo_written   # real objects, per scene
+python3 written_auto/tables_rwo.py written_auto/results_possible_t5c10/rwo_written   # real objects, per scene (also rwo_gscd_hw)
 ```
 
 The scripts take `TRIALS NCMDS OUT_DIR` and export `VA_RULE=v2 VA_KWS_WRONG=all` (and `KWS_UNKNOWN_SUPPRESS=35`).
@@ -160,8 +168,29 @@ venv/bin/python written_auto/show_trial.py real 12 1 --compare written_auto/resu
 # SET = sim | monitor | real, then scene and trial; --p-impossible / --ncmds as in the runners
 ```
 
-Other variables of `auto_experiment.py`: `VA_INIT` (windows before the first command), `VA_TIMEOUT` (30),
-`VA_REACT` (`3,8` windows after a lock), `VA_NOISE_US` (camera noise filter, 500; 0 = off), `VA_GUI`, `VA_RECORD`.
+**Live speech (real objects only).** A person says the commands into a microphone plugged into the board's audio input
+(in place of the jack from the PC). Same protocol, seeds and scoring as the GSCD-HW runs (possible commands only, 5 trials
+× 10 commands, rule v2, KWS errors = not compliant), `KWS_UNKNOWN_SUPPRESS=50`. The live window shows the attention map
+with a banner: when a command is due, the word to say appears in red (`SAY: LEFT`) and the KWS listens for 2.5 s
+(`--listen`); then the word heard is shown (green OK / orange wrong). Each trial starts after Enter in the terminal;
+`q` in the window aborts it (moved to `incomplete/`, not in the tables). Trials already recorded are skipped (`--redo`).
+By default the FPGA is re-programmed right before every word (~0.9 s; the word appears once the capture is open): the
+wire-0x00 reset clears the control logic but NOT the GRU hidden state (`h_old` in `gru_head_ok.sv`) nor the graph
+feature BRAM (`get_feature.sv`). `--no-reconfig`: programmed once per trial, only the wire-0x00 reset between words
+(as the GSCD runs; words drifted to "down" after ~7 words).
+
+```bash
+venv/bin/python written_auto/run_rwo_live_speech.py --mic-test   # Enter = listen once, prints what the KWS heard
+venv/bin/python written_auto/run_rwo_live_speech.py 7            # scenario 7 (1-12), trials 1-5, then the tables
+venv/bin/python written_auto/run_rwo_live_speech.py 7 --trials 4 # only trial 4
+venv/bin/python written_auto/run_rwo_live_speech.py --report     # tables of everything recorded so far
+```
+
+Results: `written_auto/results_live_speech_s50/11_tTT_bBB.csv` (+ `_kws.csv`, logs), tables with `tables_rwo.py`.
+
+Other variables of `auto_experiment.py`: `VA_SPEECH` (`live` = the word is shown and the KWS listens `VA_LISTEN_S`
+seconds instead of playing a wav), `VA_INIT` (windows before the first command), `VA_TIMEOUT` (30),
+`VA_REACT` (`3,8` windows after a lock), `VA_SEED_SALT` (text appended to every seed for an independent, still reproducible draw; results in `results_possible_t5c10_seed2/rwo_written` use `-s2`), `VA_NOISE_US` (camera noise filter, 500; 0 = off), `VA_GUI`, `VA_RECORD`.
 
 The first monitor run builds the noise-filtered event caches in `written_auto/davis_cache/` (175 MB, not in git).
 Parallel jobs must not build the same cache: run `--trials 1 --jobs 1` first if it is missing.
@@ -196,10 +225,27 @@ Written commands:
 | | 4 objects, clutter | 10 | 72.0 ± 23.2 | 80.0 ± 16.7 |
 
 Real objects per scene: 100 % in all 2- and 3-object scenes; scene 9: 94.0 ± 4.9, 10: 68.0 ± 27.1, 11: 100.0 ± 0.0,
-12: 76.0 ± 17.4. Full tables: `results_possible_t5c10/tables_*.md`.
+12: 76.0 ± 17.4.
 
-GSCD-HW: see `results_possible_t5c10/` (tables as above; spoken tables also give KWS accuracy and compliance split by
-the KWS outcome: heard correctly / not recognised / wrong direction).
+GSCD-HW (spoken) commands:
+
+| Input | group | trials | compliance | lock rate | KWS acc | compliance, KWS heard correctly (steps) |
+|---|---|---|---|---|---|---|
+| Synthetic | no clutter | 25 | 72.4 ± 11.1 | 98.8 ± 4.3 | 72.8 ± 11.8 | 99.5 % (182) |
+| | clutter | 25 | 15.6 ± 13.0 | 40.8 ± 17.2 | 74.0 ± 13.6 | 21.1 % (185) |
+| Monitor | no clutter | 25 | 77.6 ± 11.4 | 99.6 ± 2.0 | 79.6 ± 11.1 | 97.5 % (199) |
+| | clutter | 25 | 42.4 ± 22.0 | 73.2 ± 24.4 | 68.0 ± 15.7 | 62.4 % (170) |
+| Real objects | no clutter | 30 | 69.7 ± 13.8 | 99.0 ± 4.0 | 71.3 ± 12.6 | 97.7 % (214) |
+| | clutter | 30 | 67.3 ± 14.8 | 90.0 ± 12.1 | 74.3 ± 12.0 | 90.6 % (223) |
+| | 4 objects, no clutter | 10 | 72.0 ± 14.0 | 98.0 ± 6.0 | 75.0 ± 12.0 | 96.0 % (75) |
+| | 4 objects, clutter | 10 | 64.0 ± 13.6 | 84.0 ± 13.6 | 79.0 ± 11.4 | 81.0 % (79) |
+
+Real objects per scene (compliance): 66.0, 68.0, 68.0, 70.0 (2 objects), 64.0, 72.0, 76.0, 66.0 (3 objects), 78.0,
+58.0, 66.0, 70.0 (4 objects; scenes 1–12). A command the KWS did not recognise correctly is never compliant (rule 3),
+so the spoken compliance is roughly KWS accuracy × the written compliance: the steps the KWS heard correctly score
+like the written commands. KWS errors are mostly `unknown` / none. 1, 7 and 5 commands (synthetic, monitor, real) were
+impossible at scoring although drawn as possible: the fovea moved during the ~2 s between drawing a spoken command and
+applying it. Tables: `results_possible_t5c10/tables_sim_davis.md`, `tables_rwo_written.md`, `tables_rwo_gscd_hw.md`.
 
 Why clutter hurts much more on the monitor than on the real objects: the hatch texture lies right next to the objects
 (object event density only 2.4–4 × the background within ~12 px), while the real clutter is at the image border
@@ -212,12 +258,13 @@ border past a small object (the ball in scenes 10 and 12).
 |---|---|
 | `../kws_mod_live_words_new_exp.py` | the original experiment script, with commented `CHANGED` hooks for automated runs |
 | `../auto_experiment.py` | automated runs: command generator, spoken commands through the KWS server, scoring rules, camera processing |
-| `../kws/gscd_hw_server.py` | KWS-on-FPGA server (Opal Kelly env): reset -> arm -> play wav -> read frames -> peak-confidence decision (`KWS_CONF_THR` 200, `KWS_UNKNOWN_SUPPRESS` 25 by default, 35 in the runs, `KWS_CAPTURE_S` 1.5) |
+| `../kws/gscd_hw_server.py` | KWS-on-FPGA server (Opal Kelly env): reset -> arm -> play wav (or `{"listen": s}`: only capture, live speech) -> read frames -> peak-confidence decision (`KWS_CONF_THR` 200, `KWS_UNKNOWN_SUPPRESS` 25 by default, 35 in the runs, `KWS_CAPTURE_S` 1.5) |
 | `batches.py` | synthetic / monitor batch -> `.npy`, mask, object names |
 | `run_written_random25.py`, `run_gscd_hw_random25.py`, `run_davis_written_random25.py`, `run_davis_gscd_hw_random25.py`, `run_rwo_random25.py` | runners |
 | `run_possible_written.sh`, `run_possible_spoken.sh` | all three inputs, only possible commands |
 | `tables_v2.py`, `tables_rwo.py` | result tables (synthetic + monitor; real objects per scene / factor) |
 | `show_trial.py` | one trial with the live window |
+| `run_rwo_live_speech.py` | real objects with live speech (microphone on the board), word to say shown in the window |
 | `verify_scoring.py` | independent re-implementation of the scoring, checks every stored row |
 | `davis_ground_truth.py` | ground-truth masks for the monitor recordings |
 | `HANDOFF.md` | history, earlier protocols (random25 with impossible commands) and their result folders, traps |
@@ -228,6 +275,6 @@ border past a small object (the ball in scenes 10 and 12).
   overridden from the environment in automated runs; `r0 = 7` for the camera; headless flags; `AX.Commander` instead of
   the stdin thread; camera noise filter, sensor grid and raw event counts; logging of intended / recognised words;
   scoring in `write_results()` (`AX.score_step`) with per-step flag columns; camera fixation gate; `commander.feed(...)`
-  once per window; drawing only when `SHOW`, real-time pacing of spoken runs, KWS server shutdown. Everything a manual
+  once per window; drawing only when `SHOW` (live speech: `commander.overlay` adds the word to say), real-time pacing of spoken runs, KWS server shutdown. Everything a manual
   session does is untouched.
 * New: `auto_experiment.py`, `kws/gscd_hw_server.py`, this folder, `stimuli/ground_truth_masks/davis_*` and `rwo_*`.

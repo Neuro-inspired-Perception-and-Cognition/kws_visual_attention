@@ -1,0 +1,11 @@
+step,command,recognized,kws_conf,wav,k,ref_x,ref_y,fovea_x,fovea_y,start_id,start,expected_id,expected,landed_id,verdict,correct,start_inside,prev_locked,locked_end,either,planned_either,rule,impossible,planned_impossible,mode,nearest_id,nearest_px,snap_px,trial_id,linguistic,visual,trial,batch,accuracy
+1,left,unknown,0.851,cfde27ba_nohash_0.wav,1,157.0,0.0,157.0,0.0,0,background,3,object 3 (star),0,KWS WRONG - heard unknown,0,0,1,0,0,0,v2,0,0,random25,3,34.5,11.8,10_t03_b10,1,0,3,10,20.0
+2,left,left,0.859,8769c34c_nohash_2.wav,1,158.0,0.0,132.0,15.0,0,background,3,object 3 (star),3,OK,1,0,0,1,0,0,v2,0,0,random25,3,6.3,11.8,10_t03_b10,1,0,3,10,20.0
+3,left,left,0.898,4c6167ca_nohash_3.wav,1,132.0,15.0,53.0,31.0,3,object 3 (star),2,object 2 (bottle),1,WRONG - expected object 2 (bottle),0,0,1,1,0,0,v2,0,0,random25,1,13.7,11.8,10_t03_b10,1,0,3,10,20.0
+4,right,left,0.863,3df9a3d4_nohash_0.wav,1,53.0,31.0,35.0,32.0,1,object 1 (apple),2,object 2 (bottle),1,KWS WRONG - heard left,0,0,1,1,0,0,v2,0,0,random25,1,12.8,11.8,10_t03_b10,1,0,3,10,20.0
+5,right,right,0.867,a2473d62_nohash_0.wav,1,35.0,32.0,55.0,31.0,1,object 1 (apple),2,object 2 (bottle),1,FAILED - did not move,0,0,1,1,0,0,v2,0,0,random25,1,15.3,11.8,10_t03_b10,1,0,3,10,20.0
+6,down,left,0.918,f9643d42_nohash_0.wav,1,55.0,31.0,36.0,33.0,1,object 1 (apple),4,object 4 (heart),1,KWS WRONG - heard left,0,0,1,1,0,0,v2,0,0,random25,1,13.1,11.8,10_t03_b10,1,0,3,10,20.0
+7,right,right,0.859,0cb74144_nohash_2.wav,1,36.0,33.0,55.0,31.0,1,object 1 (apple),2,object 2 (bottle),1,FAILED - did not move,0,0,1,1,0,0,v2,0,0,random25,1,15.3,11.8,10_t03_b10,1,0,3,10,20.0
+8,down,unknown,0.792,f17d21b5_nohash_0.wav,1,55.0,31.0,55.0,31.0,1,object 1 (apple),4,object 4 (heart),1,KWS WRONG - heard unknown,0,0,1,0,0,0,v2,0,0,random25,1,15.3,11.8,10_t03_b10,1,0,3,10,20.0
+9,right,right,0.882,4c7c95de_nohash_1.wav,1,55.0,32.0,157.0,7.0,1,object 1 (apple),2,object 2 (bottle),0,WRONG - expected object 2 (bottle),0,0,0,1,0,0,v2,0,0,random25,3,30.8,11.8,10_t03_b10,1,0,3,10,20.0
+10,left,left,0.863,b83c1acf_nohash_0.wav,1,157.0,7.0,134.0,19.0,0,background,3,object 3 (star),3,OK,1,0,1,1,0,0,v2,0,0,random25,3,4.9,11.8,10_t03_b10,1,0,3,10,20.0

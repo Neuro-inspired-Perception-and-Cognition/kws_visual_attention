@@ -1,0 +1,11 @@
+step,command,recognized,kws_conf,wav,k,ref_x,ref_y,fovea_x,fovea_y,start_id,start,expected_id,expected,landed_id,verdict,correct,start_inside,prev_locked,either,planned_either,rule,impossible,planned_impossible,mode,nearest_id,nearest_px,snap_px,trial_id,linguistic,visual,trial,batch,accuracy
+1,up,none,0.678,5c8af87a_nohash_2.wav,1,76.0,50.0,76.0,50.0,2,object 2 (cube),0,background,2,KWS WRONG - heard none,0,1,1,0,0,v2,1,0,random25,2,7.3,11.2,11_t03_b08,1,1,3,8,50.0
+2,right,right,0.875,0cb74144_nohash_3.wav,1,76.0,51.0,131.0,43.0,2,object 2 (cube),3,object 3 (cylinder),3,OK,1,1,0,0,0,v2,0,0,random25,3,15.1,11.2,11_t03_b08,1,1,3,8,50.0
+3,left,left,0.835,68dd409e_nohash_0.wav,1,131.0,43.0,76.0,52.0,3,object 3 (cylinder),2,object 2 (cube),2,OK,1,0,1,0,0,v2,0,0,random25,2,5.7,11.2,11_t03_b08,1,1,3,8,50.0
+4,right,unknown,0.843,3659fc1c_nohash_0.wav,1,76.0,52.0,76.0,52.0,2,object 2 (cube),3,object 3 (cylinder),2,KWS WRONG - heard unknown,0,1,1,0,0,v2,0,0,random25,2,5.7,11.2,11_t03_b08,1,1,3,8,50.0
+5,left,none,0.537,0487ba9b_nohash_0.wav,1,76.0,52.0,76.0,52.0,2,object 2 (cube),1,object 1 (ball),2,KWS WRONG - heard none,0,1,0,0,0,v2,0,0,random25,2,5.7,11.2,11_t03_b08,1,1,3,8,50.0
+6,left,up,0.835,8fe67225_nohash_3.wav,1,77.0,54.0,53.0,0.0,2,object 2 (cube),1,object 1 (ball),0,KWS WRONG - heard up,0,1,0,0,0,v2,0,0,random25,1,58.9,11.2,11_t03_b08,1,1,3,8,50.0
+7,down,down,0.925,4845bb10_nohash_1.wav,1,53.0,0.0,75.0,54.0,0,background,1,object 1 (ball),2,WRONG - expected object 1 (ball),0,0,1,0,0,v2,0,0,random25,2,5.1,11.2,11_t03_b08,1,1,3,8,50.0
+8,left,left,0.863,fce96bac_nohash_1.wav,1,75.0,54.0,25.0,50.0,2,object 2 (cube),1,object 1 (ball),1,OK,1,1,1,0,0,v2,0,0,random25,1,11.5,11.2,11_t03_b08,1,1,3,8,50.0
+9,right,right,0.89,563aa4e6_nohash_0.wav,1,25.0,50.0,74.0,55.0,1,object 1 (ball),2,object 2 (cube),2,OK,1,0,1,0,0,v2,0,0,random25,2,5.7,11.2,11_t03_b08,1,1,3,8,50.0
+10,right,right,0.875,a6f2fd71_nohash_3.wav,1,74.0,55.0,132.0,44.0,2,object 2 (cube),3,object 3 (cylinder),3,OK,1,1,1,0,0,v2,0,0,random25,3,14.7,11.2,11_t03_b08,1,1,3,8,50.0

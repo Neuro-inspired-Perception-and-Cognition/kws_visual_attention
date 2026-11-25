@@ -1,0 +1,11 @@
+step,command,recognized,kws_conf,wav,k,ref_x,ref_y,fovea_x,fovea_y,start_id,start,expected_id,expected,landed_id,verdict,correct,start_inside,prev_locked,locked_end,either,planned_either,rule,impossible,planned_impossible,mode,nearest_id,nearest_px,snap_px,trial_id,linguistic,visual,trial,batch,accuracy
+1,right,unknown,0.89,mateusz_nohash_8.wav,1,49.0,73.0,49.0,73.0,1,object 1 (cube),2,object 2 (ball),1,KWS WRONG - heard unknown,0,0,1,0,0,0,v2,0,0,random25,1,15.1,15.9,11_t05_b01,1,1,5,1,40.0
+2,right,right,0.882,karolina_nohash_2.wav,1,51.0,76.0,128.0,66.0,1,object 1 (cube),2,object 2 (ball),2,OK,1,0,0,1,0,0,v2,0,0,random25,2,9.4,15.9,11_t05_b01,1,1,5,1,40.0
+3,left,left,0.827,piotr_nohash_15.wav,1,128.0,66.0,58.0,77.0,2,object 2 (ball),1,object 1 (cube),1,OK,1,1,1,1,0,0,v2,0,0,random25,1,9.7,15.9,11_t05_b01,1,1,5,1,40.0
+4,right,unknown,0.839,kamil_nohash_9.wav,1,58.0,77.0,58.0,77.0,1,object 1 (cube),2,object 2 (ball),1,KWS WRONG - heard unknown,0,1,1,0,0,0,v2,0,0,random25,1,9.7,15.9,11_t05_b01,1,1,5,1,40.0
+5,right,right,0.878,tobias_nohash_7.wav,1,58.0,78.0,129.0,66.0,1,object 1 (cube),2,object 2 (ball),2,OK,1,1,0,1,0,0,v2,0,0,random25,2,10.1,15.9,11_t05_b01,1,1,5,1,40.0
+6,left,none,0.769,jagoda_nohash_7.wav,1,129.0,66.0,129.0,66.0,2,object 2 (ball),1,object 1 (cube),2,KWS WRONG - heard none,0,0,1,0,0,0,v2,0,0,random25,2,10.1,15.9,11_t05_b01,1,1,5,1,40.0
+7,left,unknown,0.824,kamil_nohash_6.wav,1,129.0,66.0,129.0,66.0,2,object 2 (ball),1,object 1 (cube),2,KWS WRONG - heard unknown,0,0,0,0,0,0,v2,0,0,random25,2,10.1,15.9,11_t05_b01,1,1,5,1,40.0
+8,left,left,0.855,karolina_nohash_0.wav,1,128.0,67.0,62.0,72.0,2,object 2 (ball),1,object 1 (cube),1,OK,1,1,0,1,0,0,v2,0,0,random25,1,3.3,15.9,11_t05_b01,1,1,5,1,40.0
+9,right,unknown,0.839,karolina_nohash_8.wav,1,62.0,72.0,62.0,72.0,1,object 1 (cube),2,object 2 (ball),1,KWS WRONG - heard unknown,0,1,1,0,0,0,v2,0,0,random25,1,3.3,15.9,11_t05_b01,1,1,5,1,40.0
+10,right,unknown,0.839,mateusz_nohash_2.wav,1,60.0,75.0,60.0,75.0,1,object 1 (cube),2,object 2 (ball),1,KWS WRONG - heard unknown,0,1,0,0,0,0,v2,0,0,random25,1,6.9,15.9,11_t05_b01,1,1,5,1,40.0

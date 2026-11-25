@@ -1,0 +1,11 @@
+step,command,k,ref_x,ref_y,fovea_x,fovea_y,start_id,start,expected_id,expected,landed_id,verdict,correct,start_inside,prev_locked,locked_end,either,planned_either,rule,impossible,planned_impossible,mode,nearest_id,nearest_px,snap_px,trial_id,linguistic,visual,trial,batch,accuracy
+1,up,1,41.0,77.0,47.0,24.0,3,object 3 (cup),1,object 1 (ball),1,OK,1,0,1,1,0,0,v2,0,0,random25,1,14.1,9.3,01_t05_b10,0,1,5,10,80.0
+2,up,1,47.0,24.0,38.0,0.0,1,object 1 (ball),0,background,0,no object that way,1,0,1,0,0,0,v2,1,1,random25,1,39.7,9.3,01_t05_b10,0,1,5,10,80.0
+3,left,1,38.0,0.0,0.0,0.0,0,background,0,background,0,no object that way,1,0,0,0,1,1,v2,1,1,random25,1,64.6,9.3,01_t05_b10,0,1,5,10,80.0
+4,right,1,0.0,0.0,17.0,0.0,0,background,1,object 1 (ball),0,FAILED - did not move,0,0,0,1,1,1,v2,0,0,random25,1,51.5,9.3,01_t05_b10,0,1,5,10,80.0
+5,right,1,17.0,0.0,50.0,0.0,0,background,2,object 2 (cylinder),0,FAILED - did not move,0,0,1,1,0,0,v2,0,0,random25,1,36.8,9.3,01_t05_b10,0,1,5,10,80.0
+6,up,1,50.0,0.0,51.0,0.0,0,background,0,background,0,no object that way,1,0,1,0,0,0,v2,1,1,random25,1,36.8,9.3,01_t05_b10,0,1,5,10,80.0
+7,right,1,51.0,0.0,106.0,20.0,0,background,2,object 2 (cylinder),2,OK,1,0,0,1,1,1,v2,0,0,random25,2,18.4,9.3,01_t05_b10,0,1,5,10,80.0
+8,right,1,106.0,20.0,172.0,8.0,2,object 2 (cylinder),0,background,0,no object that way,1,0,1,1,0,0,v2,1,1,random25,2,74.3,9.3,01_t05_b10,0,1,5,10,80.0
+9,up,1,172.0,8.0,172.0,4.0,0,background,0,background,0,no object that way,1,0,1,0,0,0,v2,1,1,random25,2,76.0,9.3,01_t05_b10,0,1,5,10,80.0
+10,right,1,172.0,4.0,172.0,3.0,0,background,0,background,0,no object that way,1,0,0,0,1,1,v2,1,1,random25,2,76.5,9.3,01_t05_b10,0,1,5,10,80.0

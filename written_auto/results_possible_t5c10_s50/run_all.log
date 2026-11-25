@@ -1,0 +1,8 @@
+=== KWS_UNKNOWN_SUPPRESS=50, 5 trials x 10 commands -> written_auto/results_possible_t5c10_s50
+=== pre-flight: 8 / 12 recognised (2026-11-18 02:38:46)
+=== sim_gscd_hw start 2026-11-18 02:38:46
+=== sim_gscd_hw end   2026-11-18 03:15:05 rc=0
+=== davis_gscd_hw start 2026-11-18 03:15:05
+=== davis_gscd_hw end   2026-11-18 03:52:31 rc=0
+=== rwo_gscd_hw start 2026-11-18 03:52:31
+=== rwo_gscd_hw end   2026-11-18 04:35:19 rc=0

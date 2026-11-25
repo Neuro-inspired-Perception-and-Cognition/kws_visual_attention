@@ -1,0 +1,11 @@
+step,command,recognized,kws_conf,wav,k,ref_x,ref_y,fovea_x,fovea_y,start_id,start,expected_id,expected,landed_id,verdict,correct,start_inside,prev_locked,either,planned_either,rule,impossible,planned_impossible,mode,nearest_id,nearest_px,snap_px,trial_id,linguistic,visual,trial,batch,accuracy
+1,right,right,0.949,91b03183_nohash_2.wav,1,49.0,73.0,130.0,66.0,1,object 1 (cube),2,object 2 (ball),2,OK,1,0,1,0,0,v2,0,0,random25,2,10.8,15.9,11_t05_b01,1,1,5,1,60.0
+2,left,left,0.878,2796ac50_nohash_1.wav,1,130.0,66.0,63.0,60.0,2,object 2 (ball),1,object 1 (cube),1,OK,1,0,1,0,0,v2,0,0,random25,1,9.2,15.9,11_t05_b01,1,1,5,1,60.0
+3,right,right,0.863,d9e9f554_nohash_1.wav,1,63.0,60.0,130.0,66.0,1,object 1 (cube),2,object 2 (ball),2,OK,1,1,1,0,0,v2,0,0,random25,2,10.8,15.9,11_t05_b01,1,1,5,1,60.0
+4,left,left,0.898,f292725f_nohash_0.wav,1,130.0,66.0,62.0,59.0,2,object 2 (ball),1,object 1 (cube),1,OK,1,0,1,0,0,v2,0,0,random25,1,10.3,15.9,11_t05_b01,1,1,5,1,60.0
+5,right,left,0.937,840c366d_nohash_0.wav,1,62.0,59.0,47.0,72.0,1,object 1 (cube),2,object 2 (ball),1,KWS WRONG - heard left,0,1,1,0,0,v2,0,0,random25,1,16.9,15.9,11_t05_b01,1,1,5,1,60.0
+6,right,left,0.894,c22d3f18_nohash_0.wav,1,47.0,72.0,25.0,66.0,1,object 1 (cube),2,object 2 (ball),0,KWS WRONG - heard left,0,0,1,0,0,v2,0,0,random25,1,38.8,15.9,11_t05_b01,1,1,5,1,60.0
+7,right,right,0.855,0cb74144_nohash_2.wav,1,25.0,66.0,50.0,73.0,0,background,1,object 1 (cube),1,OK,1,0,0,1,1,v2,0,0,random25,1,14.2,15.9,11_t05_b01,1,1,5,1,60.0
+8,right,right,0.957,bb05582b_nohash_2.wav,1,50.0,73.0,65.0,59.0,1,object 1 (cube),2,object 2 (ball),1,FAILED - did not move,0,0,1,0,0,v2,0,0,random25,1,10.2,15.9,11_t05_b01,1,1,5,1,60.0
+9,right,none,0.627,4a0e2c16_nohash_0.wav,1,65.0,59.0,65.0,59.0,1,object 1 (cube),2,object 2 (ball),1,KWS WRONG - heard none,0,1,1,0,0,v2,0,0,random25,1,10.2,15.9,11_t05_b01,1,1,5,1,60.0
+10,right,right,0.906,692a88e6_nohash_0.wav,1,65.0,62.0,129.0,66.0,1,object 1 (cube),2,object 2 (ball),2,OK,1,1,0,0,0,v2,0,0,random25,2,10.1,15.9,11_t05_b01,1,1,5,1,60.0

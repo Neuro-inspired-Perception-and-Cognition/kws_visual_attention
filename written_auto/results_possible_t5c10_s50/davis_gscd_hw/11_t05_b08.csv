@@ -1,0 +1,11 @@
+step,command,recognized,kws_conf,wav,k,ref_x,ref_y,fovea_x,fovea_y,start_id,start,expected_id,expected,landed_id,verdict,correct,start_inside,prev_locked,locked_end,either,planned_either,rule,impossible,planned_impossible,mode,nearest_id,nearest_px,snap_px,trial_id,linguistic,visual,trial,batch,accuracy
+1,right,unknown,0.863,18f8afd5_nohash_2.wav,1,93.0,123.0,93.0,123.0,5,object 5 (diamond),6,object 6 (mushroom),5,KWS WRONG - heard unknown,0,0,1,0,0,0,v2,0,0,random25,5,26.9,17.9,11_t05_b08,1,1,5,8,40.0
+2,right,right,0.886,b97c9f77_nohash_0.wav,1,94.0,121.0,161.0,124.0,5,object 5 (diamond),6,object 6 (mushroom),0,WRONG - expected object 6 (mushroom),0,0,0,0,0,0,v2,0,0,random25,6,30.2,17.9,11_t05_b08,1,1,5,8,40.0
+3,left,left,0.925,f2e59fea_nohash_3.wav,1,161.0,124.0,153.0,123.0,0,background,5,object 5 (diamond),6,WRONG - expected object 5 (diamond),0,0,0,1,1,1,v2,0,0,random25,6,26.9,17.9,11_t05_b08,1,1,5,8,40.0
+4,left,left,0.863,022cd682_nohash_1.wav,1,153.0,123.0,94.0,123.0,6,object 6 (mushroom),5,object 5 (diamond),5,OK,1,0,1,1,0,0,v2,0,0,random25,5,27.1,17.9,11_t05_b08,1,1,5,8,40.0
+5,left,left,0.941,964e8cfd_nohash_4.wav,1,94.0,123.0,5.0,116.0,5,object 5 (diamond),4,object 4 (heart),0,WRONG - expected object 4 (heart),0,0,1,0,0,0,v2,0,0,random25,4,29.4,17.9,11_t05_b08,1,1,5,8,40.0
+6,right,right,0.914,37dca74f_nohash_3.wav,1,5.0,116.0,34.0,117.0,0,background,4,object 4 (heart),4,OK,1,0,0,1,1,1,v2,0,0,random25,4,21.8,17.9,11_t05_b08,1,1,5,8,40.0
+7,right,right,0.867,aa80f517_nohash_2.wav,1,34.0,117.0,93.0,118.0,4,object 4 (heart),5,object 5 (diamond),5,OK,1,0,1,1,0,0,v2,0,0,random25,5,22.0,17.9,11_t05_b08,1,1,5,8,40.0
+8,up,up,0.933,840c366d_nohash_0.wav,1,93.0,118.0,80.0,92.0,5,object 5 (diamond),2,object 2 (bottle),5,FAILED - did not move,0,0,1,1,0,0,v2,0,0,random25,5,9.3,17.9,11_t05_b08,1,1,5,8,40.0
+9,right,unknown,0.878,3efef882_nohash_2.wav,1,80.0,92.0,80.0,92.0,5,object 5 (diamond),6,object 6 (mushroom),5,KWS WRONG - heard unknown,0,0,1,0,0,0,v2,0,0,random25,5,9.3,17.9,11_t05_b08,1,1,5,8,40.0
+10,up,up,0.871,8769c34c_nohash_3.wav,1,79.0,90.0,97.0,40.0,5,object 5 (diamond),2,object 2 (bottle),2,OK,1,0,0,1,0,0,v2,0,0,random25,2,9.2,17.9,11_t05_b08,1,1,5,8,40.0

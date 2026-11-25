@@ -1,0 +1,11 @@
+step,command,recognized,kws_conf,wav,k,ref_x,ref_y,fovea_x,fovea_y,start_id,start,expected_id,expected,landed_id,verdict,correct,start_inside,prev_locked,locked_end,either,planned_either,rule,impossible,planned_impossible,mode,nearest_id,nearest_px,snap_px,trial_id,linguistic,visual,trial,batch,accuracy
+1,left,left,0.835,mateusz_nohash_1.wav,1,74.0,55.0,25.0,50.0,2,object 2 (cube),1,object 1 (ball),1,OK,1,1,1,1,0,0,v2,0,0,random25,1,11.5,11.2,11_t02_b08,1,1,2,8,90.0
+2,right,right,0.827,piotr_nohash_1.wav,1,25.0,50.0,76.0,52.0,1,object 1 (ball),2,object 2 (cube),2,OK,1,0,1,1,0,0,v2,0,0,random25,2,5.7,11.2,11_t02_b08,1,1,2,8,90.0
+3,right,right,0.804,piotr_nohash_3.wav,1,76.0,52.0,132.0,44.0,2,object 2 (cube),3,object 3 (cylinder),3,OK,1,1,1,1,0,0,v2,0,0,random25,3,14.7,11.2,11_t02_b08,1,1,2,8,90.0
+4,left,left,0.827,piotr_nohash_19.wav,1,132.0,44.0,76.0,50.0,3,object 3 (cylinder),2,object 2 (cube),2,OK,1,0,1,1,0,0,v2,0,0,random25,2,7.3,11.2,11_t02_b08,1,1,2,8,90.0
+5,left,left,0.886,karolina_nohash_3.wav,1,76.0,50.0,25.0,49.0,2,object 2 (cube),1,object 1 (ball),1,OK,1,1,1,1,0,0,v2,0,0,random25,1,12.1,11.2,11_t02_b08,1,1,2,8,90.0
+6,right,right,0.835,mateusz_nohash_0.wav,1,25.0,49.0,75.0,57.0,1,object 1 (ball),2,object 2 (cube),2,OK,1,0,1,1,0,0,v2,0,0,random25,2,4.5,11.2,11_t02_b08,1,1,2,8,90.0
+7,right,right,0.831,piotr_nohash_3.wav,1,75.0,57.0,131.0,46.0,2,object 2 (cube),3,object 3 (cylinder),3,OK,1,1,1,1,0,0,v2,0,0,random25,3,12.5,11.2,11_t02_b08,1,1,2,8,90.0
+8,left,right,0.843,karolina_nohash_7.wav,1,131.0,46.0,172.0,33.0,3,object 3 (cylinder),2,object 2 (cube),0,KWS WRONG - heard right,0,0,1,0,0,0,v2,0,0,random25,3,53.7,11.2,11_t02_b08,1,1,2,8,90.0
+9,left,left,0.835,piotr_nohash_13.wav,1,172.0,33.0,132.0,44.0,0,background,3,object 3 (cylinder),3,OK,1,0,0,1,1,1,v2,0,0,random25,3,14.7,11.2,11_t02_b08,1,1,2,8,90.0
+10,left,left,0.824,jagoda_nohash_3.wav,1,132.0,44.0,76.0,51.0,3,object 3 (cylinder),2,object 2 (cube),2,OK,1,0,1,1,0,0,v2,0,0,random25,2,6.5,11.2,11_t02_b08,1,1,2,8,90.0

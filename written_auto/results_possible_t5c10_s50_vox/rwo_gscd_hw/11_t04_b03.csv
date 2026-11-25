@@ -1,0 +1,11 @@
+step,command,recognized,kws_conf,wav,k,ref_x,ref_y,fovea_x,fovea_y,start_id,start,expected_id,expected,landed_id,verdict,correct,start_inside,prev_locked,locked_end,either,planned_either,rule,impossible,planned_impossible,mode,nearest_id,nearest_px,snap_px,trial_id,linguistic,visual,trial,batch,accuracy
+1,right,unknown,0.882,tomek_nohash_3.wav,1,53.0,76.0,53.0,76.0,1,object 1 (cube),2,object 2 (ball),1,KWS WRONG - heard unknown,0,0,1,0,0,0,v2,0,0,random25,1,13.6,16.2,11_t04_b03,1,1,4,3,40.0
+2,right,right,0.894,marcin_nohash_2.wav,1,52.0,78.0,131.0,66.0,1,object 1 (cube),2,object 2 (ball),2,OK,1,0,0,1,0,0,v2,0,0,random25,2,10.4,16.2,11_t04_b03,1,1,4,3,40.0
+3,left,none,0.773,mateusz_nohash_2.wav,1,131.0,66.0,131.0,66.0,2,object 2 (ball),1,object 1 (cube),2,KWS WRONG - heard none,0,0,1,0,0,0,v2,0,0,random25,2,10.4,16.2,11_t04_b03,1,1,4,3,40.0
+4,left,left,0.816,jagoda_nohash_1.wav,1,131.0,65.0,60.0,55.0,2,object 2 (ball),1,object 1 (cube),1,OK,1,0,0,1,0,0,v2,0,0,random25,1,13.2,16.2,11_t04_b03,1,1,4,3,40.0
+5,right,unknown,0.82,tomek_nohash_3.wav,1,60.0,55.0,60.0,55.0,1,object 1 (cube),2,object 2 (ball),1,KWS WRONG - heard unknown,0,1,1,0,0,0,v2,0,0,random25,1,13.2,16.2,11_t04_b03,1,1,4,3,40.0
+6,right,unknown,0.859,kamil_nohash_1.wav,1,60.0,54.0,60.0,54.0,1,object 1 (cube),2,object 2 (ball),1,KWS WRONG - heard unknown,0,0,0,0,0,0,v2,0,0,random25,1,14.2,16.2,11_t04_b03,1,1,4,3,40.0
+7,right,right,0.847,test_nohash_0.wav,1,59.0,54.0,131.0,65.0,1,object 1 (cube),2,object 2 (ball),2,OK,1,0,0,1,0,0,v2,0,0,random25,2,11.0,16.2,11_t04_b03,1,1,4,3,40.0
+8,left,left,0.831,marcin_nohash_1.wav,1,131.0,65.0,61.0,55.0,2,object 2 (ball),1,object 1 (cube),1,OK,1,0,1,1,0,0,v2,0,0,random25,1,13.0,16.2,11_t04_b03,1,1,4,3,40.0
+9,right,none,0.776,jagoda_nohash_5.wav,1,61.0,55.0,61.0,55.0,1,object 1 (cube),2,object 2 (ball),1,KWS WRONG - heard none,0,1,1,0,0,0,v2,0,0,random25,1,13.0,16.2,11_t04_b03,1,1,4,3,40.0
+10,right,none,0.784,jagoda_nohash_4.wav,1,60.0,54.0,60.0,54.0,1,object 1 (cube),2,object 2 (ball),1,KWS WRONG - heard none,0,0,0,0,0,0,v2,0,0,random25,1,14.2,16.2,11_t04_b03,1,1,4,3,40.0

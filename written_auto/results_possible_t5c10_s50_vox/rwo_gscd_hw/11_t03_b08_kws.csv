@@ -1,0 +1,11 @@
+step,window,intended,recognized,kws_conf,wav,peak_conf,scores,latency_s,n_frames,fifo_words,valid_cnt,cfg_s,start_delay_s,since_cfg_s
+1,34,up,up,0.867,/media/pwz/KINGSTON/NAS-KWS/datasets-audio/vox-agh/up/kamil_nohash_6.wav,221,"[167, 57, 117, 125, 193]",1.785,177,708,"[0, 176]",0.0,,2.816
+2,59,right,none,0.749,/media/pwz/KINGSTON/NAS-KWS/datasets-audio/vox-agh/right/jagoda_nohash_6.wav,191,"[78, 96, 145, 134, 193]",1.517,150,600,"[0, 149]",0.0,,6.398
+3,101,down,down,0.827,/media/pwz/KINGSTON/NAS-KWS/datasets-audio/vox-agh/down/piotr_nohash_12.wav,211,"[91, 172, 73, 83, 205]",1.518,150,600,"[0, 149]",0.0,,11.955
+4,123,right,right,0.855,/media/pwz/KINGSTON/NAS-KWS/datasets-audio/vox-agh/right/piotr_nohash_16.wav,218,"[56, 80, 127, 218, 172]",1.518,150,600,"[0, 149]",0.0,,14.856
+5,148,left,none,0.776,/media/pwz/KINGSTON/NAS-KWS/datasets-audio/vox-agh/left/mateusz_nohash_0.wav,198,"[73, 90, 182, 138, 184]",1.517,150,600,"[0, 149]",0.0,,18.152
+6,190,left,right,0.859,/media/pwz/KINGSTON/NAS-KWS/datasets-audio/vox-agh/left/karolina_nohash_5.wav,219,"[49, 63, 164, 174, 185]",1.52,150,600,"[0, 149]",0.0,,23.69
+7,232,left,left,0.863,/media/pwz/KINGSTON/NAS-KWS/datasets-audio/vox-agh/left/kamil_nohash_5.wav,220,"[79, 85, 169, 130, 189]",1.519,150,600,"[0, 149]",0.0,,29.229
+8,257,left,left,0.843,/media/pwz/KINGSTON/NAS-KWS/datasets-audio/vox-agh/left/piotr_nohash_18.wav,215,"[48, 104, 162, 122, 196]",1.519,150,600,"[0, 149]",0.0,,32.521
+9,280,left,unknown,0.847,/media/pwz/KINGSTON/NAS-KWS/datasets-audio/vox-agh/left/kamil_nohash_9.wav,216,"[61, 110, 104, 132, 204]",1.519,150,600,"[0, 149]",0.0,,35.548
+10,322,right,right,0.863,/media/pwz/KINGSTON/NAS-KWS/datasets-audio/vox-agh/right/tobias_nohash_2.wav,220,"[75, 51, 136, 218, 178]",1.519,150,600,"[0, 149]",0.0,,41.064

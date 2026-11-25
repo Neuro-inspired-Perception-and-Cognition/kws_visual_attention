@@ -505,6 +505,8 @@ def write_results():
             row.update({"correct": int(ok),
                         "start_inside": int(inside == start_id and start_id is not None),
                         "prev_locked": int(prev_locked),
+                        # lock state when this command ended (= when the next one was issued; last one: at the end)
+                        "locked_end": int(commander.prev_locked(i + 1)) if i < len(commander.planned) else int(locked),
                         "either": int(either), "planned_either": commander.planned_either(i), "rule": AX.RULE,
                         "impossible": int(target is None),
                         "planned_impossible": commander.planned_impossible(i),
@@ -645,7 +647,8 @@ try:
             cv2.putText(p, label, (8, 22), cv2.FONT_HERSHEY_SIMPLEX, 0.55,
                         (0, 255, 0) if locked else (255, 255, 255), 2)
             if SHOW:
-                cv2.imshow(win_name, p)
+                # CHANGED (live speech): show the word to say below the frame (other runs: unchanged)
+                cv2.imshow(win_name, commander.overlay(p) if commander is not None else p)
             if vw is not None:
                 vw.write(p)
         count += 1

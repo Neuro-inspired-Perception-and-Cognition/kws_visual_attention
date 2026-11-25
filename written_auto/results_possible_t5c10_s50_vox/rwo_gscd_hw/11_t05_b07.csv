@@ -1,0 +1,11 @@
+step,command,recognized,kws_conf,wav,k,ref_x,ref_y,fovea_x,fovea_y,start_id,start,expected_id,expected,landed_id,verdict,correct,start_inside,prev_locked,locked_end,either,planned_either,rule,impossible,planned_impossible,mode,nearest_id,nearest_px,snap_px,trial_id,linguistic,visual,trial,batch,accuracy
+1,right,left,0.8,piotr_nohash_5.wav,1,77.0,83.0,17.0,65.0,2,object 2 (cube),3,object 3 (cylinder),1,KWS WRONG - heard left,0,0,1,1,0,0,v2,0,0,random25,1,12.6,12.1,11_t05_b07,1,1,5,7,70.0
+2,right,unknown,0.847,kamil_nohash_3.wav,1,17.0,65.0,17.0,65.0,1,object 1 (ball),2,object 2 (cube),1,KWS WRONG - heard unknown,0,0,1,0,0,0,v2,0,0,random25,1,12.6,12.1,11_t05_b07,1,1,5,7,70.0
+3,right,right,0.863,test_nohash_0.wav,1,18.0,66.0,74.0,80.0,1,object 1 (ball),2,object 2 (cube),2,OK,1,0,0,1,0,0,v2,0,0,random25,2,12.4,12.1,11_t05_b07,1,1,5,7,70.0
+4,left,left,0.843,piotr_nohash_16.wav,1,74.0,80.0,17.0,66.0,2,object 2 (cube),1,object 1 (ball),1,OK,1,1,1,1,0,0,v2,0,0,random25,1,12.2,12.1,11_t05_b07,1,1,5,7,70.0
+5,right,right,0.804,tomek_nohash_4.wav,1,17.0,66.0,75.0,56.0,1,object 1 (ball),2,object 2 (cube),2,OK,1,0,1,1,0,0,v2,0,0,random25,2,14.1,12.1,11_t05_b07,1,1,5,7,70.0
+6,left,left,0.808,piotr_nohash_3.wav,1,75.0,56.0,17.0,65.0,2,object 2 (cube),1,object 1 (ball),1,OK,1,1,1,1,0,0,v2,0,0,random25,1,12.6,12.1,11_t05_b07,1,1,5,7,70.0
+7,right,right,0.871,karolina_nohash_2.wav,1,17.0,65.0,78.0,55.0,1,object 1 (ball),2,object 2 (cube),2,OK,1,0,1,1,0,0,v2,0,0,random25,2,14.3,12.1,11_t05_b07,1,1,5,7,70.0
+8,left,none,0.776,mateusz_nohash_9.wav,1,78.0,55.0,78.0,55.0,2,object 2 (cube),1,object 1 (ball),2,KWS WRONG - heard none,0,0,1,0,0,0,v2,0,0,random25,2,14.3,12.1,11_t05_b07,1,1,5,7,70.0
+9,left,left,0.827,tobias_nohash_4.wav,1,78.0,55.0,17.0,64.0,2,object 2 (cube),1,object 1 (ball),1,OK,1,0,0,1,0,0,v2,0,0,random25,1,13.1,12.1,11_t05_b07,1,1,5,7,70.0
+10,right,right,0.827,mateusz_nohash_9.wav,1,17.0,64.0,78.0,55.0,1,object 1 (ball),2,object 2 (cube),2,OK,1,0,1,1,0,0,v2,0,0,random25,2,14.3,12.1,11_t05_b07,1,1,5,7,70.0

@@ -1,0 +1,11 @@
+step,command,recognized,kws_conf,wav,k,ref_x,ref_y,fovea_x,fovea_y,start_id,start,expected_id,expected,landed_id,verdict,correct,start_inside,prev_locked,locked_end,either,planned_either,rule,impossible,planned_impossible,mode,nearest_id,nearest_px,snap_px,trial_id,linguistic,visual,trial,batch,accuracy
+1,down,down,0.867,9a69672b_nohash_0.wav,1,148.0,0.0,135.0,32.0,0,background,3,object 3 (star),3,OK,1,0,1,1,0,0,v2,0,0,random25,3,9.5,17.4,10_t05_b06,1,0,5,6,20.0
+2,down,down,0.894,8fe67225_nohash_0.wav,1,135.0,32.0,139.0,74.0,3,object 3 (star),6,object 6 (mushroom),6,OK,1,0,1,1,0,0,v2,0,0,random25,6,20.0,17.4,10_t05_b06,1,0,5,6,20.0
+3,left,left,0.91,ca48dc76_nohash_1.wav,1,139.0,74.0,102.0,59.0,6,object 6 (mushroom),5,object 5 (diamond),2,WRONG - expected object 5 (diamond),0,0,1,1,0,0,v2,0,0,random25,2,26.6,17.4,10_t05_b06,1,0,5,6,20.0
+4,right,none,0.745,fdb5155e_nohash_2.wav,1,102.0,59.0,102.0,59.0,2,object 2 (bottle),3,object 3 (star),2,KWS WRONG - heard none,0,0,1,0,0,0,v2,0,0,random25,2,26.6,17.4,10_t05_b06,1,0,5,6,20.0
+5,right,right,0.937,af405b69_nohash_0.wav,1,102.0,59.0,135.0,67.0,2,object 2 (bottle),3,object 3 (star),0,WRONG - expected object 3 (star),0,0,0,1,0,0,v2,0,0,random25,6,27.9,17.4,10_t05_b06,1,0,5,6,20.0
+6,down,unknown,0.902,8ea6dec6_nohash_2.wav,1,135.0,67.0,135.0,67.0,0,background,6,object 6 (mushroom),0,KWS WRONG - heard unknown,0,0,1,0,0,0,v2,0,0,random25,6,27.9,17.4,10_t05_b06,1,0,5,6,20.0
+7,up,down,0.918,dfdabe19_nohash_0.wav,1,135.0,67.0,137.0,124.0,0,background,3,object 3 (star),0,KWS WRONG - heard down,0,0,0,0,0,0,v2,0,0,random25,6,31.4,17.4,10_t05_b06,1,0,5,6,20.0
+8,left,left,0.859,d962e5ac_nohash_1.wav,1,137.0,124.0,91.0,129.0,0,background,5,object 5 (diamond),0,FAILED - did not move,0,0,0,1,1,1,v2,0,0,random25,5,35.7,17.4,10_t05_b06,1,0,5,6,20.0
+9,right,right,0.925,a6f2fd71_nohash_0.wav,1,91.0,129.0,172.0,129.0,0,background,6,object 6 (mushroom),0,FAILED - did not move,0,0,1,1,0,0,v2,0,0,random25,6,45.3,17.4,10_t05_b06,1,0,5,6,20.0
+10,up,up,0.851,db24628d_nohash_2.wav,1,172.0,129.0,172.0,92.0,0,background,6,object 6 (mushroom),0,FAILED - did not move,0,0,1,1,0,0,v2,0,0,random25,6,28.1,17.4,10_t05_b06,1,0,5,6,20.0

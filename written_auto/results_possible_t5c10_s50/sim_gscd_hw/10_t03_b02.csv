@@ -1,0 +1,11 @@
+step,command,recognized,kws_conf,wav,k,ref_x,ref_y,fovea_x,fovea_y,start_id,start,expected_id,expected,landed_id,verdict,correct,start_inside,prev_locked,locked_end,either,planned_either,rule,impossible,planned_impossible,mode,nearest_id,nearest_px,snap_px,trial_id,linguistic,visual,trial,batch,accuracy
+1,left,left,0.91,412c675c_nohash_0.wav,1,152.0,0.0,140.0,0.0,0,background,2,object 2 (top-right),0,FAILED - did not move,0,0,1,1,0,0,v2,0,0,random25,2,38.7,19.4,10_t03_b02,1,0,3,2,30.0
+2,down,down,0.882,189cbabe_nohash_4.wav,1,140.0,0.0,104.0,60.0,0,background,2,object 2 (top-right),0,FAILED - did not move,0,0,1,1,0,0,v2,0,0,random25,2,31.4,19.4,10_t03_b02,1,0,3,2,30.0
+3,down,up,0.894,5170b77f_nohash_1.wav,1,104.0,60.0,145.0,1.0,0,background,4,object 4 (bottom-right),0,KWS WRONG - heard up,0,0,1,1,0,0,v2,0,0,random25,2,40.9,19.4,10_t03_b02,1,0,3,2,30.0
+4,left,left,0.847,5f814c23_nohash_2.wav,1,145.0,1.0,69.0,23.0,0,background,1,object 1 (top-left),1,OK,1,0,1,1,0,0,v2,0,0,random25,1,17.9,19.4,10_t03_b02,1,0,3,2,30.0
+5,down,down,0.878,bb05582b_nohash_3.wav,1,69.0,23.0,72.0,81.0,1,object 1 (top-left),3,object 3 (bottom-left),3,OK,1,0,1,1,0,0,v2,0,0,random25,3,24.5,19.4,10_t03_b02,1,0,3,2,30.0
+6,right,none,0.722,893705bb_nohash_5.wav,1,72.0,81.0,72.0,81.0,3,object 3 (bottom-left),4,object 4 (bottom-right),3,KWS WRONG - heard none,0,0,1,0,0,0,v2,0,0,random25,3,24.5,19.4,10_t03_b02,1,0,3,2,30.0
+7,right,right,0.878,db24628d_nohash_2.wav,1,75.0,79.0,105.0,61.0,3,object 3 (bottom-left),4,object 4 (bottom-right),0,WRONG - expected object 4 (bottom-right),0,0,0,1,0,0,v2,0,0,random25,2,31.8,19.4,10_t03_b02,1,0,3,2,30.0
+8,up,up,0.89,8769c34c_nohash_1.wav,1,105.0,61.0,145.0,1.0,0,background,2,object 2 (top-right),0,FAILED - did not move,0,0,1,1,0,0,v2,0,0,random25,2,40.9,19.4,10_t03_b02,1,0,3,2,30.0
+9,left,left,0.851,c22d3f18_nohash_3.wav,1,145.0,1.0,69.0,23.0,0,background,1,object 1 (top-left),1,OK,1,0,1,1,0,0,v2,0,0,random25,1,17.9,19.4,10_t03_b02,1,0,3,2,30.0
+10,right,left,0.851,caedb73a_nohash_0.wav,1,69.0,23.0,24.0,8.0,1,object 1 (top-left),2,object 2 (top-right),0,KWS WRONG - heard left,0,0,1,1,0,0,v2,0,0,random25,1,38.4,19.4,10_t03_b02,1,0,3,2,30.0

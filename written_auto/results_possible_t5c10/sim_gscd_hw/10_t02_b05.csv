@@ -1,0 +1,11 @@
+step,command,recognized,kws_conf,wav,k,ref_x,ref_y,fovea_x,fovea_y,start_id,start,expected_id,expected,landed_id,verdict,correct,start_inside,prev_locked,either,planned_either,rule,impossible,planned_impossible,mode,nearest_id,nearest_px,snap_px,trial_id,linguistic,visual,trial,batch,accuracy
+1,left,unknown,0.816,b97c9f77_nohash_1.wav,1,84.0,105.0,84.0,105.0,5,object 5 (diamond),4,object 4 (heart),5,KWS WRONG - heard unknown,0,1,1,0,0,v2,0,0,random25,5,7.9,17.7,10_t02_b05,1,0,2,5,60.0
+2,right,right,0.894,37fc5d97_nohash_0.wav,1,85.0,105.0,151.0,106.0,5,object 5 (diamond),6,object 6 (mushroom),6,OK,1,1,0,0,0,v2,0,0,random25,6,11.4,17.7,10_t02_b05,1,0,2,5,60.0
+3,up,up,0.871,27c30960_nohash_0.wav,1,151.0,106.0,154.0,21.0,6,object 6 (mushroom),3,object 3 (star),3,OK,1,0,1,0,0,v2,0,0,random25,3,15.1,17.7,10_t02_b05,1,0,2,5,60.0
+4,down,down,0.89,f9643d42_nohash_2.wav,1,154.0,21.0,152.0,104.0,3,object 3 (star),6,object 6 (mushroom),6,OK,1,0,1,0,0,v2,0,0,random25,6,10.7,17.7,10_t02_b05,1,0,2,5,60.0
+5,left,left,0.886,2c6d3924_nohash_0.wav,1,152.0,104.0,86.0,105.0,6,object 6 (mushroom),5,object 5 (diamond),5,OK,1,0,1,0,0,v2,0,0,random25,5,7.5,17.7,10_t02_b05,1,0,2,5,60.0
+6,up,none,0.647,1fe4c891_nohash_0.wav,1,86.0,105.0,86.0,105.0,5,object 5 (diamond),2,object 2 (bottle),5,KWS WRONG - heard none,0,1,1,0,0,v2,0,0,random25,5,7.5,17.7,10_t02_b05,1,0,2,5,60.0
+7,up,up,0.855,b49caed3_nohash_0.wav,1,86.0,105.0,85.0,25.0,5,object 5 (diamond),2,object 2 (bottle),2,OK,1,1,0,0,0,v2,0,0,random25,2,9.3,17.7,10_t02_b05,1,0,2,5,60.0
+8,left,unknown,0.953,964e8cfd_nohash_0.wav,1,85.0,25.0,85.0,25.0,2,object 2 (bottle),1,object 1 (apple),2,KWS WRONG - heard unknown,0,1,1,0,0,v2,0,0,random25,2,9.3,17.7,10_t02_b05,1,0,2,5,60.0
+9,right,unknown,0.894,5e3dde6b_nohash_2.wav,1,83.0,25.0,83.0,25.0,2,object 2 (bottle),3,object 3 (star),2,KWS WRONG - heard unknown,0,0,0,0,0,v2,0,0,random25,2,9.8,17.7,10_t02_b05,1,0,2,5,60.0
+10,left,left,0.906,94de6a6a_nohash_0.wav,1,83.0,25.0,16.0,24.0,2,object 2 (bottle),1,object 1 (apple),1,OK,1,0,0,0,0,v2,0,0,random25,1,15.8,17.7,10_t02_b05,1,0,2,5,60.0

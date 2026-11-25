@@ -1,0 +1,11 @@
+step,command,recognized,kws_conf,wav,k,ref_x,ref_y,fovea_x,fovea_y,start_id,start,expected_id,expected,landed_id,verdict,correct,start_inside,prev_locked,locked_end,either,planned_either,rule,impossible,planned_impossible,mode,nearest_id,nearest_px,snap_px,trial_id,linguistic,visual,trial,batch,accuracy
+1,left,down,0.835,f292725f_nohash_0.wav,1,87.0,116.0,86.0,118.0,5,object 5 (bottom-mid),4,object 4 (bottom-left),5,KWS WRONG - heard down,0,0,1,0,0,0,v2,0,0,random25,5,21.5,16.4,11_t05_b03,1,1,5,3,60.0
+2,left,left,0.875,b83c1acf_nohash_2.wav,1,86.0,118.0,19.0,106.0,5,object 5 (bottom-mid),4,object 4 (bottom-left),4,OK,1,0,0,1,1,1,v2,0,0,random25,4,13.0,16.4,11_t05_b03,1,1,5,3,60.0
+3,right,unknown,0.898,f9643d42_nohash_0.wav,1,19.0,106.0,19.0,106.0,4,object 4 (bottom-left),5,object 5 (bottom-mid),4,KWS WRONG - heard unknown,0,0,1,0,0,0,v2,0,0,random25,4,13.0,16.4,11_t05_b03,1,1,5,3,60.0
+4,right,none,0.729,220ee1ef_nohash_0.wav,1,19.0,108.0,19.0,108.0,4,object 4 (bottom-left),5,object 5 (bottom-mid),4,KWS WRONG - heard none,0,0,0,0,0,0,v2,0,0,random25,4,14.7,16.4,11_t05_b03,1,1,5,3,60.0
+5,right,right,0.867,8fe67225_nohash_1.wav,1,18.0,109.0,79.0,106.0,4,object 4 (bottom-left),5,object 5 (bottom-mid),5,OK,1,0,0,1,0,0,v2,0,0,random25,5,13.0,16.4,11_t05_b03,1,1,5,3,60.0
+6,left,left,0.878,283d7a53_nohash_0.wav,1,79.0,106.0,20.0,105.0,5,object 5 (bottom-mid),4,object 4 (bottom-left),4,OK,1,0,1,1,0,0,v2,0,0,random25,4,11.6,16.4,11_t05_b03,1,1,5,3,60.0
+7,up,up,0.933,840c366d_nohash_1.wav,1,20.0,105.0,16.0,33.0,4,object 4 (bottom-left),1,object 1 (top-left),1,OK,1,0,1,1,0,0,v2,0,0,random25,1,12.6,16.4,11_t05_b03,1,1,5,3,60.0
+8,down,down,0.922,6736bc64_nohash_0.wav,1,16.0,33.0,18.0,100.0,1,object 1 (top-left),4,object 4 (bottom-left),4,OK,1,0,1,1,0,0,v2,0,0,random25,4,10.0,16.4,11_t05_b03,1,1,5,3,60.0
+9,right,none,0.706,fdb5155e_nohash_2.wav,1,18.0,100.0,18.0,100.0,4,object 4 (bottom-left),5,object 5 (bottom-mid),4,KWS WRONG - heard none,0,1,1,0,0,0,v2,0,0,random25,4,10.0,16.4,11_t05_b03,1,1,5,3,60.0
+10,up,up,0.89,e1469561_nohash_4.wav,1,17.0,99.0,18.0,32.0,4,object 4 (bottom-left),1,object 1 (top-left),1,OK,1,1,0,1,0,0,v2,0,0,random25,1,10.9,16.4,11_t05_b03,1,1,5,3,60.0

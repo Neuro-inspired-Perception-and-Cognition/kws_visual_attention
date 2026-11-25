@@ -1,0 +1,49 @@
+trial 11_t05_b01  (linguistic=1 visual=1 trial=5 batch=1)
+events : /media/pwz/KINGSTON/NAS-KWS/Experiments/Real World Objects-20261116T144614Z-1-001/Real World Objects/raw/events/2_objects_real_jitter_346x260.npy
+mask   : stimuli/ground_truth_masks/rwo_2_objects_real_jitter_346x260.mask.npy
+result : written_auto/results_possible_t5c10_s50_vox/rwo_gscd_hw/11_t05_b01.csv   (limit 10 commands)
+Using device: cpu
+Loaded events        : 574954  span 29999 ms
+Processing resolution: 173 x 130
+Windows              : 300 @ 100 ms  (loop=True)
+note: snap clamped to 15.9 px around each shape (shapes are 35.4 px apart edge to edge)
+Ground truth         : 173x130, 2 objects, radius 11.6 px, snap 15.9 px, spacing 58.6 px
+
+--- Type commands below ---
+
+  -> command set: 'right' (conf=0.882)  [1 logged, 8 left]
+  -> command set: 'left' (conf=0.827)  [2 logged, 7 left]
+  -> command set: 'right' (conf=0.878)  [4 logged, 5 left]
+  -> command set: 'left' (conf=0.855)  [7 logged, 2 left]
+
+mask 173x130, 2 objects, object radius 11.6 px, snap 15.9 px
+begin visual attention.
+most salient point in object 1 (cube).
+command: right
+now most salient point in object 1 (cube).   [KWS WRONG - heard unknown]
+command: right
+now most salient point in object 2 (ball).   [OK]
+command: left
+now most salient point in object 1 (cube).   [OK]
+command: right
+now most salient point in object 1 (cube).   [KWS WRONG - heard unknown]
+command: right
+now most salient point in object 2 (ball).   [OK]
+command: left
+now most salient point in object 2 (ball).   [KWS WRONG - heard none]
+command: left
+now most salient point in object 2 (ball).   [KWS WRONG - heard unknown]
+command: left
+now most salient point in object 1 (cube).   [OK]
+command: right
+now most salient point in object 1 (cube).   [KWS WRONG - heard unknown]
+command: right
+now most salient point in object 1 (cube).   [KWS WRONG - heard unknown]
+
+4/10 commands correct  (40.0%)
+fovea moved on 10/10 commands
+wrote written_auto/results_possible_t5c10_s50_vox/rwo_gscd_hw/11_t05_b01.csv
+KWS: 4/10 spoken commands recognised correctly
+
+Session ended. Frames shown: 383
+[kws] configured /home/pwz/Repo/VoiceNAS/NAS-GNN-KWS/HW/vivado/kws/kws_system.runs/impl_1/ok_top_wrapper.bit

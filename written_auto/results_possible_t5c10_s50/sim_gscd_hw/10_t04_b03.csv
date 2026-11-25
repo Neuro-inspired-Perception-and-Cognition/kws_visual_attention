@@ -1,0 +1,11 @@
+step,command,recognized,kws_conf,wav,k,ref_x,ref_y,fovea_x,fovea_y,start_id,start,expected_id,expected,landed_id,verdict,correct,start_inside,prev_locked,locked_end,either,planned_either,rule,impossible,planned_impossible,mode,nearest_id,nearest_px,snap_px,trial_id,linguistic,visual,trial,batch,accuracy
+1,up,unknown,0.812,2aa787cf_nohash_3.wav,1,155.0,107.0,155.0,107.0,6,object 6 (bottom-right),3,object 3 (top-right),6,KWS WRONG - heard unknown,0,0,1,0,0,0,v2,0,0,random25,6,14.5,16.7,10_t04_b03,1,0,4,3,80.0
+2,up,up,0.835,a7216980_nohash_1.wav,1,155.0,107.0,156.0,24.0,6,object 6 (bottom-right),3,object 3 (top-right),3,OK,1,0,0,1,0,0,v2,0,0,random25,3,14.7,16.7,10_t04_b03,1,0,4,3,80.0
+3,left,left,0.91,4fd1443e_nohash_3.wav,1,156.0,24.0,86.0,21.0,3,object 3 (top-right),2,object 2 (top-mid),2,OK,1,0,1,1,0,0,v2,0,0,random25,2,11.5,16.7,10_t04_b03,1,0,4,3,80.0
+4,right,left,0.902,6e916de8_nohash_1.wav,1,86.0,21.0,15.0,20.0,2,object 2 (top-mid),3,object 3 (top-right),1,KWS WRONG - heard left,0,0,1,1,0,0,v2,0,0,random25,1,18.8,16.7,10_t04_b03,1,0,4,3,80.0
+5,down,down,0.843,8769c34c_nohash_2.wav,1,15.0,20.0,17.0,106.0,1,object 1 (top-left),4,object 4 (bottom-left),4,OK,1,0,1,1,0,0,v2,0,0,random25,4,14.7,16.7,10_t04_b03,1,0,4,3,80.0
+6,right,right,0.957,3f170018_nohash_0.wav,1,17.0,106.0,83.0,107.0,4,object 4 (bottom-left),5,object 5 (bottom-mid),5,OK,1,0,1,1,0,0,v2,0,0,random25,5,10.1,16.7,10_t04_b03,1,0,4,3,80.0
+7,up,up,0.898,2aa787cf_nohash_3.wav,1,83.0,107.0,85.0,21.0,5,object 5 (bottom-mid),2,object 2 (top-mid),2,OK,1,1,1,1,0,0,v2,0,0,random25,2,11.6,16.7,10_t04_b03,1,0,4,3,80.0
+8,down,down,0.878,e41a903b_nohash_4.wav,1,85.0,21.0,85.0,104.0,2,object 2 (top-mid),5,object 5 (bottom-mid),5,OK,1,0,1,1,0,0,v2,0,0,random25,5,6.7,16.7,10_t04_b03,1,0,4,3,80.0
+9,left,left,0.871,a6f2fd71_nohash_2.wav,1,85.0,104.0,18.0,106.0,5,object 5 (bottom-mid),4,object 4 (bottom-left),4,OK,1,1,1,1,0,0,v2,0,0,random25,4,13.9,16.7,10_t04_b03,1,0,4,3,80.0
+10,up,up,0.902,bfd26d6b_nohash_2.wav,1,18.0,106.0,14.0,21.0,4,object 4 (bottom-left),1,object 1 (top-left),1,OK,1,0,1,1,0,0,v2,0,0,random25,1,18.9,16.7,10_t04_b03,1,0,4,3,80.0

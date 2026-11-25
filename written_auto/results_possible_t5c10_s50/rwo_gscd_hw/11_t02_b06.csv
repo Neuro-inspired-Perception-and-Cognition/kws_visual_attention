@@ -1,0 +1,11 @@
+step,command,recognized,kws_conf,wav,k,ref_x,ref_y,fovea_x,fovea_y,start_id,start,expected_id,expected,landed_id,verdict,correct,start_inside,prev_locked,locked_end,either,planned_either,rule,impossible,planned_impossible,mode,nearest_id,nearest_px,snap_px,trial_id,linguistic,visual,trial,batch,accuracy
+1,right,right,0.902,8fe52b97_nohash_0.wav,1,76.0,58.0,130.0,46.0,2,object 2 (cube),3,object 3 (cylinder),3,OK,1,1,1,1,0,0,v2,0,0,random25,3,12.0,11.2,11_t02_b06,1,1,2,6,80.0
+2,left,left,0.867,a7216980_nohash_3.wav,1,130.0,46.0,77.0,55.0,3,object 3 (cylinder),2,object 2 (cube),2,OK,1,0,1,1,0,0,v2,0,0,random25,2,2.8,11.2,11_t02_b06,1,1,2,6,80.0
+3,left,left,0.843,6021f08b_nohash_0.wav,1,77.0,55.0,25.0,50.0,2,object 2 (cube),1,object 1 (ball),1,OK,1,1,1,1,0,0,v2,0,0,random25,1,11.4,11.2,11_t02_b06,1,1,2,6,80.0
+4,right,right,0.859,6736bc64_nohash_1.wav,1,25.0,50.0,76.0,58.0,1,object 1 (ball),2,object 2 (cube),2,OK,1,0,1,1,0,0,v2,0,0,random25,2,3.8,11.2,11_t02_b06,1,1,2,6,80.0
+5,left,unknown,0.835,85d2ac4b_nohash_1.wav,1,76.0,58.0,76.0,58.0,2,object 2 (cube),1,object 1 (ball),2,KWS WRONG - heard unknown,0,1,1,0,0,0,v2,0,0,random25,2,3.8,11.2,11_t02_b06,1,1,2,6,80.0
+6,left,left,0.929,e5e54cee_nohash_0.wav,1,76.0,58.0,25.0,50.0,2,object 2 (cube),1,object 1 (ball),1,OK,1,1,0,1,0,0,v2,0,0,random25,1,11.4,11.2,11_t02_b06,1,1,2,6,80.0
+7,right,right,0.859,bb05582b_nohash_3.wav,1,25.0,50.0,75.0,58.0,1,object 1 (ball),2,object 2 (cube),2,OK,1,0,1,1,0,0,v2,0,0,random25,2,4.7,11.2,11_t02_b06,1,1,2,6,80.0
+8,left,left,0.882,caf9fceb_nohash_0.wav,1,75.0,58.0,25.0,49.0,2,object 2 (cube),1,object 1 (ball),1,OK,1,1,1,1,0,0,v2,0,0,random25,1,11.9,11.2,11_t02_b06,1,1,2,6,80.0
+9,right,left,0.918,2005ca25_nohash_0.wav,1,25.0,49.0,22.0,54.0,1,object 1 (ball),2,object 2 (cube),1,KWS WRONG - heard left,0,0,1,0,0,0,v2,0,0,random25,1,12.9,11.2,11_t02_b06,1,1,2,6,80.0
+10,right,right,0.878,563aa4e6_nohash_0.wav,1,22.0,54.0,73.0,56.0,1,object 1 (ball),1,object 1 (ball),2,OK,1,0,0,1,1,1,v2,0,0,random25,2,6.4,11.2,11_t02_b06,1,1,2,6,80.0

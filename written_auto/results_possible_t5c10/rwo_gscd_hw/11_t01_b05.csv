@@ -1,0 +1,11 @@
+step,command,recognized,kws_conf,wav,k,ref_x,ref_y,fovea_x,fovea_y,start_id,start,expected_id,expected,landed_id,verdict,correct,start_inside,prev_locked,either,planned_either,rule,impossible,planned_impossible,mode,nearest_id,nearest_px,snap_px,trial_id,linguistic,visual,trial,batch,accuracy
+1,left,unknown,0.902,3b4f8f24_nohash_3.wav,1,83.0,58.0,83.0,58.0,2,object 2 (cube),1,object 1 (ball),2,KWS WRONG - heard unknown,0,1,1,0,0,v2,0,0,random25,2,11.3,12.2,11_t01_b05,1,1,1,5,60.0
+2,right,right,0.851,d9e9f554_nohash_0.wav,1,81.0,57.0,145.0,54.0,2,object 2 (cube),3,object 3 (cylinder),3,OK,1,1,0,0,0,v2,0,0,random25,3,16.3,12.2,11_t01_b05,1,1,1,5,60.0
+3,left,left,0.914,ca48dc76_nohash_1.wav,1,145.0,54.0,84.0,57.0,3,object 3 (cylinder),2,object 2 (cube),2,OK,1,0,1,0,0,v2,0,0,random25,2,12.5,12.2,11_t01_b05,1,1,1,5,60.0
+4,left,unknown,0.875,1cb788bc_nohash_0.wav,1,84.0,57.0,84.0,57.0,2,object 2 (cube),1,object 1 (ball),2,KWS WRONG - heard unknown,0,1,1,0,0,v2,0,0,random25,2,12.5,12.2,11_t01_b05,1,1,1,5,60.0
+5,left,left,0.875,c7dc7278_nohash_0.wav,1,82.0,56.0,17.0,66.0,2,object 2 (cube),1,object 1 (ball),1,OK,1,1,0,0,0,v2,0,0,random25,1,12.3,12.2,11_t01_b05,1,1,1,5,60.0
+6,right,right,0.824,81dc4a94_nohash_0.wav,1,17.0,66.0,79.0,81.0,1,object 1 (ball),2,object 2 (cube),2,OK,1,0,1,0,0,v2,0,0,random25,2,12.1,12.2,11_t01_b05,1,1,1,5,60.0
+7,left,left,0.882,80c45ed6_nohash_1.wav,1,79.0,81.0,16.0,68.0,2,object 2 (cube),1,object 1 (ball),1,OK,1,1,1,0,0,v2,0,0,random25,1,12.8,12.2,11_t01_b05,1,1,1,5,60.0
+8,right,right,0.937,b83c1acf_nohash_4.wav,1,16.0,68.0,76.0,82.0,1,object 1 (ball),2,object 2 (cube),2,OK,1,0,1,0,0,v2,0,0,random25,2,13.7,12.2,11_t01_b05,1,1,1,5,60.0
+9,right,none,0.667,5eb5fc74_nohash_0.wav,1,76.0,82.0,76.0,82.0,2,object 2 (cube),3,object 3 (cylinder),2,KWS WRONG - heard none,0,1,1,0,0,v2,0,0,random25,2,13.7,12.2,11_t01_b05,1,1,1,5,60.0
+10,left,unknown,0.894,ca4d5368_nohash_2.wav,1,78.0,83.0,78.0,83.0,2,object 2 (cube),1,object 1 (ball),2,KWS WRONG - heard unknown,0,0,0,0,0,v2,0,0,random25,2,14.2,12.2,11_t01_b05,1,1,1,5,60.0

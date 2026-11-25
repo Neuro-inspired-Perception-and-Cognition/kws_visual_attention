@@ -1,0 +1,11 @@
+step,command,recognized,kws_conf,wav,k,ref_x,ref_y,fovea_x,fovea_y,start_id,start,expected_id,expected,landed_id,verdict,correct,start_inside,prev_locked,locked_end,either,planned_either,rule,impossible,planned_impossible,mode,nearest_id,nearest_px,snap_px,trial_id,linguistic,visual,trial,batch,accuracy
+1,left,left,0.902,karolina_nohash_9.wav,1,85.0,71.0,17.0,65.0,2,object 2 (cube),1,object 1 (ball),1,OK,1,1,1,1,0,0,v2,0,0,random25,1,12.7,12.2,11_t02_b05,1,1,2,5,80.0
+2,right,right,0.859,marcin_nohash_4.wav,1,17.0,65.0,79.0,81.0,1,object 1 (ball),2,object 2 (cube),2,OK,1,0,1,1,0,0,v2,0,0,random25,2,12.1,12.2,11_t02_b05,1,1,2,5,80.0
+3,left,left,0.827,piotr_nohash_18.wav,1,79.0,81.0,15.0,74.0,2,object 2 (cube),1,object 1 (ball),1,OK,1,1,1,1,0,0,v2,0,0,random25,1,14.1,12.2,11_t02_b05,1,1,2,5,80.0
+4,right,unknown,0.827,mateusz_nohash_5.wav,1,15.0,74.0,15.0,74.0,1,object 1 (ball),2,object 2 (cube),1,KWS WRONG - heard unknown,0,0,1,0,0,0,v2,0,0,random25,1,14.1,12.2,11_t02_b05,1,1,2,5,80.0
+5,right,right,0.875,tobias_nohash_1.wav,1,14.0,72.0,77.0,83.0,1,object 1 (ball),2,object 2 (cube),2,OK,1,0,0,1,0,0,v2,0,0,random25,2,14.4,12.2,11_t02_b05,1,1,2,5,80.0
+6,right,right,0.863,piotr_nohash_14.wav,1,77.0,83.0,145.0,83.0,2,object 2 (cube),3,object 3 (cylinder),3,OK,1,0,1,1,0,0,v2,0,0,random25,3,16.9,12.2,11_t02_b05,1,1,2,5,80.0
+7,left,left,0.839,mateusz_nohash_9.wav,1,145.0,83.0,82.0,81.0,3,object 3 (cylinder),2,object 2 (cube),2,OK,1,0,1,1,0,0,v2,0,0,random25,2,12.1,12.2,11_t02_b05,1,1,2,5,80.0
+8,right,right,0.851,tobias_nohash_9.wav,1,82.0,81.0,145.0,84.0,2,object 2 (cube),3,object 3 (cylinder),3,OK,1,1,1,1,0,0,v2,0,0,random25,3,17.8,12.2,11_t02_b05,1,1,2,5,80.0
+9,left,none,0.776,jagoda_nohash_1.wav,1,145.0,84.0,145.0,84.0,3,object 3 (cylinder),2,object 2 (cube),3,KWS WRONG - heard none,0,0,1,0,0,0,v2,0,0,random25,3,17.8,12.2,11_t02_b05,1,1,2,5,80.0
+10,left,left,0.859,marcin_nohash_2.wav,1,145.0,83.0,85.0,73.0,3,object 3 (cylinder),2,object 2 (cube),2,OK,1,0,0,1,0,0,v2,0,0,random25,2,6.2,12.2,11_t02_b05,1,1,2,5,80.0

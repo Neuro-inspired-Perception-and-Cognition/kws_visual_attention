@@ -1,0 +1,11 @@
+step,command,recognized,kws_conf,wav,k,ref_x,ref_y,fovea_x,fovea_y,start_id,start,expected_id,expected,landed_id,verdict,correct,start_inside,prev_locked,locked_end,either,planned_either,rule,impossible,planned_impossible,mode,nearest_id,nearest_px,snap_px,trial_id,linguistic,visual,trial,batch,accuracy
+1,up,up,0.867,cd85758f_nohash_1.wav,1,28.0,120.0,33.0,75.0,7,object 7 (moon),4,object 4 (heart),4,OK,1,0,1,1,0,0,v2,0,0,random25,4,13.3,12.5,11_t03_b10,1,1,3,10,80.0
+2,down,down,0.941,a4e8a997_nohash_0.wav,1,33.0,75.0,30.0,124.0,4,object 4 (heart),7,object 7 (moon),7,OK,1,0,1,0,0,0,v2,0,0,random25,7,14.5,12.5,11_t03_b10,1,1,3,10,80.0
+3,up,up,0.882,893705bb_nohash_8.wav,1,30.0,124.0,32.0,75.0,7,object 7 (moon),4,object 4 (heart),4,OK,1,0,0,1,1,1,v2,0,0,random25,4,14.0,12.5,11_t03_b10,1,1,3,10,80.0
+4,right,right,0.871,3df9a3d4_nohash_0.wav,1,32.0,75.0,74.0,74.0,4,object 4 (heart),5,object 5 (diamond),5,OK,1,0,1,1,0,0,v2,0,0,random25,5,15.1,12.5,11_t03_b10,1,1,3,10,80.0
+5,down,down,0.949,95ba4996_nohash_0.wav,1,74.0,74.0,91.0,124.0,5,object 5 (diamond),8,object 8 (tree),8,OK,1,0,1,0,0,0,v2,0,0,random25,8,13.4,12.5,11_t03_b10,1,1,3,10,80.0
+6,left,left,0.855,d5b963aa_nohash_0.wav,1,91.0,124.0,18.0,123.0,8,object 8 (tree),7,object 7 (moon),0,WRONG - expected object 7 (moon),0,0,0,0,1,1,v2,0,0,random25,7,21.8,12.5,11_t03_b10,1,1,3,10,80.0
+7,right,right,0.867,0cb74144_nohash_2.wav,1,18.0,123.0,30.0,128.0,0,background,7,object 7 (moon),7,OK,1,0,0,1,1,1,v2,0,0,random25,7,18.2,12.5,11_t03_b10,1,1,3,10,80.0
+8,up,up,0.824,8769c34c_nohash_1.wav,1,30.0,128.0,31.0,71.0,7,object 7 (moon),4,object 4 (heart),4,OK,1,0,1,1,0,0,v2,0,0,random25,4,12.2,12.5,11_t03_b10,1,1,3,10,80.0
+9,up,up,0.902,c22d3f18_nohash_0.wav,1,31.0,71.0,41.0,19.0,4,object 4 (heart),1,object 1 (apple),1,OK,1,0,1,1,0,0,v2,0,0,random25,1,3.5,12.5,11_t03_b10,1,1,3,10,80.0
+10,down,down,0.898,b83c1acf_nohash_0.wav,1,41.0,19.0,25.0,119.0,1,object 1 (apple),4,object 4 (heart),7,WRONG - expected object 4 (heart),0,1,1,1,0,0,v2,0,0,random25,7,13.8,12.5,11_t03_b10,1,1,3,10,80.0

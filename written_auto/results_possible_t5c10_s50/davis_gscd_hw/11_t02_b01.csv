@@ -1,0 +1,11 @@
+step,command,recognized,kws_conf,wav,k,ref_x,ref_y,fovea_x,fovea_y,start_id,start,expected_id,expected,landed_id,verdict,correct,start_inside,prev_locked,locked_end,either,planned_either,rule,impossible,planned_impossible,mode,nearest_id,nearest_px,snap_px,trial_id,linguistic,visual,trial,batch,accuracy
+1,left,left,0.878,d5b963aa_nohash_0.wav,1,44.0,100.0,24.0,106.0,3,object 3 (bottom-left),0,background,3,no object that way,1,1,1,0,0,0,v2,1,0,random25,3,29.7,20.3,11_t02_b01,1,1,2,1,80.0
+2,right,unknown,0.894,7bae88ed_nohash_0.wav,1,24.0,106.0,24.0,106.0,3,object 3 (bottom-left),3,object 3 (bottom-left),3,KWS WRONG - heard unknown,0,0,0,0,1,1,v2,0,0,random25,3,29.7,20.3,11_t02_b01,1,1,2,1,80.0
+3,up,up,0.902,1f653d27_nohash_0.wav,1,24.0,106.0,39.0,27.0,3,object 3 (bottom-left),1,object 1 (top-left),1,OK,1,0,0,1,1,1,v2,0,0,random25,1,15.6,20.3,11_t02_b01,1,1,2,1,80.0
+4,down,down,0.82,f17d21b5_nohash_0.wav,1,39.0,27.0,44.0,100.0,1,object 1 (top-left),3,object 3 (bottom-left),3,OK,1,0,1,1,0,0,v2,0,0,random25,3,9.1,20.3,11_t02_b01,1,1,2,1,80.0
+5,right,right,0.882,e0c782d5_nohash_4.wav,1,44.0,100.0,127.0,103.0,3,object 3 (bottom-left),4,object 4 (bottom-right),4,OK,1,1,1,1,0,0,v2,0,0,random25,4,5.5,20.3,11_t02_b01,1,1,2,1,80.0
+6,up,up,0.91,b11a05d2_nohash_0.wav,1,127.0,103.0,128.0,29.0,4,object 4 (bottom-right),2,object 2 (top-right),2,OK,1,1,1,1,0,0,v2,0,0,random25,2,6.7,20.3,11_t02_b01,1,1,2,1,80.0
+7,left,left,0.835,cfde27ba_nohash_0.wav,1,128.0,29.0,55.0,21.0,2,object 2 (top-right),1,object 1 (top-left),1,OK,1,1,1,1,0,0,v2,0,0,random25,1,10.5,20.3,11_t02_b01,1,1,2,1,80.0
+8,right,right,0.91,c9b5ff26_nohash_1.wav,1,55.0,21.0,125.0,26.0,1,object 1 (top-left),2,object 2 (top-right),2,OK,1,1,1,1,0,0,v2,0,0,random25,2,6.6,20.3,11_t02_b01,1,1,2,1,80.0
+9,left,unknown,0.82,bb05582b_nohash_1.wav,1,125.0,26.0,125.0,26.0,2,object 2 (top-right),1,object 1 (top-left),2,KWS WRONG - heard unknown,0,1,1,0,0,0,v2,0,0,random25,2,6.6,20.3,11_t02_b01,1,1,2,1,80.0
+10,down,down,0.953,a4e8a997_nohash_0.wav,1,126.0,26.0,136.0,104.0,2,object 2 (top-right),4,object 4 (bottom-right),4,OK,1,1,0,1,0,0,v2,0,0,random25,4,14.1,20.3,11_t02_b01,1,1,2,1,80.0

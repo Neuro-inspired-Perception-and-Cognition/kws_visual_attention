@@ -1,0 +1,479 @@
+trial 11_t03_b09  (linguistic=1 visual=1 trial=3 batch=9)
+events : /media/pwz/KINGSTON/NAS-KWS/Experiments/Real World Objects-20261116T144614Z-1-001/Real World Objects/raw/events/4_objects_real_jitter_346x260.npy
+mask   : stimuli/ground_truth_masks/rwo_4_objects_real_jitter_346x260.mask.npy
+result : /home/pwz/Repo/kws_visual_attention/written_auto/results_live_speech_s50/11_t03_b09.csv   (limit 10 commands)
+Using device: cpu
+Loaded events        : 1450705  span 30000 ms
+Processing resolution: 173 x 130
+Windows              : 300 @ 100 ms  (loop=True)
+note: snap clamped to 9.4 px around each shape (shapes are 20.8 px apart edge to edge)
+Ground truth         : 173x130, 4 objects, radius 11.7 px, snap 9.4 px, spacing 44.3 px
+
+--- Type commands below ---
+
+win     0 | pan  | cmd=None   | fovea=(43,84) | attended=(43,84) | travel=  0.0 | M@att=382.5                 
+win     1 | pan  | cmd=None   | fovea=(43,86) | attended=(43,85) | travel=  0.0 | M@att=572.8                 
+win     2 | pan  | cmd=None   | fovea=(43,87) | attended=(43,86) | travel=  0.0 | M@att=667.8                 
+win     3 | pan  | cmd=None   | fovea=(43,86) | attended=(43,86) | travel=  0.0 | M@att=716.4                 
+win     4 | pan  | cmd=None   | fovea=(43,86) | attended=(43,86) | travel=  0.0 | M@att=740.7                 
+win     5 | pan  | cmd=None   | fovea=(42,84) | attended=(43,85) | travel=  0.0 | M@att=750.9                 
+win     6 | pan  | cmd=None   | fovea=(43,85) | attended=(43,85) | travel=  0.0 | M@att=758.0                 
+win     7 | pan  | cmd=None   | fovea=(43,85) | attended=(43,85) | travel=  0.0 | M@att=761.5                 
+win     8 | pan  | cmd=None   | fovea=(43,87) | attended=(43,86) | travel=  0.0 | M@att=761.6                 
+win     9 | pan  | cmd=None   | fovea=(44,87) | attended=(43,86) | travel=  0.0 | M@att=762.5                 
+win    10 | pan  | cmd=None   | fovea=(43,86) | attended=(43,86) | travel=  0.0 | M@att=763.8                 
+win    11 | pan  | cmd=None   | fovea=(42,85) | attended=(43,86) | travel=  0.0 | M@att=763.4                 
+win    12 | pan  | cmd=None   | fovea=(44,85) | attended=(43,85) | travel=  0.0 | M@att=763.1                 
+win    13 | pan  | cmd=None   | fovea=(43,85) | attended=(43,85) | travel=  0.0 | M@att=764.1                 
+win    14 | pan  | cmd=None   | fovea=(43,86) | attended=(43,85) | travel=  0.0 | M@att=764.2                 
+win    15 | pan  | cmd=None   | fovea=(43,85) | attended=(43,85) | travel=  0.0 | M@att=764.6                 
+win    16 | pan  | cmd=None   | fovea=(42,86) | attended=(42,86) | travel=  0.0 | M@att=763.7                 
+win    17 | pan  | cmd=None   | fovea=(43,85) | attended=(43,85) | travel=  0.0 | M@att=764.3                 
+win    18 | pan  | cmd=None   | fovea=(41,85) | attended=(42,85) | travel=  0.0 | M@att=763.5                 
+win    19 | pan  | cmd=None   | fovea=(42,85) | attended=(42,85) | travel=  0.0 | M@att=764.2                 
+win    20 | pan  | cmd=None   | fovea=(43,85) | attended=(42,85) | travel=  0.0 | M@att=764.1                 
+win    21 | pan  | cmd=None   | fovea=(43,87) | attended=(43,86) | travel=  0.0 | M@att=763.2                 
+win    22 | pan  | cmd=None   | fovea=(43,84) | attended=(43,85) | travel=  0.0 | M@att=762.2                 
+win    23 | pan  | cmd=None   | fovea=(42,85) | attended=(42,85) | travel=  0.0 | M@att=763.0                 
+win    24 | pan  | cmd=None   | fovea=(43,85) | attended=(43,85) | travel=  0.0 | M@att=763.5                 
+win    25 | pan  | cmd=None   | fovea=(43,86) | attended=(43,85) | travel=  0.0 | M@att=763.5                 
+win    26 | pan  | cmd=None   | fovea=(43,84) | attended=(43,85) | travel=  0.0 | M@att=763.6                 
+win    27 | pan  | cmd=None   | fovea=(42,83) | attended=(42,84) | travel=  0.0 | M@att=761.4                 
+win    28 | pan  | cmd=None   | fovea=(43,85) | attended=(43,84) | travel=  0.0 | M@att=762.5                 
+win    29 | pan  | cmd=None   | fovea=(42,86) | attended=(42,85) | travel=  0.0 | M@att=762.6                 
+win    30 | pan  | cmd=None   | fovea=(41,84) | attended=(42,85) | travel=  0.0 | M@att=762.7                 
+win    31 | pan  | cmd=None   | fovea=(41,85) | attended=(41,85) | travel=  0.0 | M@att=763.3                 
+win    32 | pan  | cmd=None   | fovea=(42,85) | attended=(42,85) | travel=  0.0 | M@att=764.0                 
+win    33 | pan  | cmd=None   | fovea=(43,84) | attended=(43,84) | travel=  0.0 | M@att=762.9                 
+win    34 | pan  | cmd=None   | fovea=(43,86) | attended=(43,85) | travel=  0.0 | M@att=763.3                 
+win    35 | pan  | cmd=None   | fovea=(42,86) | attended=(42,86) | travel=  0.0 | M@att=763.6                 
+win    36 | pan  | cmd=None   | fovea=(42,85) | attended=(42,85) | travel=  0.0 | M@att=764.2                 
+win    37 | pan  | cmd=None   | fovea=(43,86) | attended=(43,86) | travel=  0.0 | M@att=763.6                 
+win    38 | pan  | cmd=None   | fovea=(41,86) | attended=(42,86) | travel=  0.0 | M@att=763.6                 
+win    39 | pan  | cmd=None   | fovea=(42,86) | attended=(42,86) | travel=  0.0 | M@att=764.3                 
+win    40 | pan  | cmd=None   | fovea=(42,85) | attended=(42,85) | travel=  0.0 | M@att=764.4                 
+win    41 | pan  | cmd=None   | fovea=(43,87) | attended=(42,86) | travel=  0.0 | M@att=763.5                 
+win    42 | pan  | cmd=None   | fovea=(43,85) | attended=(43,85) | travel=  0.0 | M@att=763.0                 
+win    43 | pan  | cmd=None   | fovea=(43,84) | attended=(43,85) | travel=  0.0 | M@att=763.2                 
+win    44 | pan  | cmd=None   | fovea=(42,86) | attended=(42,85) | travel=  0.0 | M@att=762.2                 
+win    45 | pan  | cmd=None   | fovea=(43,85) | attended=(43,85) | travel=  0.0 | M@att=763.5                 
+win    46 | pan  | cmd=None   | fovea=(42,85) | attended=(42,85) | travel=  0.0 | M@att=763.7                 
+  -> command set: 'right' (conf=0.878)  [0 logged, 9 left]
+win    47 | pan  | cmd=right  | fovea=(50,85) | attended=(42,85) | travel=  8.0 | M@att=763.5                 
+win    48 | pan  | cmd=right  | fovea=(58,85) | attended=(43,85) | travel= 16.0 | M@att=753.0                 
+win    49 | pan  | cmd=right  | fovea=(66,85) | attended=(45,85) | travel= 24.0 | M@att=721.9                 
+win    50 | pan  | cmd=right  | fovea=(74,85) | attended=(49,85) | travel= 32.0 | M@att=658.7                 
+win    51 | pan  | cmd=right  | fovea=(82,85) | attended=(57,85) | travel= 40.0 | M@att=504.3                 
+win    52 | pan  | cmd=right  | fovea=(90,85) | attended=(65,85) | travel= 48.0 | M@att=285.3                 
+win    53 | LOCK | cmd=right  | fovea=(116,99) | attended=(116,99) | travel= 56.0 | M@att=226.6               
+win    54 | LOCK | cmd=right  | fovea=(116,99) | attended=(118,100) | travel= 75.3 | M@att=348.5              
+win    55 | LOCK | cmd=right  | fovea=(116,99) | attended=(120,101) | travel= 75.3 | M@att=372.2              
+win    56 | LOCK | cmd=right  | fovea=(116,99) | attended=(119,101) | travel= 75.3 | M@att=375.0              
+win    57 | LOCK | cmd=right  | fovea=(116,99) | attended=(119,100) | travel= 75.3 | M@att=365.4              
+win    58 | LOCK | cmd=right  | fovea=(116,99) | attended=(118,100) | travel= 75.3 | M@att=362.2              
+win    59 | LOCK | cmd=right  | fovea=(116,99) | attended=(119,100) | travel= 75.3 | M@att=380.7              
+win    60 | LOCK | cmd=right  | fovea=(116,99) | attended=(119,100) | travel= 75.3 | M@att=370.0              
+win    61 | LOCK | cmd=right  | fovea=(116,99) | attended=(119,101) | travel= 75.3 | M@att=385.2              
+win    62 | LOCK | cmd=right  | fovea=(116,99) | attended=(119,101) | travel= 75.3 | M@att=380.6              
+win    63 | LOCK | cmd=right  | fovea=(116,99) | attended=(119,101) | travel= 75.3 | M@att=395.3              
+win    64 | LOCK | cmd=right  | fovea=(116,99) | attended=(119,100) | travel= 75.3 | M@att=382.0              
+win    65 | LOCK | cmd=right  | fovea=(116,99) | attended=(119,100) | travel= 75.3 | M@att=358.4              
+win    66 | LOCK | cmd=right  | fovea=(116,99) | attended=(119,101) | travel= 75.3 | M@att=348.4              
+win    67 | LOCK | cmd=right  | fovea=(116,99) | attended=(119,101) | travel= 75.3 | M@att=352.8              
+win    68 | LOCK | cmd=right  | fovea=(116,99) | attended=(119,101) | travel= 75.3 | M@att=349.8              
+win    69 | LOCK | cmd=right  | fovea=(116,99) | attended=(119,101) | travel= 75.3 | M@att=346.5              
+win    70 | LOCK | cmd=right  | fovea=(116,99) | attended=(118,101) | travel= 75.3 | M@att=350.7              
+win    71 | LOCK | cmd=right  | fovea=(116,99) | attended=(118,102) | travel= 75.3 | M@att=344.7              
+win    72 | LOCK | cmd=right  | fovea=(116,99) | attended=(118,101) | travel= 75.3 | M@att=360.2              
+win    73 | LOCK | cmd=right  | fovea=(116,99) | attended=(120,100) | travel= 75.3 | M@att=335.9              
+win    74 | LOCK | cmd=right  | fovea=(116,99) | attended=(119,100) | travel= 75.3 | M@att=366.0              
+win    75 | LOCK | cmd=right  | fovea=(116,99) | attended=(118,100) | travel= 75.3 | M@att=372.5              
+win    76 | LOCK | cmd=right  | fovea=(116,99) | attended=(118,101) | travel= 75.3 | M@att=348.2              
+win    77 | LOCK | cmd=right  | fovea=(116,99) | attended=(118,101) | travel= 75.3 | M@att=356.8              
+win    78 | LOCK | cmd=right  | fovea=(116,99) | attended=(117,100) | travel= 75.3 | M@att=394.6              
+win    79 | LOCK | cmd=right  | fovea=(116,99) | attended=(118,100) | travel= 75.3 | M@att=396.8              
+win    80 | LOCK | cmd=right  | fovea=(116,99) | attended=(118,101) | travel= 75.3 | M@att=382.4              
+win    81 | LOCK | cmd=right  | fovea=(116,99) | attended=(119,101) | travel= 75.3 | M@att=406.7              
+win    82 | LOCK | cmd=right  | fovea=(116,99) | attended=(118,100) | travel= 75.3 | M@att=386.9              
+win    83 | LOCK | cmd=right  | fovea=(116,99) | attended=(119,100) | travel= 75.3 | M@att=388.2              
+win    84 | LOCK | cmd=right  | fovea=(116,99) | attended=(120,100) | travel= 75.3 | M@att=370.3              
+win    85 | LOCK | cmd=right  | fovea=(116,99) | attended=(119,101) | travel= 75.3 | M@att=388.7              
+win    86 | LOCK | cmd=right  | fovea=(116,99) | attended=(119,101) | travel= 75.3 | M@att=378.1              
+  -> command set: 'left' (conf=0.922)  [1 logged, 8 left]
+win    87 | pan  | cmd=left   | fovea=(108,99) | attended=(119,100) | travel=  8.0 | M@att=373.5              
+win    88 | pan  | cmd=left   | fovea=(100,99) | attended=(118,101) | travel= 16.0 | M@att=351.3              
+win    89 | pan  | cmd=left   | fovea=(92,99) | attended=(116,101) | travel= 24.0 | M@att=324.2               
+win    90 | pan  | cmd=left   | fovea=(84,99) | attended=(109,99) | travel= 32.0 | M@att=269.6                
+win    91 | pan  | cmd=left   | fovea=(76,99) | attended=(54,88) | travel= 40.0 | M@att=331.5                 
+win    92 | pan  | cmd=left   | fovea=(68,99) | attended=(49,87) | travel= 48.0 | M@att=408.0                 
+win    93 | LOCK | cmd=left   | fovea=(47,87) | attended=(47,87) | travel= 56.0 | M@att=466.3                 
+win    94 | LOCK | cmd=left   | fovea=(47,87) | attended=(44,86) | travel= 70.0 | M@att=606.9                 
+win    95 | LOCK | cmd=left   | fovea=(47,87) | attended=(45,85) | travel= 70.0 | M@att=682.5                 
+win    96 | LOCK | cmd=left   | fovea=(47,87) | attended=(45,86) | travel= 70.0 | M@att=721.7                 
+win    97 | LOCK | cmd=left   | fovea=(47,87) | attended=(43,85) | travel= 70.0 | M@att=730.9                 
+win    98 | LOCK | cmd=left   | fovea=(47,87) | attended=(43,86) | travel= 70.0 | M@att=743.8                 
+win    99 | LOCK | cmd=left   | fovea=(47,87) | attended=(43,86) | travel= 70.0 | M@att=749.0                 
+win   100 | LOCK | cmd=left   | fovea=(47,87) | attended=(44,86) | travel= 70.0 | M@att=753.0                 
+win   101 | LOCK | cmd=left   | fovea=(47,87) | attended=(43,85) | travel= 70.0 | M@att=752.9                 
+win   102 | LOCK | cmd=left   | fovea=(47,87) | attended=(43,85) | travel= 70.0 | M@att=754.1                 
+win   103 | LOCK | cmd=left   | fovea=(47,87) | attended=(43,86) | travel= 70.0 | M@att=756.1                 
+win   104 | LOCK | cmd=left   | fovea=(47,87) | attended=(44,86) | travel= 70.0 | M@att=757.7                 
+win   105 | LOCK | cmd=left   | fovea=(47,87) | attended=(43,86) | travel= 70.0 | M@att=756.8                 
+win   106 | LOCK | cmd=left   | fovea=(47,87) | attended=(43,86) | travel= 70.0 | M@att=755.8                 
+win   107 | LOCK | cmd=left   | fovea=(47,87) | attended=(43,86) | travel= 70.0 | M@att=756.1                 
+win   108 | LOCK | cmd=left   | fovea=(47,87) | attended=(43,85) | travel= 70.0 | M@att=755.0                 
+win   109 | LOCK | cmd=left   | fovea=(47,87) | attended=(44,86) | travel= 70.0 | M@att=756.8                 
+win   110 | LOCK | cmd=left   | fovea=(47,87) | attended=(43,85) | travel= 70.0 | M@att=750.3                 
+win   111 | LOCK | cmd=left   | fovea=(47,87) | attended=(43,86) | travel= 70.0 | M@att=753.9                 
+win   112 | LOCK | cmd=left   | fovea=(47,87) | attended=(43,85) | travel= 70.0 | M@att=754.4                 
+win   113 | LOCK | cmd=left   | fovea=(47,87) | attended=(44,85) | travel= 70.0 | M@att=756.0                 
+win   114 | LOCK | cmd=left   | fovea=(47,87) | attended=(43,86) | travel= 70.0 | M@att=756.1                 
+win   115 | LOCK | cmd=left   | fovea=(47,87) | attended=(44,86) | travel= 70.0 | M@att=756.9                 
+win   116 | LOCK | cmd=left   | fovea=(47,87) | attended=(44,86) | travel= 70.0 | M@att=757.6                 
+win   117 | LOCK | cmd=left   | fovea=(47,87) | attended=(43,85) | travel= 70.0 | M@att=755.9                 
+win   118 | LOCK | cmd=left   | fovea=(47,87) | attended=(43,86) | travel= 70.0 | M@att=756.3                 
+win   119 | LOCK | cmd=left   | fovea=(47,87) | attended=(43,86) | travel= 70.0 | M@att=756.7                 
+win   120 | LOCK | cmd=left   | fovea=(47,87) | attended=(44,85) | travel= 70.0 | M@att=756.0                 
+win   121 | LOCK | cmd=left   | fovea=(47,87) | attended=(44,85) | travel= 70.0 | M@att=757.1                 
+win   122 | LOCK | cmd=left   | fovea=(47,87) | attended=(44,86) | travel= 70.0 | M@att=757.3                 
+win   123 | LOCK | cmd=left   | fovea=(47,87) | attended=(44,86) | travel= 70.0 | M@att=758.8                 
+  -> command set: 'right' (conf=0.914)  [2 logged, 7 left]
+win   124 | pan  | cmd=right  | fovea=(55,87) | attended=(44,85) | travel=  8.0 | M@att=758.0                 
+win   125 | pan  | cmd=right  | fovea=(63,87) | attended=(44,85) | travel= 16.0 | M@att=735.4                 
+win   126 | pan  | cmd=right  | fovea=(71,87) | attended=(47,85) | travel= 24.0 | M@att=677.8                 
+win   127 | pan  | cmd=right  | fovea=(79,87) | attended=(54,87) | travel= 32.0 | M@att=533.8                 
+win   128 | pan  | cmd=right  | fovea=(87,87) | attended=(62,87) | travel= 40.0 | M@att=350.5                 
+win   129 | pan  | cmd=right  | fovea=(95,87) | attended=(112,99) | travel= 48.0 | M@att=201.0                
+win   130 | LOCK | cmd=right  | fovea=(112,98) | attended=(112,98) | travel= 56.0 | M@att=231.4               
+win   131 | LOCK | cmd=right  | fovea=(112,98) | attended=(116,100) | travel= 65.9 | M@att=293.4              
+win   132 | LOCK | cmd=right  | fovea=(112,98) | attended=(116,100) | travel= 65.9 | M@att=343.7              
+win   133 | LOCK | cmd=right  | fovea=(112,98) | attended=(117,100) | travel= 65.9 | M@att=342.1              
+win   134 | LOCK | cmd=right  | fovea=(112,98) | attended=(118,100) | travel= 65.9 | M@att=322.0              
+win   135 | LOCK | cmd=right  | fovea=(112,98) | attended=(118,100) | travel= 65.9 | M@att=287.2              
+win   136 | LOCK | cmd=right  | fovea=(112,98) | attended=(117,100) | travel= 65.9 | M@att=289.3              
+win   137 | LOCK | cmd=right  | fovea=(112,98) | attended=(117,100) | travel= 65.9 | M@att=340.4              
+win   138 | LOCK | cmd=right  | fovea=(112,98) | attended=(117,100) | travel= 65.9 | M@att=334.8              
+win   139 | LOCK | cmd=right  | fovea=(112,98) | attended=(117,101) | travel= 65.9 | M@att=322.5              
+win   140 | LOCK | cmd=right  | fovea=(112,98) | attended=(118,101) | travel= 65.9 | M@att=343.1              
+win   141 | LOCK | cmd=right  | fovea=(112,98) | attended=(117,100) | travel= 65.9 | M@att=342.5              
+win   142 | LOCK | cmd=right  | fovea=(112,98) | attended=(118,101) | travel= 65.9 | M@att=334.8              
+win   143 | LOCK | cmd=right  | fovea=(112,98) | attended=(117,100) | travel= 65.9 | M@att=306.6              
+win   144 | LOCK | cmd=right  | fovea=(112,98) | attended=(117,100) | travel= 65.9 | M@att=357.6              
+win   145 | LOCK | cmd=right  | fovea=(112,98) | attended=(119,100) | travel= 65.9 | M@att=378.3              
+win   146 | LOCK | cmd=right  | fovea=(112,98) | attended=(118,100) | travel= 65.9 | M@att=361.3              
+win   147 | LOCK | cmd=right  | fovea=(112,98) | attended=(118,100) | travel= 65.9 | M@att=372.4              
+win   148 | LOCK | cmd=right  | fovea=(112,98) | attended=(119,100) | travel= 65.9 | M@att=359.9              
+win   149 | LOCK | cmd=right  | fovea=(112,98) | attended=(119,100) | travel= 65.9 | M@att=379.9              
+win   150 | LOCK | cmd=right  | fovea=(112,98) | attended=(119,100) | travel= 65.9 | M@att=374.2              
+win   151 | LOCK | cmd=right  | fovea=(112,98) | attended=(119,100) | travel= 65.9 | M@att=364.0              
+win   152 | LOCK | cmd=right  | fovea=(112,98) | attended=(118,100) | travel= 65.9 | M@att=349.2              
+win   153 | LOCK | cmd=right  | fovea=(112,98) | attended=(118,100) | travel= 65.9 | M@att=369.1              
+win   154 | LOCK | cmd=right  | fovea=(112,98) | attended=(118,100) | travel= 65.9 | M@att=360.7              
+win   155 | LOCK | cmd=right  | fovea=(112,98) | attended=(118,100) | travel= 65.9 | M@att=367.4              
+win   156 | LOCK | cmd=right  | fovea=(112,98) | attended=(118,100) | travel= 65.9 | M@att=356.1              
+win   157 | LOCK | cmd=right  | fovea=(112,98) | attended=(119,100) | travel= 65.9 | M@att=341.3              
+win   158 | LOCK | cmd=right  | fovea=(112,98) | attended=(118,100) | travel= 65.9 | M@att=355.8              
+win   159 | LOCK | cmd=right  | fovea=(112,98) | attended=(118,100) | travel= 65.9 | M@att=375.6              
+win   160 | LOCK | cmd=right  | fovea=(112,98) | attended=(118,101) | travel= 65.9 | M@att=351.8              
+win   161 | LOCK | cmd=right  | fovea=(112,98) | attended=(118,101) | travel= 65.9 | M@att=368.5              
+win   162 | LOCK | cmd=right  | fovea=(112,98) | attended=(117,101) | travel= 65.9 | M@att=374.4              
+win   163 | LOCK | cmd=right  | fovea=(112,98) | attended=(118,100) | travel= 65.9 | M@att=359.2              
+  -> command set: 'left' (conf=0.929)  [3 logged, 6 left]
+win   164 | pan  | cmd=left   | fovea=(104,98) | attended=(118,101) | travel=  8.0 | M@att=349.0              
+win   165 | pan  | cmd=left   | fovea=(96,98) | attended=(117,100) | travel= 16.0 | M@att=348.4               
+win   166 | pan  | cmd=left   | fovea=(88,98) | attended=(113,98) | travel= 24.0 | M@att=326.2                
+win   167 | pan  | cmd=left   | fovea=(80,98) | attended=(56,91) | travel= 32.0 | M@att=309.0                 
+win   168 | pan  | cmd=left   | fovea=(72,98) | attended=(50,88) | travel= 40.0 | M@att=381.5                 
+win   169 | pan  | cmd=left   | fovea=(64,98) | attended=(48,87) | travel= 48.0 | M@att=444.9                 
+win   170 | LOCK | cmd=left   | fovea=(47,87) | attended=(47,87) | travel= 56.0 | M@att=513.8                 
+win   171 | LOCK | cmd=left   | fovea=(47,87) | attended=(45,86) | travel= 65.9 | M@att=631.3                 
+win   172 | LOCK | cmd=left   | fovea=(47,87) | attended=(44,86) | travel= 65.9 | M@att=694.9                 
+win   173 | LOCK | cmd=left   | fovea=(47,87) | attended=(44,86) | travel= 65.9 | M@att=727.3                 
+win   174 | LOCK | cmd=left   | fovea=(47,87) | attended=(44,86) | travel= 65.9 | M@att=743.7                 
+win   175 | LOCK | cmd=left   | fovea=(47,87) | attended=(44,86) | travel= 65.9 | M@att=749.2                 
+win   176 | LOCK | cmd=left   | fovea=(47,87) | attended=(43,86) | travel= 65.9 | M@att=752.1                 
+win   177 | LOCK | cmd=left   | fovea=(47,87) | attended=(43,85) | travel= 65.9 | M@att=752.5                 
+win   178 | LOCK | cmd=left   | fovea=(47,87) | attended=(43,86) | travel= 65.9 | M@att=754.6                 
+win   179 | LOCK | cmd=left   | fovea=(47,87) | attended=(44,86) | travel= 65.9 | M@att=756.6                 
+win   180 | LOCK | cmd=left   | fovea=(47,87) | attended=(44,86) | travel= 65.9 | M@att=758.1                 
+win   181 | LOCK | cmd=left   | fovea=(47,87) | attended=(44,86) | travel= 65.9 | M@att=759.5                 
+win   182 | LOCK | cmd=left   | fovea=(47,87) | attended=(44,86) | travel= 65.9 | M@att=757.4                 
+win   183 | LOCK | cmd=left   | fovea=(47,87) | attended=(44,86) | travel= 65.9 | M@att=757.2                 
+win   184 | LOCK | cmd=left   | fovea=(47,87) | attended=(44,85) | travel= 65.9 | M@att=755.4                 
+win   185 | LOCK | cmd=left   | fovea=(47,87) | attended=(43,85) | travel= 65.9 | M@att=755.4                 
+win   186 | LOCK | cmd=left   | fovea=(47,87) | attended=(44,85) | travel= 65.9 | M@att=757.4                 
+win   187 | LOCK | cmd=left   | fovea=(47,87) | attended=(43,86) | travel= 65.9 | M@att=755.9                 
+win   188 | LOCK | cmd=left   | fovea=(47,87) | attended=(43,86) | travel= 65.9 | M@att=756.4                 
+win   189 | LOCK | cmd=left   | fovea=(47,87) | attended=(44,86) | travel= 65.9 | M@att=757.8                 
+win   190 | LOCK | cmd=left   | fovea=(47,87) | attended=(44,86) | travel= 65.9 | M@att=759.0                 
+win   191 | LOCK | cmd=left   | fovea=(47,87) | attended=(44,86) | travel= 65.9 | M@att=759.3                 
+win   192 | LOCK | cmd=left   | fovea=(47,87) | attended=(44,87) | travel= 65.9 | M@att=757.8                 
+win   193 | LOCK | cmd=left   | fovea=(47,87) | attended=(44,86) | travel= 65.9 | M@att=756.6                 
+win   194 | LOCK | cmd=left   | fovea=(47,87) | attended=(44,86) | travel= 65.9 | M@att=757.3                 
+win   195 | LOCK | cmd=left   | fovea=(47,87) | attended=(44,86) | travel= 65.9 | M@att=757.9                 
+win   196 | LOCK | cmd=left   | fovea=(47,87) | attended=(44,86) | travel= 65.9 | M@att=758.9                 
+win   197 | LOCK | cmd=left   | fovea=(47,87) | attended=(44,86) | travel= 65.9 | M@att=758.8                 
+win   198 | LOCK | cmd=left   | fovea=(47,87) | attended=(44,86) | travel= 65.9 | M@att=757.3                 
+win   199 | LOCK | cmd=left   | fovea=(47,87) | attended=(44,86) | travel= 65.9 | M@att=757.4                 
+win   200 | LOCK | cmd=left   | fovea=(47,87) | attended=(44,85) | travel= 65.9 | M@att=756.6                 
+win   201 | LOCK | cmd=left   | fovea=(47,87) | attended=(44,86) | travel= 65.9 | M@att=758.3                 
+win   202 | LOCK | cmd=left   | fovea=(47,87) | attended=(43,86) | travel= 65.9 | M@att=752.6                 
+win   203 | LOCK | cmd=left   | fovea=(47,87) | attended=(43,85) | travel= 65.9 | M@att=754.5                 
+win   204 | LOCK | cmd=left   | fovea=(47,87) | attended=(43,85) | travel= 65.9 | M@att=753.3                 
+  -> command set: 'right' (conf=0.914)  [4 logged, 5 left]
+win   205 | pan  | cmd=right  | fovea=(55,87) | attended=(43,85) | travel=  8.0 | M@att=753.5                 
+win   206 | pan  | cmd=right  | fovea=(63,87) | attended=(44,85) | travel= 16.0 | M@att=734.0                 
+win   207 | pan  | cmd=right  | fovea=(71,87) | attended=(46,87) | travel= 24.0 | M@att=682.3                 
+win   208 | pan  | cmd=right  | fovea=(79,87) | attended=(54,87) | travel= 32.0 | M@att=569.4                 
+win   209 | pan  | cmd=right  | fovea=(87,87) | attended=(62,87) | travel= 40.0 | M@att=372.9                 
+win   210 | pan  | cmd=right  | fovea=(95,87) | attended=(112,98) | travel= 48.0 | M@att=199.8                
+win   211 | LOCK | cmd=right  | fovea=(111,97) | attended=(111,97) | travel= 56.0 | M@att=242.7               
+win   212 | LOCK | cmd=right  | fovea=(111,97) | attended=(117,100) | travel= 64.8 | M@att=288.7              
+win   213 | LOCK | cmd=right  | fovea=(111,97) | attended=(118,101) | travel= 64.8 | M@att=287.3              
+win   214 | LOCK | cmd=right  | fovea=(111,97) | attended=(118,101) | travel= 64.8 | M@att=324.1              
+win   215 | LOCK | cmd=right  | fovea=(111,97) | attended=(118,100) | travel= 64.8 | M@att=351.2              
+win   216 | LOCK | cmd=right  | fovea=(111,97) | attended=(119,101) | travel= 64.8 | M@att=335.2              
+win   217 | LOCK | cmd=right  | fovea=(111,97) | attended=(118,100) | travel= 64.8 | M@att=360.2              
+win   218 | LOCK | cmd=right  | fovea=(111,97) | attended=(118,100) | travel= 64.8 | M@att=335.1              
+win   219 | LOCK | cmd=right  | fovea=(111,97) | attended=(118,100) | travel= 64.8 | M@att=346.4              
+win   220 | LOCK | cmd=right  | fovea=(111,97) | attended=(119,100) | travel= 64.8 | M@att=364.8              
+win   221 | LOCK | cmd=right  | fovea=(111,97) | attended=(119,100) | travel= 64.8 | M@att=369.5              
+win   222 | LOCK | cmd=right  | fovea=(111,97) | attended=(118,100) | travel= 64.8 | M@att=379.2              
+win   223 | LOCK | cmd=right  | fovea=(111,97) | attended=(117,100) | travel= 64.8 | M@att=378.7              
+win   224 | LOCK | cmd=right  | fovea=(111,97) | attended=(118,100) | travel= 64.8 | M@att=385.3              
+win   225 | LOCK | cmd=right  | fovea=(111,97) | attended=(118,100) | travel= 64.8 | M@att=372.6              
+win   226 | LOCK | cmd=right  | fovea=(111,97) | attended=(118,100) | travel= 64.8 | M@att=380.1              
+win   227 | LOCK | cmd=right  | fovea=(111,97) | attended=(119,100) | travel= 64.8 | M@att=365.1              
+win   228 | LOCK | cmd=right  | fovea=(111,97) | attended=(118,100) | travel= 64.8 | M@att=348.6              
+win   229 | LOCK | cmd=right  | fovea=(111,97) | attended=(118,100) | travel= 64.8 | M@att=337.7              
+win   230 | LOCK | cmd=right  | fovea=(111,97) | attended=(118,101) | travel= 64.8 | M@att=340.0              
+win   231 | LOCK | cmd=right  | fovea=(111,97) | attended=(118,100) | travel= 64.8 | M@att=345.0              
+win   232 | LOCK | cmd=right  | fovea=(111,97) | attended=(118,100) | travel= 64.8 | M@att=337.7              
+win   233 | LOCK | cmd=right  | fovea=(111,97) | attended=(117,100) | travel= 64.8 | M@att=332.2              
+win   234 | LOCK | cmd=right  | fovea=(111,97) | attended=(117,101) | travel= 64.8 | M@att=334.4              
+win   235 | LOCK | cmd=right  | fovea=(111,97) | attended=(118,100) | travel= 64.8 | M@att=348.0              
+win   236 | LOCK | cmd=right  | fovea=(111,97) | attended=(118,100) | travel= 64.8 | M@att=357.9              
+win   237 | LOCK | cmd=right  | fovea=(111,97) | attended=(118,100) | travel= 64.8 | M@att=362.4              
+win   238 | LOCK | cmd=right  | fovea=(111,97) | attended=(118,100) | travel= 64.8 | M@att=343.5              
+win   239 | LOCK | cmd=right  | fovea=(111,97) | attended=(118,100) | travel= 64.8 | M@att=359.3              
+win   240 | LOCK | cmd=right  | fovea=(111,97) | attended=(118,100) | travel= 64.8 | M@att=352.2              
+win   241 | LOCK | cmd=right  | fovea=(111,97) | attended=(119,100) | travel= 64.8 | M@att=367.9              
+win   242 | LOCK | cmd=right  | fovea=(111,97) | attended=(118,100) | travel= 64.8 | M@att=368.0              
+win   243 | LOCK | cmd=right  | fovea=(111,97) | attended=(117,101) | travel= 64.8 | M@att=381.3              
+win   244 | LOCK | cmd=right  | fovea=(111,97) | attended=(118,101) | travel= 64.8 | M@att=374.2              
+  -> command set: 'up' (conf=0.847)  [5 logged, 4 left]
+win   245 | pan  | cmd=up     | fovea=(111,89) | attended=(119,100) | travel=  8.0 | M@att=316.2              
+win   246 | pan  | cmd=up     | fovea=(111,81) | attended=(117,100) | travel= 16.0 | M@att=306.7              
+win   247 | pan  | cmd=up     | fovea=(111,73) | attended=(118,97) | travel= 24.0 | M@att=323.9               
+win   248 | pan  | cmd=up     | fovea=(111,65) | attended=(117,75) | travel= 32.0 | M@att=301.8               
+win   249 | pan  | cmd=up     | fovea=(111,57) | attended=(117,75) | travel= 40.0 | M@att=299.7               
+win   250 | pan  | cmd=up     | fovea=(111,49) | attended=(117,73) | travel= 48.0 | M@att=278.5               
+win   251 | LOCK | cmd=up     | fovea=(116,45) | attended=(116,45) | travel= 56.0 | M@att=255.1               
+win   252 | LOCK | cmd=up     | fovea=(116,45) | attended=(116,44) | travel= 52.2 | M@att=263.7               
+win   253 | LOCK | cmd=up     | fovea=(116,45) | attended=(116,42) | travel= 52.2 | M@att=256.1               
+win   254 | LOCK | cmd=up     | fovea=(116,45) | attended=(119,69) | travel= 52.2 | M@att=233.3               
+win   255 | LOCK | cmd=up     | fovea=(116,45) | attended=(116,39) | travel= 52.2 | M@att=263.3               
+win   256 | LOCK | cmd=up     | fovea=(116,45) | attended=(115,33) | travel= 52.2 | M@att=279.5               
+win   257 | LOCK | cmd=up     | fovea=(116,45) | attended=(117,43) | travel= 52.2 | M@att=247.4               
+win   258 | LOCK | cmd=up     | fovea=(116,45) | attended=(116,41) | travel= 52.2 | M@att=288.2               
+win   259 | LOCK | cmd=up     | fovea=(116,45) | attended=(115,35) | travel= 52.2 | M@att=262.3               
+win   260 | LOCK | cmd=up     | fovea=(116,45) | attended=(115,34) | travel= 52.2 | M@att=265.6               
+win   261 | LOCK | cmd=up     | fovea=(116,45) | attended=(115,36) | travel= 52.2 | M@att=285.4               
+win   262 | LOCK | cmd=up     | fovea=(116,45) | attended=(114,34) | travel= 52.2 | M@att=304.5               
+win   263 | LOCK | cmd=up     | fovea=(116,45) | attended=(115,32) | travel= 52.2 | M@att=294.2               
+win   264 | LOCK | cmd=up     | fovea=(116,45) | attended=(115,33) | travel= 52.2 | M@att=302.1               
+win   265 | LOCK | cmd=up     | fovea=(116,45) | attended=(116,36) | travel= 52.2 | M@att=284.1               
+win   266 | LOCK | cmd=up     | fovea=(116,45) | attended=(115,36) | travel= 52.2 | M@att=292.4               
+win   267 | LOCK | cmd=up     | fovea=(116,45) | attended=(116,36) | travel= 52.2 | M@att=288.9               
+win   268 | LOCK | cmd=up     | fovea=(116,45) | attended=(116,41) | travel= 52.2 | M@att=298.8               
+win   269 | LOCK | cmd=up     | fovea=(116,45) | attended=(117,42) | travel= 52.2 | M@att=297.4               
+win   270 | LOCK | cmd=up     | fovea=(116,45) | attended=(117,44) | travel= 52.2 | M@att=244.1               
+win   271 | LOCK | cmd=up     | fovea=(116,45) | attended=(117,44) | travel= 52.2 | M@att=265.3               
+win   272 | LOCK | cmd=up     | fovea=(116,45) | attended=(116,41) | travel= 52.2 | M@att=291.2               
+win   273 | LOCK | cmd=up     | fovea=(116,45) | attended=(116,41) | travel= 52.2 | M@att=301.0               
+win   274 | LOCK | cmd=up     | fovea=(116,45) | attended=(116,42) | travel= 52.2 | M@att=232.6               
+win   275 | LOCK | cmd=up     | fovea=(116,45) | attended=(115,35) | travel= 52.2 | M@att=275.1               
+win   276 | LOCK | cmd=up     | fovea=(116,45) | attended=(116,41) | travel= 52.2 | M@att=283.0               
+win   277 | LOCK | cmd=up     | fovea=(116,45) | attended=(116,42) | travel= 52.2 | M@att=274.8               
+win   278 | LOCK | cmd=up     | fovea=(116,45) | attended=(117,42) | travel= 52.2 | M@att=272.5               
+win   279 | LOCK | cmd=up     | fovea=(116,45) | attended=(116,42) | travel= 52.2 | M@att=263.6               
+win   280 | LOCK | cmd=up     | fovea=(116,45) | attended=(116,42) | travel= 52.2 | M@att=275.5               
+win   281 | LOCK | cmd=up     | fovea=(116,45) | attended=(116,42) | travel= 52.2 | M@att=291.9               
+win   282 | LOCK | cmd=up     | fovea=(116,45) | attended=(116,42) | travel= 52.2 | M@att=278.0               
+win   283 | LOCK | cmd=up     | fovea=(116,45) | attended=(116,39) | travel= 52.2 | M@att=288.5               
+  -> command set: 'down' (conf=0.886)  [6 logged, 3 left]
+win   284 | pan  | cmd=down   | fovea=(116,53) | attended=(115,35) | travel=  8.0 | M@att=313.9               
+win   285 | pan  | cmd=down   | fovea=(116,61) | attended=(116,40) | travel= 16.0 | M@att=281.5               
+win   286 | pan  | cmd=down   | fovea=(116,69) | attended=(120,72) | travel= 24.0 | M@att=275.3               
+win   287 | pan  | cmd=down   | fovea=(116,77) | attended=(120,73) | travel= 32.0 | M@att=287.9               
+win   288 | pan  | cmd=down   | fovea=(116,85) | attended=(119,74) | travel= 40.0 | M@att=302.7               
+win   289 | pan  | cmd=down   | fovea=(116,93) | attended=(120,75) | travel= 48.0 | M@att=303.3               
+win   290 | LOCK | cmd=down   | fovea=(119,97) | attended=(119,97) | travel= 56.0 | M@att=310.5               
+win   291 | LOCK | cmd=down   | fovea=(119,97) | attended=(119,100) | travel= 52.1 | M@att=314.6              
+win   292 | LOCK | cmd=down   | fovea=(119,97) | attended=(119,100) | travel= 52.1 | M@att=353.2              
+win   293 | LOCK | cmd=down   | fovea=(119,97) | attended=(120,100) | travel= 52.1 | M@att=316.2              
+win   294 | LOCK | cmd=down   | fovea=(119,97) | attended=(120,100) | travel= 52.1 | M@att=342.3              
+win   295 | LOCK | cmd=down   | fovea=(119,97) | attended=(121,100) | travel= 52.1 | M@att=356.5              
+win   296 | LOCK | cmd=down   | fovea=(119,97) | attended=(121,100) | travel= 52.1 | M@att=376.0              
+win   297 | LOCK | cmd=down   | fovea=(119,97) | attended=(119,100) | travel= 52.1 | M@att=354.6              
+win   298 | LOCK | cmd=down   | fovea=(119,97) | attended=(118,101) | travel= 52.1 | M@att=342.2              
+win   299 | LOCK | cmd=down   | fovea=(119,97) | attended=(119,101) | travel= 52.1 | M@att=355.1              
+win   300 | LOCK | cmd=down   | fovea=(119,97) | attended=(119,102) | travel= 52.1 | M@att=322.6              
+win   301 | LOCK | cmd=down   | fovea=(119,97) | attended=(120,101) | travel= 52.1 | M@att=348.9              
+win   302 | LOCK | cmd=down   | fovea=(119,97) | attended=(120,101) | travel= 52.1 | M@att=376.4              
+win   303 | LOCK | cmd=down   | fovea=(119,97) | attended=(119,100) | travel= 52.1 | M@att=355.8              
+win   304 | LOCK | cmd=down   | fovea=(119,97) | attended=(120,100) | travel= 52.1 | M@att=372.2              
+win   305 | LOCK | cmd=down   | fovea=(119,97) | attended=(120,100) | travel= 52.1 | M@att=375.1              
+win   306 | LOCK | cmd=down   | fovea=(119,97) | attended=(120,100) | travel= 52.1 | M@att=371.8              
+win   307 | LOCK | cmd=down   | fovea=(119,97) | attended=(120,100) | travel= 52.1 | M@att=380.1              
+win   308 | LOCK | cmd=down   | fovea=(119,97) | attended=(121,101) | travel= 52.1 | M@att=395.1              
+win   309 | LOCK | cmd=down   | fovea=(119,97) | attended=(121,101) | travel= 52.1 | M@att=400.8              
+win   310 | LOCK | cmd=down   | fovea=(119,97) | attended=(121,100) | travel= 52.1 | M@att=411.8              
+win   311 | LOCK | cmd=down   | fovea=(119,97) | attended=(120,100) | travel= 52.1 | M@att=387.3              
+win   312 | LOCK | cmd=down   | fovea=(119,97) | attended=(120,101) | travel= 52.1 | M@att=405.4              
+win   313 | LOCK | cmd=down   | fovea=(119,97) | attended=(120,100) | travel= 52.1 | M@att=411.9              
+win   314 | LOCK | cmd=down   | fovea=(119,97) | attended=(120,100) | travel= 52.1 | M@att=412.9              
+win   315 | LOCK | cmd=down   | fovea=(119,97) | attended=(119,100) | travel= 52.1 | M@att=380.5              
+win   316 | LOCK | cmd=down   | fovea=(119,97) | attended=(120,100) | travel= 52.1 | M@att=399.5              
+win   317 | LOCK | cmd=down   | fovea=(119,97) | attended=(120,100) | travel= 52.1 | M@att=382.7              
+win   318 | LOCK | cmd=down   | fovea=(119,97) | attended=(119,101) | travel= 52.1 | M@att=350.0              
+win   319 | LOCK | cmd=down   | fovea=(119,97) | attended=(119,100) | travel= 52.1 | M@att=350.3              
+win   320 | LOCK | cmd=down   | fovea=(119,97) | attended=(119,100) | travel= 52.1 | M@att=362.6              
+win   321 | LOCK | cmd=down   | fovea=(119,97) | attended=(120,100) | travel= 52.1 | M@att=381.3              
+win   322 | LOCK | cmd=down   | fovea=(119,97) | attended=(120,100) | travel= 52.1 | M@att=371.1              
+win   323 | LOCK | cmd=down   | fovea=(119,97) | attended=(120,100) | travel= 52.1 | M@att=371.0              
+win   324 | LOCK | cmd=down   | fovea=(119,97) | attended=(120,101) | travel= 52.1 | M@att=382.0              
+  -> command set: 'left' (conf=0.937)  [7 logged, 2 left]
+win   325 | pan  | cmd=left   | fovea=(111,97) | attended=(120,100) | travel=  8.0 | M@att=378.8              
+win   326 | pan  | cmd=left   | fovea=(103,97) | attended=(118,100) | travel= 16.0 | M@att=367.8              
+win   327 | pan  | cmd=left   | fovea=(95,97) | attended=(117,100) | travel= 24.0 | M@att=275.5               
+win   328 | pan  | cmd=left   | fovea=(87,97) | attended=(111,100) | travel= 32.0 | M@att=255.4               
+win   329 | pan  | cmd=left   | fovea=(79,97) | attended=(55,90) | travel= 40.0 | M@att=304.8                 
+win   330 | pan  | cmd=left   | fovea=(71,97) | attended=(49,87) | travel= 48.0 | M@att=379.1                 
+win   331 | LOCK | cmd=left   | fovea=(47,87) | attended=(47,87) | travel= 56.0 | M@att=446.6                 
+win   332 | LOCK | cmd=left   | fovea=(47,87) | attended=(44,86) | travel= 72.7 | M@att=595.6                 
+win   333 | LOCK | cmd=left   | fovea=(47,87) | attended=(44,85) | travel= 72.7 | M@att=676.6                 
+win   334 | LOCK | cmd=left   | fovea=(47,87) | attended=(44,86) | travel= 72.7 | M@att=717.2                 
+win   335 | LOCK | cmd=left   | fovea=(47,87) | attended=(44,86) | travel= 72.7 | M@att=737.0                 
+win   336 | LOCK | cmd=left   | fovea=(47,87) | attended=(43,86) | travel= 72.7 | M@att=746.1                 
+win   337 | LOCK | cmd=left   | fovea=(47,87) | attended=(44,86) | travel= 72.7 | M@att=752.8                 
+win   338 | LOCK | cmd=left   | fovea=(47,87) | attended=(43,86) | travel= 72.7 | M@att=753.2                 
+win   339 | LOCK | cmd=left   | fovea=(47,87) | attended=(43,86) | travel= 72.7 | M@att=755.2                 
+win   340 | LOCK | cmd=left   | fovea=(47,87) | attended=(43,86) | travel= 72.7 | M@att=755.1                 
+win   341 | LOCK | cmd=left   | fovea=(47,87) | attended=(43,86) | travel= 72.7 | M@att=756.2                 
+win   342 | LOCK | cmd=left   | fovea=(47,87) | attended=(44,86) | travel= 72.7 | M@att=756.3                 
+win   343 | LOCK | cmd=left   | fovea=(47,87) | attended=(44,85) | travel= 72.7 | M@att=757.0                 
+win   344 | LOCK | cmd=left   | fovea=(47,87) | attended=(43,86) | travel= 72.7 | M@att=755.6                 
+win   345 | LOCK | cmd=left   | fovea=(47,87) | attended=(44,86) | travel= 72.7 | M@att=757.5                 
+win   346 | LOCK | cmd=left   | fovea=(47,87) | attended=(43,86) | travel= 72.7 | M@att=756.0                 
+win   347 | LOCK | cmd=left   | fovea=(47,87) | attended=(43,85) | travel= 72.7 | M@att=755.2                 
+win   348 | LOCK | cmd=left   | fovea=(47,87) | attended=(44,86) | travel= 72.7 | M@att=756.2                 
+win   349 | LOCK | cmd=left   | fovea=(47,87) | attended=(44,85) | travel= 72.7 | M@att=756.7                 
+win   350 | LOCK | cmd=left   | fovea=(47,87) | attended=(44,86) | travel= 72.7 | M@att=758.2                 
+win   351 | LOCK | cmd=left   | fovea=(47,87) | attended=(44,86) | travel= 72.7 | M@att=758.6                 
+win   352 | LOCK | cmd=left   | fovea=(47,87) | attended=(44,86) | travel= 72.7 | M@att=759.2                 
+win   353 | LOCK | cmd=left   | fovea=(47,87) | attended=(44,86) | travel= 72.7 | M@att=760.1                 
+win   354 | LOCK | cmd=left   | fovea=(47,87) | attended=(44,86) | travel= 72.7 | M@att=759.3                 
+win   355 | LOCK | cmd=left   | fovea=(47,87) | attended=(43,86) | travel= 72.7 | M@att=756.6                 
+win   356 | LOCK | cmd=left   | fovea=(47,87) | attended=(43,86) | travel= 72.7 | M@att=756.6                 
+win   357 | LOCK | cmd=left   | fovea=(47,87) | attended=(43,86) | travel= 72.7 | M@att=756.5                 
+win   358 | LOCK | cmd=left   | fovea=(47,87) | attended=(43,86) | travel= 72.7 | M@att=754.7                 
+win   359 | LOCK | cmd=left   | fovea=(47,87) | attended=(44,86) | travel= 72.7 | M@att=756.9                 
+win   360 | LOCK | cmd=left   | fovea=(47,87) | attended=(44,86) | travel= 72.7 | M@att=756.8                 
+win   361 | LOCK | cmd=left   | fovea=(47,87) | attended=(44,86) | travel= 72.7 | M@att=758.9                 
+win   362 | LOCK | cmd=left   | fovea=(47,87) | attended=(44,86) | travel= 72.7 | M@att=759.1                 
+  -> command set: 'up' (conf=0.91)  [8 logged, 1 left]
+win   363 | pan  | cmd=up     | fovea=(47,79) | attended=(44,86) | travel=  8.0 | M@att=759.4                 
+win   364 | pan  | cmd=up     | fovea=(47,71) | attended=(44,85) | travel= 16.0 | M@att=751.3                 
+win   365 | pan  | cmd=up     | fovea=(47,63) | attended=(44,84) | travel= 24.0 | M@att=721.3                 
+win   366 | pan  | cmd=up     | fovea=(47,55) | attended=(44,79) | travel= 32.0 | M@att=642.4                 
+win   367 | pan  | cmd=up     | fovea=(47,47) | attended=(47,72) | travel= 40.0 | M@att=420.6                 
+win   368 | pan  | cmd=up     | fovea=(47,39) | attended=(46,38) | travel= 48.0 | M@att=237.3                 
+win   369 | LOCK | cmd=up     | fovea=(47,37) | attended=(47,37) | travel= 56.0 | M@att=256.8                 
+win   370 | LOCK | cmd=up     | fovea=(47,37) | attended=(48,31) | travel= 50.0 | M@att=271.3                 
+win   371 | LOCK | cmd=up     | fovea=(47,37) | attended=(47,29) | travel= 50.0 | M@att=260.0                 
+win   372 | LOCK | cmd=up     | fovea=(47,37) | attended=(47,29) | travel= 50.0 | M@att=271.9                 
+win   373 | LOCK | cmd=up     | fovea=(47,37) | attended=(46,32) | travel= 50.0 | M@att=267.4                 
+win   374 | LOCK | cmd=up     | fovea=(47,37) | attended=(46,33) | travel= 50.0 | M@att=286.2                 
+win   375 | LOCK | cmd=up     | fovea=(47,37) | attended=(46,34) | travel= 50.0 | M@att=292.4                 
+win   376 | LOCK | cmd=up     | fovea=(47,37) | attended=(47,30) | travel= 50.0 | M@att=263.1                 
+win   377 | LOCK | cmd=up     | fovea=(47,37) | attended=(47,31) | travel= 50.0 | M@att=263.0                 
+win   378 | LOCK | cmd=up     | fovea=(47,37) | attended=(47,31) | travel= 50.0 | M@att=290.6                 
+win   379 | LOCK | cmd=up     | fovea=(47,37) | attended=(47,30) | travel= 50.0 | M@att=299.2                 
+win   380 | LOCK | cmd=up     | fovea=(47,37) | attended=(47,31) | travel= 50.0 | M@att=279.3                 
+win   381 | LOCK | cmd=up     | fovea=(47,37) | attended=(46,33) | travel= 50.0 | M@att=297.9                 
+win   382 | LOCK | cmd=up     | fovea=(47,37) | attended=(47,34) | travel= 50.0 | M@att=307.7                 
+win   383 | LOCK | cmd=up     | fovea=(47,37) | attended=(47,31) | travel= 50.0 | M@att=317.1                 
+win   384 | LOCK | cmd=up     | fovea=(47,37) | attended=(47,30) | travel= 50.0 | M@att=308.0                 
+win   385 | LOCK | cmd=up     | fovea=(47,37) | attended=(47,30) | travel= 50.0 | M@att=310.8                 
+win   386 | LOCK | cmd=up     | fovea=(47,37) | attended=(47,29) | travel= 50.0 | M@att=304.6                 
+win   387 | LOCK | cmd=up     | fovea=(47,37) | attended=(47,30) | travel= 50.0 | M@att=284.4                 
+win   388 | LOCK | cmd=up     | fovea=(47,37) | attended=(48,29) | travel= 50.0 | M@att=275.0                 
+win   389 | LOCK | cmd=up     | fovea=(47,37) | attended=(48,30) | travel= 50.0 | M@att=267.7                 
+win   390 | LOCK | cmd=up     | fovea=(47,37) | attended=(47,34) | travel= 50.0 | M@att=261.5                 
+win   391 | LOCK | cmd=up     | fovea=(47,37) | attended=(47,32) | travel= 50.0 | M@att=267.4                 
+win   392 | LOCK | cmd=up     | fovea=(47,37) | attended=(47,31) | travel= 50.0 | M@att=275.7                 
+win   393 | LOCK | cmd=up     | fovea=(47,37) | attended=(48,29) | travel= 50.0 | M@att=262.0                 
+win   394 | LOCK | cmd=up     | fovea=(47,37) | attended=(48,30) | travel= 50.0 | M@att=296.5                 
+win   395 | LOCK | cmd=up     | fovea=(47,37) | attended=(47,34) | travel= 50.0 | M@att=283.9                 
+win   396 | LOCK | cmd=up     | fovea=(47,37) | attended=(48,30) | travel= 50.0 | M@att=282.3                 
+win   397 | LOCK | cmd=up     | fovea=(47,37) | attended=(47,33) | travel= 50.0 | M@att=276.6                 
+win   398 | LOCK | cmd=up     | fovea=(47,37) | attended=(47,28) | travel= 50.0 | M@att=282.3                 
+  -> command set: 'right' (conf=0.89)  [9 logged, 0 left]
+win   399 | pan  | cmd=right  | fovea=(55,37) | attended=(47,29) | travel=  8.0 | M@att=279.9                 
+win   400 | pan  | cmd=right  | fovea=(63,37) | attended=(49,30) | travel= 16.0 | M@att=289.1                 
+win   401 | pan  | cmd=right  | fovea=(71,37) | attended=(50,31) | travel= 24.0 | M@att=271.9                 
+win   402 | pan  | cmd=right  | fovea=(79,37) | attended=(55,31) | travel= 32.0 | M@att=245.1                 
+win   403 | pan  | cmd=right  | fovea=(87,37) | attended=(111,30) | travel= 40.0 | M@att=162.5                
+win   404 | pan  | cmd=right  | fovea=(95,37) | attended=(112,29) | travel= 48.0 | M@att=184.6                
+win   405 | LOCK | cmd=right  | fovea=(112,30) | attended=(112,30) | travel= 56.0 | M@att=212.5               
+win   406 | LOCK | cmd=right  | fovea=(112,30) | attended=(113,30) | travel= 65.4 | M@att=262.5               
+win   407 | LOCK | cmd=right  | fovea=(112,30) | attended=(114,30) | travel= 65.4 | M@att=322.1               
+win   408 | LOCK | cmd=right  | fovea=(112,30) | attended=(114,30) | travel= 65.4 | M@att=277.7               
+win   409 | LOCK | cmd=right  | fovea=(112,30) | attended=(116,18) | travel= 65.4 | M@att=223.6               
+win   410 | LOCK | cmd=right  | fovea=(112,30) | attended=(114,28) | travel= 65.4 | M@att=316.7               
+win   411 | LOCK | cmd=right  | fovea=(112,30) | attended=(114,28) | travel= 65.4 | M@att=324.9               
+win   412 | LOCK | cmd=right  | fovea=(112,30) | attended=(114,29) | travel= 65.4 | M@att=302.1               
+win   413 | LOCK | cmd=right  | fovea=(112,30) | attended=(114,32) | travel= 65.4 | M@att=302.0               
+mask 173x130, 4 objects, object radius 11.7 px, snap 9.4 px
+begin visual attention.
+most salient point in object 3 (cup).
+command: right
+now most salient point in object 4 (cube).   [OK]
+command: up
+now most salient point in object 3 (cup).   [KWS WRONG - heard left]
+command: right
+now most salient point in object 4 (cube).   [OK]
+command: left
+now most salient point in object 3 (cup).   [OK]
+command: right
+now most salient point in object 4 (cube).   [OK]
+command: up
+now most salient point in object 2 (cylinder).   [OK]
+command: down
+now most salient point in object 4 (cube).   [OK]
+command: left
+now most salient point in object 3 (cup).   [OK]
+command: up
+now most salient point in object 1 (ball).   [OK]
+command: right
+now most salient point in object 2 (cylinder).   [OK]
+
+9/10 commands correct  (90.0%)
+fovea moved on 10/10 commands
+wrote /home/pwz/Repo/kws_visual_attention/written_auto/results_live_speech_s50/11_t03_b09.csv
+KWS: 9/10 spoken commands recognised correctly
+
+Session ended. Frames shown: 414
+[kws] configured /home/pwz/Repo/VoiceNAS/NAS-GNN-KWS/HW/vivado/kws/kws_system.runs/impl_1/ok_top_wrapper.bit
+Warning: Ignoring XDG_SESSION_TYPE=wayland on Gnome. Use QT_QPA_PLATFORM=wayland to run on Wayland anyway.
+QFontDatabase: Cannot find font directory /home/pwz/Repo/kws_visual_attention/venv/lib/python3.10/site-packages/cv2/qt/fonts.
+Note that Qt no longer ships fonts. Deploy some (from https://dejavu-fonts.github.io/ for example) or switch to fontconfig.
+QFontDatabase: Cannot find font directory /home/pwz/Repo/kws_visual_attention/venv/lib/python3.10/site-packages/cv2/qt/fonts.
+Note that Qt no longer ships fonts. Deploy some (from https://dejavu-fonts.github.io/ for example) or switch to fontconfig.
+QFontDatabase: Cannot find font directory /home/pwz/Repo/kws_visual_attention/venv/lib/python3.10/site-packages/cv2/qt/fonts.
+Note that Qt no longer ships fonts. Deploy some (from https://dejavu-fonts.github.io/ for example) or switch to fontconfig.
+QFontDatabase: Cannot find font directory /home/pwz/Repo/kws_visual_attention/venv/lib/python3.10/site-packages/cv2/qt/fonts.
+Note that Qt no longer ships fonts. Deploy some (from https://dejavu-fonts.github.io/ for example) or switch to fontconfig.
+QFontDatabase: Cannot find font directory /home/pwz/Repo/kws_visual_attention/venv/lib/python3.10/site-packages/cv2/qt/fonts.
+Note that Qt no longer ships fonts. Deploy some (from https://dejavu-fonts.github.io/ for example) or switch to fontconfig.

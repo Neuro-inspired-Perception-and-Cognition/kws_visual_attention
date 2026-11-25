@@ -1,0 +1,11 @@
+step,command,recognized,kws_conf,wav,k,ref_x,ref_y,fovea_x,fovea_y,start_id,start,expected_id,expected,landed_id,verdict,correct,start_inside,prev_locked,locked_end,either,planned_either,rule,impossible,planned_impossible,mode,nearest_id,nearest_px,snap_px,trial_id,linguistic,visual,trial,batch,accuracy
+1,left,none,0.737,aa48c94a_nohash_0.wav,1,163.0,16.0,163.0,16.0,3,object 3 (star),2,object 2 (bottle),3,KWS WRONG - heard none,0,0,1,0,0,0,v2,0,0,random25,3,22.5,18.3,11_t03_b06,1,1,3,6,20.0
+2,left,left,0.894,a6f2fd71_nohash_1.wav,1,164.0,16.0,150.0,18.0,3,object 3 (star),2,object 2 (bottle),3,FAILED - did not move,0,0,0,1,0,0,v2,0,0,random25,3,14.4,18.3,11_t03_b06,1,1,3,6,20.0
+3,down,down,0.871,a7216980_nohash_3.wav,1,150.0,18.0,105.0,58.0,3,object 3 (star),6,object 6 (mushroom),2,WRONG - expected object 6 (mushroom),0,0,1,1,0,0,v2,0,0,random25,2,29.6,18.3,11_t03_b06,1,1,3,6,20.0
+4,left,left,0.878,80c45ed6_nohash_1.wav,1,105.0,58.0,80.0,97.0,2,object 2 (bottle),1,object 1 (apple),5,WRONG - expected object 1 (apple),0,0,1,1,0,0,v2,0,0,random25,5,8.7,18.3,11_t03_b06,1,1,3,6,20.0
+5,right,left,0.816,9d171fee_nohash_0.wav,1,80.0,97.0,4.0,107.0,5,object 5 (diamond),6,object 6 (mushroom),4,KWS WRONG - heard left,0,1,1,1,0,0,v2,0,0,random25,4,24.5,18.3,11_t03_b06,1,1,3,6,20.0
+6,up,up,0.831,aa80f517_nohash_0.wav,1,4.0,107.0,19.0,5.0,4,object 4 (heart),1,object 1 (apple),0,WRONG - expected object 1 (apple),0,0,1,0,0,0,v2,0,0,random25,1,29.2,18.3,11_t03_b06,1,1,3,6,20.0
+7,down,down,0.867,2c6d3924_nohash_0.wav,1,19.0,5.0,24.0,29.0,0,background,1,object 1 (apple),1,OK,1,0,0,1,1,1,v2,0,0,random25,1,6.0,18.3,11_t03_b06,1,1,3,6,20.0
+8,down,down,0.929,c22d3f18_nohash_4.wav,1,24.0,29.0,2.0,104.0,1,object 1 (apple),4,object 4 (heart),4,OK,1,1,1,1,0,0,v2,0,0,random25,4,25.7,18.3,11_t03_b06,1,1,3,6,20.0
+9,right,right,0.867,03401e93_nohash_1.wav,1,2.0,104.0,36.0,117.0,4,object 4 (heart),5,object 5 (diamond),4,FAILED - did not move,0,0,1,1,0,0,v2,0,0,random25,4,19.3,18.3,11_t03_b06,1,1,3,6,20.0
+10,right,unknown,0.898,7bae88ed_nohash_0.wav,1,36.0,117.0,36.0,117.0,4,object 4 (heart),5,object 5 (diamond),4,KWS WRONG - heard unknown,0,0,1,0,0,0,v2,0,0,random25,4,19.3,18.3,11_t03_b06,1,1,3,6,20.0

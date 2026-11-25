@@ -1,0 +1,11 @@
+step,command,recognized,kws_conf,wav,k,ref_x,ref_y,fovea_x,fovea_y,start_id,start,expected_id,expected,landed_id,verdict,correct,start_inside,prev_locked,locked_end,either,planned_either,rule,impossible,planned_impossible,mode,nearest_id,nearest_px,snap_px,trial_id,linguistic,visual,trial,batch,accuracy
+1,up,up,0.867,beb458a4_nohash_4.wav,1,161.0,118.0,172.0,25.0,6,object 6 (bottom-right),3,object 3 (top-right),0,WRONG - expected object 3 (top-right),0,0,1,1,0,0,v2,0,0,random25,3,27.0,16.4,11_t01_b04,1,1,1,4,30.0
+2,left,left,0.855,67961766_nohash_0.wav,1,172.0,25.0,95.0,36.0,0,background,3,object 3 (top-right),2,WRONG - expected object 3 (top-right),0,0,1,1,0,0,v2,0,0,random25,2,6.8,16.4,11_t01_b04,1,1,1,4,30.0
+3,right,right,0.859,aa80f517_nohash_1.wav,1,95.0,36.0,170.0,18.0,2,object 2 (top-mid),3,object 3 (top-right),0,WRONG - expected object 3 (top-right),0,1,1,1,0,0,v2,0,0,random25,3,28.9,16.4,11_t01_b04,1,1,1,4,30.0
+4,down,down,0.89,8fe67225_nohash_3.wav,1,170.0,18.0,162.0,92.0,0,background,6,object 6 (bottom-right),6,OK,1,0,1,1,0,0,v2,0,0,random25,6,14.3,16.4,11_t01_b04,1,1,1,4,30.0
+5,up,up,0.843,837a0f64_nohash_2.wav,1,162.0,92.0,161.0,9.0,6,object 6 (bottom-right),3,object 3 (top-right),0,WRONG - expected object 3 (top-right),0,0,1,0,0,0,v2,0,0,random25,3,30.2,16.4,11_t01_b04,1,1,1,4,30.0
+6,down,down,0.859,97f4c236_nohash_3.wav,1,161.0,9.0,171.0,23.0,0,background,3,object 3 (top-right),0,FAILED - did not move,0,0,0,1,1,1,v2,0,0,random25,3,27.0,16.4,11_t01_b04,1,1,1,4,30.0
+7,down,down,0.886,37dca74f_nohash_1.wav,1,171.0,23.0,170.0,101.0,0,background,6,object 6 (bottom-right),6,OK,1,0,1,1,0,0,v2,0,0,random25,6,22.4,16.4,11_t01_b04,1,1,1,4,30.0
+8,up,up,0.878,964e8cfd_nohash_3.wav,1,170.0,101.0,170.0,27.0,6,object 6 (bottom-right),3,object 3 (top-right),3,OK,1,0,1,1,0,0,v2,0,0,random25,3,24.4,16.4,11_t01_b04,1,1,1,4,30.0
+9,down,down,0.824,6f689791_nohash_1.wav,1,170.0,27.0,160.0,122.0,3,object 3 (top-right),6,object 6 (bottom-right),0,WRONG - expected object 6 (bottom-right),0,0,1,0,0,0,v2,0,0,random25,6,28.6,16.4,11_t01_b04,1,1,1,4,30.0
+10,left,left,0.835,3b4f8f24_nohash_4.wav,1,160.0,122.0,152.0,122.0,0,background,5,object 5 (bottom-mid),6,WRONG - expected object 5 (bottom-mid),0,0,0,1,1,1,v2,0,0,random25,6,26.4,16.4,11_t01_b04,1,1,1,4,30.0

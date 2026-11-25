@@ -1,0 +1,13 @@
+{"ready": true}
+{"label": "up", "conf": 0.878, "peak_conf": 224, "scores": [212, 95, 85, 85, 188], "n_frames": 184, "latency_s": 1.86}
+{"label": "down", "conf": 0.902, "peak_conf": 230, "scores": [42, 211, 73, 91, 198], "n_frames": 150, "latency_s": 1.517}
+{"label": "left", "conf": 0.855, "peak_conf": 218, "scores": [88, 78, 201, 128, 179], "n_frames": 150, "latency_s": 1.518}
+{"label": "none", "conf": 0.49, "peak_conf": 125, "scores": [90, 120, 117, 139, 201], "n_frames": 150, "latency_s": 1.522}
+{"label": "up", "conf": 0.796, "peak_conf": 203, "scores": [201, 91, 94, 81, 195], "n_frames": 150, "latency_s": 1.523}
+{"label": "down", "conf": 0.89, "peak_conf": 227, "scores": [62, 208, 64, 111, 190], "n_frames": 151, "latency_s": 1.523}
+{"label": "left", "conf": 0.847, "peak_conf": 216, "scores": [77, 87, 170, 119, 191], "n_frames": 150, "latency_s": 1.521}
+{"label": "unknown", "conf": 0.8, "peak_conf": 204, "scores": [107, 104, 129, 121, 197], "n_frames": 150, "latency_s": 1.521}
+{"label": "none", "conf": 0.725, "peak_conf": 185, "scores": [143, 110, 116, 108, 190], "n_frames": 150, "latency_s": 1.52}
+{"label": "down", "conf": 0.929, "peak_conf": 237, "scores": [29, 237, 93, 104, 174], "n_frames": 150, "latency_s": 1.52}
+{"label": "left", "conf": 0.851, "peak_conf": 217, "scores": [66, 82, 150, 138, 196], "n_frames": 150, "latency_s": 1.52}
+{"label": "left", "conf": 0.847, "peak_conf": 216, "scores": [102, 71, 148, 142, 187], "n_frames": 150, "latency_s": 1.519}
