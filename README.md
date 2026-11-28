@@ -36,7 +36,7 @@ When a directional keyword (left, right, up, and down) is detected, it applies a
 
 ---
 
-## 1. Command modulation on the spiking visual attention model (sVA)
+## 1. Command modulation 
 
 ### 1.1. Environment setup
 
