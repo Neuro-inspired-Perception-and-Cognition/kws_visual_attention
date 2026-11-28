@@ -119,8 +119,7 @@ Deployment on an **Opal Kelly XEM7310-A200 (Xilinx Artix-7)**.
 
 Below you can see an overview of the setup.
 
-<img width="1596" height="591" alt="benner nas-kws overview" src="https://github.com/user-attachments/assets/c6a424e2-7dc3-4ee5-9a77-495390e7456d" />
-
+<img width="2658" height="984" alt="benner nas-kws overview" src="https://github.com/user-attachments/assets/80a0debb-2795-40e1-acc1-f70649310dff" />
 
 ### 3.1. Software — train and export the model
 
