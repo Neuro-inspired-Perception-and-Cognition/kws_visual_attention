@@ -209,7 +209,7 @@ python kws_mod_cam_fpga.py
 
 ## Data
 
-The [data folder](https://drive.google.com/drive/folders/1GRZ5qoTanfBDgTEOaytFajXEMWmhOAzg) contains the event recordings used in the paper.
+The [data folder](https://drive.google.com/drive/folders/1GRZ5qoTanfBDgTEOaytFajXEMWmhOAzg) contains the event recordings used in the paper and the SpeechEnergy dataset.
 
 ## Team
 
