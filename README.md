@@ -35,9 +35,9 @@ The pipeline has three modules:
 
 ## Key results
 
-- **Keyword spotting on FPGA:** end-to-end latency of at most 62 µs (sensor and network) and an estimated power of 0.483 W.
-- **SpeechEnergy:** a voice-range spiking version of the Google Speech Commands dataset (NAS tuned to 20 Hz–2.1 kHz) that reduces the mean event rate by 77% and raises keyword spotting accuracy from 90.38% to 91.44%.
-- **Attention steering:** without clutter, attention reached the nearest object in the commanded direction in 98.4–100% of steps with written commands, and in 74.7–83.6% with keywords recognized on the FPGA.
+- **Keyword spotting on FPGA:** end-to-end latency of at most **62 µs** (sensor and network) and an estimated power of **0.483 W**.
+- **SpeechEnergy:** a voice-range spiking version of the Google Speech Commands dataset (NAS tuned to 20 Hz–2.1 kHz) that reduces the mean event rate by **77%** and raises keyword spotting accuracy **from 90.38% to 91.44%**.
+- **Attention steering:** without clutter, attention reached the nearest object in the commanded direction in **98.4–100%** of steps with written commands, and in **74.7–83.6%** with keywords recognized on the FPGA.
 
 ## Video
 
