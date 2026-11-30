@@ -121,6 +121,7 @@ Below is an overview of the setup.
 ```bash
 git clone https://github.com/vision-agh/NAS-GNN-KWS.git
 cd NAS-GNN-KWS/SW
+git checkout VoiceNAS
 pip install -r requirements.txt
 python setup.py build_ext --inplace  # compile the C++ graph generator
 ```
@@ -140,6 +141,7 @@ python generate_weights.py --checkpoint results/kws/<run_id>/best_model_calibrat
 ```
 
 This writes the `.mem` weight files to `HW/mem/`, which Vivado loads during synthesis.
+Use `test_quantization.py` to run predictions with the quantized model.
 
 ---
 
@@ -157,31 +159,15 @@ This writes the `.mem` weight files to `HW/mem/`, which Vivado loads during synt
 pip install pyokaertool
 ```
 
-**b) Open Vivado**
-
+**b) Create a Vivado project**
 ```bash
-/xilinx/Vivado/2022.2/bin/vivado
+git clone https://github.com/vision-agh/NAS-GNN-KWS.git
+cd NAS-GNN-KWS/HW
+git checkout VoiceNAS
+vivado -source ./build_kws_sys.tcl 
 ```
-
-**c) Create a new Vivado project**
-
-Set the target part to `xc7a200tfbg484-1` and add the following sources (uncheck *Copy sources into project* for all repo files):
-
-| Source type | Location |
-|---|---|
-| Design sources (`.sv`, `.v`) | `HW/src/`, `HW/src/GCNN/`, `HW/src/board_wrapper_files/` |
-| Design sources (`.vhd`) | `HW/src/NAS/` |
-| FrontPanel HDL (`.v`) | From your FrontPanel SDK installation |
-| IP files (`.xci`) | `HW/ip/` — **exclude** `clk_wiz_zcu.xci` |
-| Constraints (`.xdc`) | `HW/const/ok_constr.xdc` |
-
-**d) Configure the design**
-
-1. Set `ok_top_wrapper` as the **top module**.
-2. In the IP Catalog, create the `clk_wiz_ok` IP (Clocking Wizard): 200 MHz differential input → `clk_out1` at 48 MHz, `clk_out2` at 200 MHz.
-3. Run **Upgrade All IPs** to retarget any locked IPs to the Artix-7.
-
-**e) Synthesize, implement, and generate the bitstream**
+**c) Run synthesis, implementation and generate a bitstream.**
+Inside the Vivado TCL console, run `source ./run_kws_sys.tcl`
 
 ---
 
