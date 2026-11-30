@@ -167,6 +167,7 @@ git checkout VoiceNAS
 vivado -source ./build_kws_sys.tcl 
 ```
 **c) Run synthesis, implementation and generate a bitstream.**
+
 Inside the Vivado TCL console, run `source ./run_kws_sys.tcl`
 
 ---
