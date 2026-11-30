@@ -137,17 +137,17 @@ This runs float training followed by quantization-aware training (calibration). 
 **c) Export the quantized weights**
 
 ```bash
-python generate_weights.py --checkpoint results/kws/<run_id>/best_model_calibration.pth
+python test_quantization.py
 ```
 
-This writes the `.mem` weight files to `HW/mem/`, which Vivado loads during synthesis.
-Use `test_quantization.py` to run predictions with the quantized model.
+This creates the `.mem` weight files, which Vivado loads during synthesis.
+You need to first update the paths to data and calibrated checkpoint.
 
 ---
 
 ### 3.2. Hardware: deploy on the FPGA
 
-> **Goal:** synthesize the bitstream, program the XEM7310-A200, and run inference from the host PC.
+> **Goal:** synthesize the bitstream, program the XEM7310-A200, and run inference from the host PC. For this you need Vivado software.
 >
 > For board-specific setup (drivers, FrontPanel SDK, udev rules), see the dedicated guide: [XEM7310-A200 FPGA Setup](https://github.com/Neuro-inspired-Perception-and-Cognition/XEM7310-A200-FPGA-setup). Below is an overview of the main components used with the FPGA.
 
