@@ -162,7 +162,7 @@ pip install pyokaertool
 **b) Create a Vivado project**
 ```bash
 git clone https://github.com/vision-agh/NAS-GNN-KWS.git
-cd NAS-GNN-KWS/HW
+cd NAS-GNN-KWS/HW/tcl
 git checkout VoiceNAS
 vivado -source ./build_kws_sys.tcl 
 ```
