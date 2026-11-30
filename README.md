@@ -41,7 +41,7 @@ The pipeline has three modules:
 
 ## Video
 
-A [video]() presenting the paper, with demonstrations of the full system.
+A [video](https://www.youtube.com/watch?v=M6YN-KH_aRg) presenting the paper, with demonstrations of the full system.
 
 ---
 
