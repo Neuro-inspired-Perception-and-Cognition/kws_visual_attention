@@ -23,7 +23,7 @@ REPO = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 import run_rwo_random25 as RWO
 
-OK_PY = os.environ.get("VA_OK_PYTHON", "/home/pwz/Repo/OK-FINAL/NAS-GNN-KWS/SW/ok/ok-venv/bin/python")
+OK_PY = RWO.paths.OK_PYTHON
 SERVER = os.path.join(REPO, "kws", "gscd_hw_server.py")
 
 ap = argparse.ArgumentParser()
@@ -84,7 +84,7 @@ trials = sorted({t for p in a.trials.split(",") for t in range(int(p.split("-")[
 os.makedirs(a.out, exist_ok=True)
 npy = os.path.join(RWO.RAW, RWO.SCENES[b][0] + ".npy")
 if not os.path.exists(npy):
-    sys.exit(f"recording not found (KINGSTON drive mounted?): {npy}")
+    sys.exit(f"recording not found (VA_DATA_ROOT / VA_RWO_DIR set?): {npy}")
 print(f"Scenario {b}: {RWO.desc(b)} | trials {trials} | {a.ncmds} commands | suppress {a.suppress} | -> {a.out}")
 
 for t in trials:

@@ -44,6 +44,8 @@ import time
 
 import numpy as np
 
+import paths
+
 REPO = os.path.dirname(os.path.abspath(__file__))
 ENABLED = "VA_MODE" in os.environ          # automated run requested by a runner
 GUI = os.environ.get("VA_GUI", "0") == "1"  # optional: show the live window during an automated run
@@ -204,9 +206,9 @@ class Commander:
 
     # ---- spoken commands: GSCD sample -> KWS server (Opal Kelly env) ----
     def _start_kws(self, batch, trial):
-        audio = os.environ.get("VA_GSCD_AUDIO", "/home/pwz/Music/NAS/gsc_v2")
-        test = os.environ.get("VA_GSCD_TEST", "/media/pwz/KINGSTON/NAS-KWS/datasets-spike/gsc_v2_voice_spike/testing_list.txt")
-        ok_py = os.environ.get("VA_OK_PYTHON", "/home/pwz/Repo/OK-FINAL/NAS-GNN-KWS/SW/ok/ok-venv/bin/python")
+        audio = paths.GSCD_AUDIO
+        test = paths.GSCD_TEST
+        ok_py = paths.OK_PYTHON
         self.audio = audio
         self.rng_wav = random.Random(f"gscd-{batch}-{trial}{self.salt}")
         self.test_by = {}

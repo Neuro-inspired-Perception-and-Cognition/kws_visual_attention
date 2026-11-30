@@ -15,8 +15,7 @@ sys.path.insert(0, HERE)
 from batches import BATCHES
 import run_rwo_random25 as RWO
 
-DAVIS = ("/media/pwz/KINGSTON/NAS-KWS/Experiments/Event and Grayscale data - DAVIS-20261116T144619Z-1-001/"
-         "Event and Grayscale data - DAVIS/raw/events")
+DAVIS = RWO.paths.DAVIS_EVENTS
 STEMS = {1: "4_circles_mono_nobg", 2: "4_circles_mono_bg_jitter", 3: "6_circles_mono_nobg", 4: "6_circles_mono_bg_jitter",
          5: "6_objects_mono_nobg", 6: "6_objects_mono_bg_jitter", 7: "6_objects_color_nobg", 8: "6_objects_color_bg_jitter",
          9: "9_objects_color_nobg", 10: "9_objects_color_bg_jitter"}   # as run_davis_written_random25.py

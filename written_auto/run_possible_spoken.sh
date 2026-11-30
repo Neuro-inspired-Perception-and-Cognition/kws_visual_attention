@@ -3,15 +3,16 @@
 # rule 2 v2, KWS errors = not compliant. Synthetic (10 scenes), DAVIS on a monitor (10 scenes), DAVIS on real objects
 # (12 scenes); sequential (one board + jack).
 # Usage: [KWS_UNKNOWN_SUPPRESS=S] written_auto/run_possible_spoken.sh TRIALS NCMDS OUT_DIR
-#   e.g. written_auto/run_possible_spoken.sh 5 10 written_auto/results_possible_t5c10                 (S = 35)
-#        KWS_UNKNOWN_SUPPRESS=50 written_auto/run_possible_spoken.sh 5 10 written_auto/results_possible_t5c10_s50
+#   e.g. written_auto/run_possible_spoken.sh 5 10 written_auto/results_possible_t5c10_s50   (paper: S = 50, the default)
+# The wavs are played on the default audio output; if that is not the jack wired to the board (e.g. HDMI), set
+# PULSE_SINK=<sink name from `pactl list short sinks`> for this command only.
 # Before the runs, an audio pre-flight plays the 12 wavs of written_auto/kws_check_req.jsonl through the KWS server and
 # stops everything if fewer than MIN_OK (default 5) are recognised (jack not working / wrong audio output).
 cd "$(dirname "$0")/.." || exit 1
 TRIALS=${1:?trials}; export VA_NCMDS=${2:?commands per trial}; OUT=${3:?output dir}
 mkdir -p $OUT
-export VA_RULE=v2 VA_KWS_WRONG=all KWS_UNKNOWN_SUPPRESS=${KWS_UNKNOWN_SUPPRESS:-35}
-OK_PY=${VA_OK_PYTHON:-/home/pwz/Repo/OK-FINAL/NAS-GNN-KWS/SW/ok/ok-venv/bin/python}
+export VA_RULE=v2 VA_KWS_WRONG=all KWS_UNKNOWN_SUPPRESS=${KWS_UNKNOWN_SUPPRESS:-50}
+OK_PY=${VA_OK_PYTHON:-ok-venv/bin/python}   # Opal Kelly environment (see paths.py)
 echo "=== KWS_UNKNOWN_SUPPRESS=$KWS_UNKNOWN_SUPPRESS, $TRIALS trials x $VA_NCMDS commands -> $OUT" | tee -a $OUT/run_all.log
 
 # ---- audio pre-flight

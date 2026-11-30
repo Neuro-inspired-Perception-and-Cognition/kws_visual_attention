@@ -22,6 +22,8 @@ import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
+sys.path.insert(0, REPO)
+import paths
 from batches import BATCHES, DESC
 
 ap = argparse.ArgumentParser()
@@ -37,7 +39,7 @@ BATCH_LIST = sorted({b for part in a.batches.split(",") for b in (range(int(part
 os.makedirs(a.out, exist_ok=True)
 # the ORIGINAL experiment script, switched to an automated run by VA_MODE (see auto_experiment.py)
 CORE = os.path.join(REPO, "kws_mod_live_words_new_exp.py")
-DAVIS = "/media/pwz/KINGSTON/NAS-KWS/Experiments/Event and Grayscale data - DAVIS-20261116T144619Z-1-001/Event and Grayscale data - DAVIS/raw/events"
+DAVIS = paths.DAVIS_EVENTS
 STEMS = {1: "4_circles_mono_nobg", 2: "4_circles_mono_bg_jitter", 3: "6_circles_mono_nobg", 4: "6_circles_mono_bg_jitter",
          5: "6_objects_mono_nobg", 6: "6_objects_mono_bg_jitter", 7: "6_objects_color_nobg", 8: "6_objects_color_bg_jitter",
          9: "9_objects_color_nobg", 10: "9_objects_color_bg_jitter"}

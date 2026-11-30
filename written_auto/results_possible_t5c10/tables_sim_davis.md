@@ -17,46 +17,7 @@
 | **clutter** | | 25 |  21.2 ± 16.8 |  40.4 ± 17.5 |  21.2 ± 16.8 | – |   0.0 ±  0.0 |
 | **all** | | 50 |  60.6 ± 41.2 |  70.2 ± 32.3 |  60.6 ± 41.2 | – |   0.0 ±  0.0 |
 
-### 2 synthetic + GSCD-HW (rule v2)
-
-| batch | scene | n | compliance | lock rate | compl. possible | compl. impossible | % impossible | KWS acc |
-|---|---|---|---|---|---|---|---|---|
-| 1 | 4 circles/nobg/mono | 5 |  72.0 ± 11.7 | 100.0 ±  0.0 |  72.0 ± 11.7 | – |   0.0 ±  0.0 |  72.0 ± 11.7 |
-| 2 | 4 circles/bg/mono | 5 |  14.0 ±  4.9 |  34.0 ± 19.6 |  14.0 ±  4.9 | – |   0.0 ±  0.0 |  78.0 ± 11.7 |
-| 3 | 6 circles/nobg/mono | 5 |  78.0 ± 13.3 | 100.0 ±  0.0 |  78.0 ± 13.3 | – |   0.0 ±  0.0 |  78.0 ± 13.3 |
-| 4 | 6 circles/bg/mono | 5 |   0.0 ±  0.0 |  34.0 ± 15.0 |   0.0 ±  0.0 | – |   0.0 ±  0.0 |  78.0 ± 13.3 |
-| 5 | 6 objects/nobg/mono | 5 |  70.0 ±  6.3 | 100.0 ±  0.0 |  70.0 ±  6.3 | – |   0.0 ±  0.0 |  70.0 ±  6.3 |
-| 6 | 6 objects/bg/mono | 5 |  24.0 ±  8.0 |  38.0 ± 17.2 |  24.0 ±  8.0 | – |   0.0 ±  0.0 |  62.0 ± 13.3 |
-| 7 | 6 objects/nobg/color | 5 |  72.0 ±  4.0 | 100.0 ±  0.0 |  72.0 ±  4.0 | – |   0.0 ±  0.0 |  72.0 ±  4.0 |
-| 8 | 6 objects/bg/color | 5 |  30.0 ±  8.9 |  46.0 ± 13.6 |  28.2 ± 11.3 | 100.0 ±  0.0 |   2.0 ±  4.0 |  74.0 ±  4.9 |
-| 9 | 9 objects/nobg/color | 5 |  70.0 ± 14.1 |  94.0 ±  8.0 |  70.0 ± 14.1 | – |   0.0 ±  0.0 |  72.0 ± 17.2 |
-| 10 | 9 objects/bg/color | 5 |  10.0 ± 11.0 |  52.0 ± 11.7 |  10.0 ± 11.0 | – |   0.0 ±  0.0 |  78.0 ± 14.7 |
-| **no clutter** | | 25 |  72.4 ± 11.1 |  98.8 ±  4.3 |  72.4 ± 11.1 | – |   0.0 ±  0.0 |  72.8 ± 11.8 |
-| **clutter** | | 25 |  15.6 ± 13.0 |  40.8 ± 17.2 |  15.2 ± 13.0 | 100.0 ±  0.0 |   0.4 ±  2.0 |  74.0 ± 13.6 |
-| **all** | | 50 |  44.0 ± 30.9 |  69.8 ± 31.6 |  43.8 ± 31.0 | 100.0 ±  0.0 |   0.2 ±  1.4 |  73.4 ± 12.7 |
-
-Compliance by KWS outcome (steps pooled):
-
-| group | command | heard correctly | not recognised | wrong direction |
-|---|---|---|---|---|
-| no clutter | possible |  99.5 % (n=182) |   0.0 % (n=62) |   0.0 % (n=6) |
-| no clutter | impossible | – (n=0) | – (n=0) | – (n=0) |
-| no clutter | all |  99.5 % (n=182) |   0.0 % (n=62) |   0.0 % (n=6) |
-| clutter | possible |  20.7 % (n=184) |   0.0 % (n=46) |   0.0 % (n=19) |
-| clutter | impossible | 100.0 % (n=1) | – (n=0) | – (n=0) |
-| clutter | all |  21.1 % (n=185) |   0.0 % (n=46) |   0.0 % (n=19) |
-| all | possible |  59.8 % (n=366) |   0.0 % (n=108) |   0.0 % (n=25) |
-| all | impossible | 100.0 % (n=1) | – (n=0) | – (n=0) |
-| all | all |  59.9 % (n=367) |   0.0 % (n=108) |   0.0 % (n=25) |
-
-KWS output per intended word (steps):
-
-| intended | up | down | left | right | unknown | none | acc |
-|---|---|---|---|---|---|---|---|
-| up | 88 | 0 | 0 | 1 | 12 | 7 | 81.5 % |
-| down | 0 | 102 | 1 | 0 | 26 | 2 | 77.9 % |
-| left | 1 | 4 | 105 | 7 | 24 | 4 | 72.4 % |
-| right | 1 | 4 | 6 | 72 | 25 | 8 | 62.1 % |
+### 2 synthetic + GSCD-HW: no results in results_possible_t5c10/sim_gscd_hw
 
 ### 3 DAVIS + written (rule v2)
 
@@ -76,46 +37,7 @@ KWS output per intended word (steps):
 | **clutter** | | 25 |  68.8 ± 20.1 |  81.6 ± 14.9 |  68.8 ± 20.1 | – |   0.0 ±  0.0 |
 | **all** | | 50 |  83.6 ± 20.7 |  90.2 ± 13.8 |  83.6 ± 20.7 | – |   0.0 ±  0.0 |
 
-### 4 DAVIS + GSCD-HW (rule v2)
-
-| batch | scene | n | compliance | lock rate | compl. possible | compl. impossible | % impossible | KWS acc |
-|---|---|---|---|---|---|---|---|---|
-| 1 | 4 circles/nobg/mono | 5 |  76.0 ± 12.0 | 100.0 ±  0.0 |  77.3 ± 15.1 |  50.0 ± 50.0 |   4.0 ±  4.9 |  78.0 ± 11.7 |
-| 2 | 4 circles/bg/mono | 5 |  18.0 ±  9.8 |  34.0 ± 13.6 |  16.4 ±  8.3 | 100.0 ±  0.0 |   2.0 ±  4.0 |  60.0 ± 15.5 |
-| 3 | 6 circles/nobg/mono | 5 |  78.0 ±  7.5 | 100.0 ±  0.0 |  77.6 ±  7.4 | 100.0 ±  0.0 |   2.0 ±  4.0 |  82.0 ±  4.0 |
-| 4 | 6 circles/bg/mono | 5 |  42.0 ± 14.7 |  74.0 ± 10.2 |  42.0 ± 14.7 | – |   0.0 ±  0.0 |  76.0 ± 10.2 |
-| 5 | 6 objects/nobg/mono | 5 |  74.0 ±  4.9 | 100.0 ±  0.0 |  74.0 ±  4.9 | – |   0.0 ±  0.0 |  74.0 ±  4.9 |
-| 6 | 6 objects/bg/mono | 5 |  48.0 ± 21.4 |  92.0 ±  4.0 |  47.8 ± 20.9 | 100.0 ±  0.0 |   2.0 ±  4.0 |  62.0 ± 19.4 |
-| 7 | 6 objects/nobg/color | 5 |  74.0 ± 13.6 | 100.0 ±  0.0 |  74.0 ± 13.6 | – |   0.0 ±  0.0 |  74.0 ± 13.6 |
-| 8 | 6 objects/bg/color | 5 |  42.0 ±  4.0 |  76.0 ± 10.2 |  42.9 ±  4.0 |   0.0 ±  0.0 |   2.0 ±  4.0 |  74.0 ±  8.0 |
-| 9 | 9 objects/nobg/color | 5 |  86.0 ± 12.0 |  98.0 ±  4.0 |  87.8 ± 11.6 |   0.0 ±  0.0 |   2.0 ±  4.0 |  90.0 ±  8.9 |
-| 10 | 9 objects/bg/color | 5 |  62.0 ± 24.8 |  90.0 ± 20.0 |  62.0 ± 24.8 | – |   0.0 ±  0.0 |  68.0 ± 16.0 |
-| **no clutter** | | 25 |  77.6 ± 11.4 |  99.6 ±  2.0 |  78.1 ± 12.3 |  50.0 ± 50.0 |   1.6 ±  3.7 |  79.6 ± 11.1 |
-| **clutter** | | 25 |  42.4 ± 22.0 |  73.2 ± 24.4 |  42.2 ± 22.1 |  66.7 ± 47.1 |   1.2 ±  3.2 |  68.0 ± 15.7 |
-| **all** | | 50 |  60.0 ± 24.8 |  86.4 ± 21.8 |  60.2 ± 25.3 |  57.1 ± 49.5 |   1.4 ±  3.5 |  73.8 ± 14.8 |
-
-Compliance by KWS outcome (steps pooled):
-
-| group | command | heard correctly | not recognised | wrong direction |
-|---|---|---|---|---|
-| no clutter | possible |  97.5 % (n=197) |   0.0 % (n=41) |   0.0 % (n=8) |
-| no clutter | impossible | 100.0 % (n=2) |   0.0 % (n=1) |   0.0 % (n=1) |
-| no clutter | all |  97.5 % (n=199) |   0.0 % (n=42) |   0.0 % (n=9) |
-| clutter | possible |  61.9 % (n=168) |   0.0 % (n=61) |   0.0 % (n=18) |
-| clutter | impossible | 100.0 % (n=2) |   0.0 % (n=1) | – (n=0) |
-| clutter | all |  62.4 % (n=170) |   0.0 % (n=62) |   0.0 % (n=18) |
-| all | possible |  81.1 % (n=365) |   0.0 % (n=102) |   0.0 % (n=26) |
-| all | impossible | 100.0 % (n=4) |   0.0 % (n=2) |   0.0 % (n=1) |
-| all | all |  81.3 % (n=369) |   0.0 % (n=104) |   0.0 % (n=27) |
-
-KWS output per intended word (steps):
-
-| intended | up | down | left | right | unknown | none | acc |
-|---|---|---|---|---|---|---|---|
-| up | 108 | 0 | 0 | 0 | 14 | 12 | 80.6 % |
-| down | 0 | 82 | 0 | 0 | 16 | 3 | 81.2 % |
-| left | 0 | 7 | 98 | 4 | 23 | 5 | 71.5 % |
-| right | 5 | 5 | 6 | 81 | 23 | 8 | 63.3 % |
+### 4 DAVIS + GSCD-HW: no results in results_possible_t5c10/davis_gscd_hw
 
 ### Summary (mean ± std over trials)
 
@@ -124,12 +46,6 @@ KWS output per intended word (steps):
 | 1 synthetic + written | no clutter | 25 | 100.0 ±  0.0 | 100.0 ±  0.0 | 100.0 ±  0.0 | – | – |
 | 1 synthetic + written | clutter | 25 |  21.2 ± 16.8 |  40.4 ± 17.5 |  21.2 ± 16.8 | – | – |
 | 1 synthetic + written | all | 50 |  60.6 ± 41.2 |  70.2 ± 32.3 |  60.6 ± 41.2 | – | – |
-| 2 synthetic + GSCD-HW | no clutter | 25 |  72.4 ± 11.1 |  98.8 ±  4.3 |  72.4 ± 11.1 | – |  72.8 ± 11.8 |
-| 2 synthetic + GSCD-HW | clutter | 25 |  15.6 ± 13.0 |  40.8 ± 17.2 |  15.2 ± 13.0 | 100.0 ±  0.0 |  74.0 ± 13.6 |
-| 2 synthetic + GSCD-HW | all | 50 |  44.0 ± 30.9 |  69.8 ± 31.6 |  43.8 ± 31.0 | 100.0 ±  0.0 |  73.4 ± 12.7 |
 | 3 DAVIS + written | no clutter | 25 |  98.4 ±  3.7 |  98.8 ±  3.2 |  98.4 ±  3.7 | – | – |
 | 3 DAVIS + written | clutter | 25 |  68.8 ± 20.1 |  81.6 ± 14.9 |  68.8 ± 20.1 | – | – |
 | 3 DAVIS + written | all | 50 |  83.6 ± 20.7 |  90.2 ± 13.8 |  83.6 ± 20.7 | – | – |
-| 4 DAVIS + GSCD-HW | no clutter | 25 |  77.6 ± 11.4 |  99.6 ±  2.0 |  78.1 ± 12.3 |  50.0 ± 50.0 |  79.6 ± 11.1 |
-| 4 DAVIS + GSCD-HW | clutter | 25 |  42.4 ± 22.0 |  73.2 ± 24.4 |  42.2 ± 22.1 |  66.7 ± 47.1 |  68.0 ± 15.7 |
-| 4 DAVIS + GSCD-HW | all | 50 |  60.0 ± 24.8 |  86.4 ± 21.8 |  60.2 ± 25.3 |  57.1 ± 49.5 |  73.8 ± 14.8 |

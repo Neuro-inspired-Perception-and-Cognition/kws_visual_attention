@@ -14,3 +14,9 @@ written_auto/results_random25_davis_gscd_hw_INVALID_noaudio/
 dbg_*.npy
 # Opal Kelly SWIG binding (part of their SDK)
 ok.py
+
+# local data / Opal Kelly env (see paths.py, README)
+paper_data/
+ok-venv
+vivado*.jou
+vivado*.log

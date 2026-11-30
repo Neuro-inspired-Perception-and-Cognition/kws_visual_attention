@@ -1,0 +1,6 @@
+# Opal Kelly environment (ok-venv/ in the repo root, Python 3.11): only the KWS server kws/gscd_hw_server.py runs here.
+# The `ok` (and `frontpanel`) wheels come with the Opal Kelly FrontPanel SDK 6.1.0 (API/Python/), install them first:
+#   pip install <FrontPanel-DevKit-6.1.0>/API/Python/ok-6.1.0-cp311-abi3-manylinux_2_35_x86_64.whl
+numpy==2.4.6
+scipy==1.17.1
+sounddevice==0.5.6

@@ -19,7 +19,7 @@ REPO = os.path.dirname(WA)
 
 
 def mask_for(d, pre, b):
-    if "rwo" in d:
+    if "rwo" in d or "live_speech" in d:           # real objects
         return f"stimuli/ground_truth_masks/rwo_{SCENES[b][0]}.mask.npy"
     if pre[1] == "1":
         return f"stimuli/ground_truth_masks/davis_{DAVIS[b]}_346x260.mask.npy"

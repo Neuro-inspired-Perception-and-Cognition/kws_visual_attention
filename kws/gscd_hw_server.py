@@ -1,7 +1,7 @@
 """KWS-on-FPGA server for the GSCD HW-in-the-loop experiments.
 
 Runs in the Opal Kelly python env (needs `ok` + sounddevice), started as a subprocess by
-gscd_hw_loop_core.py. Protocol: one JSON object per line on stdin, one JSON reply per line on stdout.
+auto_experiment.py (or the pre-flight / mic test). Protocol: one JSON object per line on stdin, one JSON reply per line on stdout.
 
     request : {"wav": "/path/to/sample.wav"}      play a GSCD utterance through the jack
               {"listen": 2.5}                       live speech: no playback, capture for 2.5 s (microphone on
@@ -22,8 +22,11 @@ import sounddevice as sd
 from scipy.io import wavfile
 
 CLASSES = ["up", "down", "left", "right", "unknown"]
-BIT_FILE = os.environ.get("KWS_BITFILE",
-    "/home/pwz/Repo/VoiceNAS/NAS-GNN-KWS/HW/vivado/kws/kws_system.runs/impl_1/ok_top_wrapper.bit")
+sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))   # paths.py (appended, so a stray
+                                                                                # ok.py in the repo root is never imported)
+import paths
+
+BIT_FILE = paths.KWS_BITFILE
 CAPTURE_S = float(os.environ.get("KWS_CAPTURE_S", 1.5))
 CONF_THR = int(os.environ.get("KWS_CONF_THR", 200))
 UNKNOWN_SUPPRESS = int(os.environ.get("KWS_UNKNOWN_SUPPRESS", 25))
@@ -87,6 +90,8 @@ def classify(wav=None, listen_s=None, ack=False):
         time.sleep(float(listen_s))
         wire(0x01, 0)
     else:
+        if not os.path.isabs(wav):          # relative wav (pre-flight lists): inside VA_GSCD_AUDIO
+            wav = os.path.join(paths.GSCD_AUDIO, wav)
         sr, audio = wavfile.read(wav)
         sd.play(audio, sr)
         time.sleep(CAPTURE_S)

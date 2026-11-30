@@ -8,10 +8,10 @@ cd "$(dirname "$0")/.." || exit 1
 TRIALS=${1:-5}; export VA_NCMDS=${2:-10}; OUT=${3:-written_auto/results_possible_t5c10_s50_vox}
 mkdir -p $OUT
 export VA_RULE=v2 VA_KWS_WRONG=all KWS_UNKNOWN_SUPPRESS=${KWS_UNKNOWN_SUPPRESS:-50}
-export VA_GSCD_AUDIO=/media/pwz/KINGSTON/NAS-KWS/datasets-audio/vox-agh VA_GSCD_TEST=written_auto/vox_agh_udlr_all.txt
-# audio to the headphone jack even when the default output is HDMI (a monitor plugged in): only for these processes
-export PULSE_SINK=${PULSE_SINK:-alsa_output.pci-0000_00_1f.3-platform-skl_hda_dsp_generic.HiFi__hw_sofhdadsp__sink}
-OK_PY=${VA_OK_PYTHON:-/home/pwz/Repo/OK-FINAL/NAS-GNN-KWS/SW/ok/ok-venv/bin/python}
+export VA_GSCD_AUDIO=${VA_VOX_AUDIO:-${VA_DATA_ROOT:-paper_data}/vox-agh} VA_GSCD_TEST=written_auto/vox_agh_udlr_all.txt
+# vox-agh is not public (VA_VOX_AUDIO: folder with up/ down/ left/ right/ wavs). If the default audio output is not the
+# jack wired to the board (e.g. HDMI), set PULSE_SINK=<sink from `pactl list short sinks`> for this command.
+OK_PY=${VA_OK_PYTHON:-ok-venv/bin/python}   # Opal Kelly environment (see paths.py)
 echo "=== vox-agh, KWS_UNKNOWN_SUPPRESS=$KWS_UNKNOWN_SUPPRESS, $TRIALS trials x $VA_NCMDS commands -> $OUT" | tee -a $OUT/run_all.log
 
 # ---- audio pre-flight (12 vox-agh wavs, 3 per word)

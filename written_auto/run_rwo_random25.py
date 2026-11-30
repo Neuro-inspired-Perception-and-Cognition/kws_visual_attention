@@ -18,7 +18,9 @@ from concurrent.futures import ThreadPoolExecutor
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(HERE)
-RAW = "/media/pwz/KINGSTON/NAS-KWS/Experiments/Real World Objects-20261116T144614Z-1-001/Real World Objects/raw/events"
+sys.path.insert(0, REPO)
+import paths
+RAW = paths.RWO_EVENTS
 PY = os.path.join(REPO, "venv", "bin", "python")
 CORE = os.path.join(REPO, "kws_mod_live_words_new_exp.py")   # the ORIGINAL script, switched by VA_MODE
 
