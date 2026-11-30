@@ -1,21 +1,23 @@
-
 # Talk to look: Modulating spiking-based visual attention through keyword spotting on FPGA
 
 <p align="center">
-    <img width="7243" height="3431" alt="architecture overview" src="https://github.com/user-attachments/assets/952a049c-c0fc-4b46-ae84-fd640c6a938d" />
+    <img width="7243" height="3431" alt="Talk to look architecture overview" src="https://github.com/user-attachments/assets/952a049c-c0fc-4b46-ae84-fd640c6a938d" />
 </p>
 
-> A bio-inspired system that brings top-down, language-driven control to spiking visual attention as spoken directional keywords, recognized by a graph neural network on an FPGA, modulate a spiking proto-object attention model. Following principles of human attention, each direction word shifts attention towards a new object.
+> A bio-inspired system in which spoken directional keywords steer spiking visual attention[^1]. Keywords are recognized from the events of a neuromorphic auditory sensor[^2] by a graph neural network on an FPGA[^3][^4]. Following principles of human attention, each direction word shifts attention toward the indicated side[^5] until it lands on an object[^6], without prior knowledge of the object's location.
 
 ---
 
 ## Table of contents
 
 - [Overview](#overview)
-- [Demos (TBD)](#demos)
-- [1. Command modulation](#1-command-modulation)
-- [2. DAVIS346 event camera](#2-davis346-event-camera)
-- [3. NAS and KWS on FPGA](#3-nas-and-kws-on-fpga)
+- [Key results](#key-results)
+- [Video](#video)
+- [1. Environment setup](#1-environment-setup)
+- [2. Vision module: DAVIS346 event camera](#2-vision-module-davis346-event-camera)
+- [3. Audio module: NAS and KWS on FPGA](#3-audio-module-nas-and-kws-on-fpga)
+- [4. Running the system](#4-running-the-system)
+- [Data](#data)
 - [Team](#team)
 - [Acknowledgements](#acknowledgements)
 
@@ -23,22 +25,27 @@
 
 ## Overview
 
+Visual attention models for event cameras are driven by the scene alone. This system lets a spoken word steer them during operation: a directional keyword changes which part of the scene is attended, with event-based sensing in both modalities.
 
-This system lets a spoken word modulate low-level visual processing directly, so language changes what the system finds salient - and therefore where it looks - end to end with event-based sensing and spiking computation.
+The pipeline has three modules:
 
-The pipeline couples two neuromorphic modules:
+- **Vision module:** a DAVIS346 event camera feeds the spiking visual attention model (sVA), a proto-object model in which von Mises orientation filters drive leaky integrate-and-fire (LIF) neurons, producing a bottom-up saliency map.
+- **Audio module:** a neuromorphic auditory sensor (NAS) converts speech into events, which a graph neural network (KWS-GNN) classifies into directional keywords (up, down, left, right). Both run on an Opal Kelly XEM7310-A200 (Artix-7) FPGA, building on an end-to-end keyword spotting system.
+- **Command modulation module:** following human attention, where direction words shift attention toward the indicated side and attention settles on objects, each accepted keyword moves the fovea in the commanded direction, while a multiplicative attention field (a Gaussian centered on the fovea) boosts the saliency around it. The shift ends when an object captures the fovea, and the attended location is the strongest point near the fovea.
 
-- **Visual modules:** A DAVIS346 event camera feeds a spiking saliency pyramid (Von Mises orientation filters over LIF neurons), producing a bottom-up saliency map.
-- **Auditory modules:** A neuromorphiv auditory sensor (NAS) turns speech into spikes that drive a GNN-based keyword-spotting network (KWS-GNN) deployed on an Opal Kelly XEM7310-A200 (Artix-7) FPGA.
+## Key results
 
-When a directional keyword (left, right, up, and down) is detected, it applies a Gaussian centered on a fovea and its displacement onto the saliency map, biasing attention toward the spoken target.
+- **Keyword spotting on FPGA:** end-to-end latency of at most 62 µs (sensor and network) and an estimated power of 0.483 W.
+- **SpeechEnergy:** a voice-range spiking version of the Google Speech Commands dataset (NAS tuned to 20 Hz–2.1 kHz) that reduces the mean event rate by 77% and raises keyword spotting accuracy from 90.38% to 91.44%.
+- **Attention steering:** without clutter, attention reached the nearest object in the commanded direction in 98.4–100% of steps with written commands, and in 74.7–83.6% with keywords recognized on the FPGA.
 
+## Video
+
+A [video]() presenting the paper, with demonstrations of the full system.
 
 ---
 
-## 1. Command modulation 
-
-### 1.1. Environment setup
+## 1. Environment setup
 
 **a) Create the environment**
 
@@ -53,34 +60,15 @@ conda activate kws_env
 pip install numpy opencv-python torch scipy scikit-image sinabs torchvision dv-processing pandas
 ```
 
-**c) Run**
+---
 
-The `data/` folder contains [NUMBER] `.npy` files with synthetic scenes. Choose the one you want to visualize, use your own (check [Generating synthetic scenes](#12-generating-synthetic-scenes-tbd) to know more), or use live events from the camera.
+## 2. Vision module: DAVIS346 event camera
 
-
-Then pick the script that matches your setup:
-
-```bash
-# Saliency map only (no modulation, uses .npy files)
-python get_only_saliency.py
-
-# KWS modulation with synthetic data - type commands in the terminal
-python kws_mod_live_words.py
-
-# KWS modulation with camera - live camera + written commands
-python kws_mod_cam_words.py
-
-# Full setup - live camera + spoken commands
-python kws_mod_cam_fpga.py
-```
-
-## 2. DAVIS346 event camera
-
-Installing the requirements in [step 1.1](#11-environment-setup) already sets up the library used to talk to the camera. If you'd like to explore the camera directly, install the [DV app](https://inivation.gitlab.io/dv/dv-docs/) or follow inivation's tutorial.
+Installing the requirements in [Section 1](#1-environment-setup) already sets up the library used to communicate with the camera. To explore the camera directly, install the [DV app](https://inivation.gitlab.io/dv/dv-docs/) or follow iniVation's tutorial.
 
 ### 2.1. Connect and verify
 
-Plug the camera in via USB and check that it's detected:
+Plug the camera in via USB and check that it is detected:
 
 ```bash
 lsusb
@@ -93,11 +81,11 @@ Bus 004 Device 002: ID 152a:841a Thesycon ... INI DAViS FX3
 ```
 
 <details>
-<summary>🐞 <b>Troubleshooting</b> (nothing shows up, or a permission error on open)</summary>
+<summary><b>Troubleshooting</b> (nothing shows up, or a permission error on open)</summary>
 
 <br>
 
-If nothing appears, it's likely a USB/driver issue. If you hit a **permission error** when the script opens the camera, grant access to the device:
+If nothing appears, it is likely a USB or driver issue. If you hit a **permission error** when the script opens the camera, grant access to the device:
 
 ```bash
 sudo chmod 666 /dev/bus/usb/$(lsusb | grep -i inivation | grep -o '[0-9]*:[0-9]*' | head -1 | tr ':' '/')
@@ -113,20 +101,20 @@ sudo usermod -aG plugdev $USER
 
 ---
 
-## 3. NAS and KWS on FPGA
+## 3. Audio module: NAS and KWS on FPGA
 
-Deployment on an **Opal Kelly XEM7310-A200 (Xilinx Artix-7)**. 
+Deployment on an **Opal Kelly XEM7310-A200 (Xilinx Artix-7)**. The FPGA sends keyword predictions to the PC every 10 ms; the PC groups them into batches of 25 (250 ms of audio), and each batch yields at most one keyword.
 
-Below you can see an overview of the setup.
+Below is an overview of the setup.
 
-<img width="2658" height="984" alt="benner nas-kws overview" src="https://github.com/user-attachments/assets/80a0debb-2795-40e1-acc1-f70649310dff" />
+<img width="2658" height="984" alt="NAS and KWS-GNN overview" src="https://github.com/user-attachments/assets/80a0debb-2795-40e1-acc1-f70649310dff" />
 
-### 3.1. Software — train and export the model
+### 3.1. Software: train and export the model
 
 > **Goal:** produce a calibrated model checkpoint and export the quantized weights for hardware deployment.
 
 > [!TIP]
-> You can skip training entirely by requesting the pre-trained calibrated checkpoint and weight files from the authors. 
+> You can skip training entirely by requesting the pre-trained calibrated checkpoint and weight files from the authors. The model used in the paper is trained on SpeechEnergy.
 
 **a) Clone the model repo and install dependencies**
 
@@ -151,18 +139,17 @@ This runs float training followed by quantization-aware training (calibration). 
 python generate_weights.py --checkpoint results/kws/<run_id>/best_model_calibration.pth
 ```
 
-This writes the `.mem` weight files to `HW/mem/`, which Vivado will load during synthesis.
+This writes the `.mem` weight files to `HW/mem/`, which Vivado loads during synthesis.
 
 ---
 
-### 3.2. Hardware — deploy on the FPGA
+### 3.2. Hardware: deploy on the FPGA
 
 > **Goal:** synthesize the bitstream, program the XEM7310-A200, and run inference from the host PC.
 >
-> For board-specific setup (drivers, FrontPanel SDK, udev rules), see the dedicated guide: [XEM7310-A200 FPGA Setup](https://github.com/Neuro-inspired-Perception-and-Cognition/XEM7310-A200-FPGA-setup). Below is an overview of the main components to use the FPGA.
+> For board-specific setup (drivers, FrontPanel SDK, udev rules), see the dedicated guide: [XEM7310-A200 FPGA Setup](https://github.com/Neuro-inspired-Perception-and-Cognition/XEM7310-A200-FPGA-setup). Below is an overview of the main components used with the FPGA.
 
-<img width="1489" height="551" alt="banner frontpanel+vivado" src="https://github.com/user-attachments/assets/77b1b41f-7028-4d0b-8498-7337e8a90394" />
-
+<img width="1489" height="551" alt="FrontPanel and Vivado overview" src="https://github.com/user-attachments/assets/77b1b41f-7028-4d0b-8498-7337e8a90394" />
 
 **a) Install the host-side tooling**
 
@@ -198,6 +185,32 @@ Set the target part to `xc7a200tfbg484-1` and add the following sources (uncheck
 
 ---
 
+## 4. Running the system
+
+The `data/` folder contains [NUMBER] `.npy` files with synthetic scenes. Choose the one you want to visualize, use your own, or use live events from the camera.
+
+Then pick the script that matches your setup:
+
+```bash
+# Saliency map only (no modulation, uses .npy files)
+python get_only_saliency.py
+
+# Modulation with synthetic data: type commands in the terminal
+python kws_mod_live_words.py
+
+# Modulation with the camera: live camera + written commands
+python kws_mod_cam_words.py
+
+# Full system: live camera + spoken commands recognized on the FPGA
+python kws_mod_cam_fpga.py
+```
+
+---
+
+## Data
+
+The [data folder](https://drive.google.com/drive/folders/1GRZ5qoTanfBDgTEOaytFajXEMWmhOAzg) contains the event recordings used in the paper.
+
 ## Team
 
 | Name | Affiliation | Role | Email |
@@ -206,9 +219,18 @@ Set the target part to `xc7a200tfbg484-1` and add the following sources (uncheck
 | Paolo Ritirato | NPC Lab, FEL, CTU | Collaborator | paolo.ritirato@fel.cvut.cz |
 | Piotr Wzorek | EPAS group, AGH University, Kraków | Collaborator | pwzorek@agh.edu.pl |
 | Tomasz Kryjak | EPAS group, AGH University, Kraków | Collaborator | tomasz.kryjak@agh.edu.pl |
-| Dr. Karla Štěpánová | ROP group, CIIRC, CTU | Co-supervisor | karla.stepanova@cvut.cz   |
+| Dr. Karla Štěpánová | Robotic Perception group, CIIRC, CTU | Co-supervisor | karla.stepanova@cvut.cz |
 | Dr. Giulia D'Angelo | NPC Lab, FEL, CTU | Supervisor | giulia.dangelo@fel.cvut.cz |
 
 ## Acknowledgements
 
-This work was carried out at the Neuro-inspired Perception and Cognition (NPC) Lab at FEL and the Robotic perception group at CIIRC in the Czech Technical University in Prague, supported by the [ROBOPROX Women's Forum](https://roboprox.eu/news/new-awardees-of-the-roboprox-women-forum-grants/) project. Furthermore, it was supported by the [Excellence initiative — research university programme](https://excellence.agh.edu.pl/) for the AGH University of Krakow. This made work use of the Polish high-performance computing infrastructure PLGrid.
+This work was carried out at the Neuro-inspired Perception and Cognition (NPC) Lab at FEL and the Robotic Perception group at CIIRC, Czech Technical University in Prague.
+
+RR was supported by the [ROBOPROX Women's Forum](https://roboprox.eu/news/new-awardees-of-the-roboprox-women-forum-grants/) fellowship (EU, CZ.02.01.01/00/22_008/0004590), GDA and PR by the GAČR project PIONEER (26-23432S), and PW by the AGH [Excellence initiative — research university](https://excellence.agh.edu.pl/) programme and the Polish National Science Centre (2024/53/N/ST6/04331). This work used the PLGrid infrastructure (ACK Cyfronet AGH, grant PLG/2026/019156).
+
+[^1]: G. D'Angelo, V. Clerico, C. Bartolozzi, M. Hoffmann, P. M. Furlong, A. Hadjiivanov, "Wandering around: A bioinspired approach to visual attention through object motion sensitivity," IEEE ICDL, 2025. [arXiv:2502.06747](https://arxiv.org/abs/2502.06747)
+[^2]: A. Jiménez-Fernández et al., "A binaural neuromorphic auditory sensor for FPGA: A spike signal processing approach," IEEE Transactions on Neural Networks and Learning Systems, 2017. [PubMed](https://pubmed.ncbi.nlm.nih.gov/27479979/)
+[^3]: K. Jeziorek et al., "Hardware-accelerated graph neural networks: an alternative approach for neuromorphic event-based audio classification and keyword spotting on SoC FPGA," 2026. [arXiv:2602.16442](https://arxiv.org/abs/2602.16442)
+[^4]: W. Matykiewicz et al., "End-to-end keyword spotting on FPGA using graph neural networks with a neuromorphic auditory sensor," 2026. [arXiv:2605.09570](https://arxiv.org/abs/2605.09570)
+[^5]: B. Hommel, J. Pratt, L. Colzato, R. Godijn, "Symbolic control of visual attention," Psychological Science, 2001. [doi:10.1111/1467-9280.00387](https://doi.org/10.1111/1467-9280.00387)
+[^6]: J. Stoll, M. Thrun, A. Nuthmann, W. Einhäuser, "Overt attention in natural scenes: Objects dominate features," Vision Research, 2015. [CORE](https://core.ac.uk/display/82732384)
